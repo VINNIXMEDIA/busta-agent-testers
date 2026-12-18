@@ -1,6 +1,6 @@
 # Busta AI testers
 
-A private copy of pierridotite/mobile-agent-testers (template commit 98f9313d), set up for the
+Runs from VINNIXMEDIA/busta-agent-testers (the hdrsy copy is blocked by a GitHub billing problem on hdrsy). A private copy of pierridotite/mobile-agent-testers (template commit 98f9313d), set up for the
 Busta rider app (hdrsy/bosta-rider-app). Testers run on the LIVE system until the launch is
 announced; see BUSTA-HANDOFF.md in the project folder for the tester accounts and their cleanup.
 
@@ -18,7 +18,7 @@ Secrets: `CLAUDE_CODE_OAUTH_TOKEN`, `SOURCE_REPO_TOKEN` (read-only, the two app 
 
 Start a run (Android only):
 
-    gh workflow run agent-testers.yml -R hdrsy/busta-agent-testers \
+    gh workflow run agent-testers.yml -R VINNIXMEDIA/busta-agent-testers \
       -f source_repo=hdrsy/bosta-rider-app -f ref=trip-cases -f app_dir=. -f framework=flutter \
       -f app_id=com.hdr.busta -f brief=briefs/busta.md \
       -f android_personas=rania,sami,nour -f ios_personas=none

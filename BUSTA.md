@@ -7,7 +7,7 @@ announced; see BUSTA-HANDOFF.md in the project folder for the tester accounts an
 Changes from the template:
 - `personas.json`: Busta phones `rania` (Arabic, large text), `sami` (English, small phone, dark)
   and `nour` (Arabic tablet).
-- `briefs/busta.md`: the Busta brief (limits: wallet only, at most 2 seats, no reviews).
+- `briefs/busta.md`: the Busta brief (test everything; written text starts with "AI test:"; never change the password or phone or delete the account).
 - `.github/workflows/agent-testers.yml`: one added step, "Busta tester login", writes the
   persona's own login from the `BUSTA_TESTER_LOGINS` secret to `briefs/login.md` on the runner.
 - `.github/workflows/tests.yml`: manual only, so pushes do not spend Actions minutes.

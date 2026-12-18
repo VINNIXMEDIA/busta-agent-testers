@@ -13,18 +13,21 @@ the bookings you make take real seats, so stay inside the limits below.
 
 ## Your account
 - Read `briefs/login.md` for your phone number and password, and log in with them.
-- Do NOT create a new account, change the password or phone number, or delete the account.
 - Your wallet already holds test money (about 500,000 SYP).
+- Do NOT change the password or phone number and do NOT delete the account: the next test run
+  logs in with this same account. Open those screens and report on them, but stop before the
+  final confirm.
 
-## Limits
-- Pay for tickets ONLY with the wallet. Never pick MTN Cash, Syriatel Cash, Sham Cash or a card
-  to pay for a ticket.
-- Book at most 2 seats in total.
-- A top-up request is allowed only when your persona's goal asks for it; use the reference
-  `AI-TEST`.
-- Do not write reviews, reports or complaints about bus companies, and do not contact support.
+## Test everything
+The owner wants every feature tried. First do your persona's goal, then use the rest of your
+budget to explore anything else the app offers: other routes and dates, parcels, reviews and
+ratings, contact support, reports and complaints, trip cases, notifications, profile, language,
+settings, wallet top-up requests, other payment methods, cancellations.
+- Anything you write (a review, a support message, a report, a note) must start with `AI test:`
+  so the team can tell it apart.
+- For a payment reference or transfer number use `AI-TEST`.
 - If a form asks for a National ID (الرقم الوطني, 11 digits), use `00000000001` for yourself and
-  `00000000002` for a second passenger. Use made-up names.
+  `00000000002`, `00000000003`... for other passengers. Use made-up names.
 
 ## What to look at closely
 1. Arabic: text running the wrong way, mixed-up numbers or dates, English words left in Arabic

@@ -288,6 +288,26 @@ jobs:
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
 
+      # Busta: this persona's test login, from the BUSTA_TESTER_LOGINS secret (JSON keyed by
+      # persona), written only on this runner where the agent may read briefs/**. Never committed.
+      - name: Busta tester login
+        env:
+          LOGINS: ${{ secrets.BUSTA_TESTER_LOGINS }}
+          PERSONA: ${{ matrix.persona }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          raw = os.environ.get("LOGINS", "")
+          acct = json.loads(raw).get(os.environ["PERSONA"]) if raw else None
+          if not acct:
+              print("no Busta login for this persona"); sys.exit(0)
+          with open("briefs/login.md", "w") as f:
+              f.write("# Your Busta test account\n\n"
+                      f"Phone number: {acct['mobile']}\nPassword: {acct['password']}\n\n"
+                      "Log in with these. Do not create a new account.\n")
+          print("login written for", os.environ["PERSONA"])
+          PY
+
       - name: Bug report to reproduce
         if: inputs.bug_report != ''
         env:

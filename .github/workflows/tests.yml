@@ -2,9 +2,7 @@
 # Offline and free: no phone, no model, no secret.
 name: Tests
 on:
-  push:
-    branches: [main]
-  pull_request:
+  workflow_dispatch:   # Busta copy: manual only, pushes do not spend Actions minutes
 permissions:
   contents: read
 jobs:

@@ -424,7 +424,7 @@
     "id": "rania",
     "platform": "android",
     "profile": "Teacher in Damascus, 41. Reads Arabic only, uses large text, careful with money, not technical.",
-    "goal": "Log in, find a bus from Damascus to Latakia in the next few days, book one seat for herself paying from the wallet, then open the ticket and check the date, seat and price.",
+    "goal": "Log in, book one seat for herself on today's 08:00 trip from Damascus to Latakia with Ugarit Prestige, paying from the wallet, then open the ticket and check the date, seat, price and QR code.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -442,7 +442,7 @@
     "id": "sami",
     "platform": "android",
     "profile": "University student in Homs, 22. Impatient, uses the app in English, dark mode, small old phone.",
-    "goal": "Log in, book two seats from Damascus to Homs for himself and a friend paying from the wallet, then cancel that booking and check the money came back in the wallet history.",
+    "goal": "Log in, book two seats on today's 08:10 trip from Damascus to Homs with Marqab Coast Lines for himself and a friend, paying from the wallet. Keep this booking (the bus crew will check them in). Open the ticket and My trips.",
     "locale": "en-US",
     "geo": [
       34.7324,
@@ -459,8 +459,8 @@
   {
     "id": "nour",
     "platform": "android",
-    "profile": "Shop owner in Latakia, 50. Uses a tablet, Arabic, checks every number twice.",
-    "goal": "Log in, look at the wallet balance and its history, send a top-up request of 100000 SYP with MTN Cash using the reference AI-TEST, check it shows as pending, then switch the app language to English and back to Arabic and look for anything left untranslated.",
+    "profile": "Shop owner in Latakia, 35. Uses a tablet, switches between Arabic and English.",
+    "goal": "Log in, check the wallet balance and history, send a 50000 SYP Syriatel Cash top-up with reference AI-TEST and check it shows as pending, then open notification settings and switch the language to English and back, looking for untranslated text.",
     "locale": "ar-SY",
     "geo": [
       35.5317,
@@ -472,6 +472,170 @@
       "android_api": 34,
       "font_scale": 1.0,
       "theme": "light"
+    }
+  },
+  {
+    "id": "hadi",
+    "platform": "android",
+    "profile": "Spare-parts trader in Damascus, 47. Sends goods to Homs every week, Arabic, dark mode.",
+    "goal": "Log in and send a small parcel (a 2 kg box of spare parts) from Damascus to Homs, paying from the wallet. Then open the parcel's tracking and details, and check the price matches what you were shown.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "lina",
+    "platform": "android",
+    "profile": "Nurse in Damascus, 29. Pays with MTN Cash, slightly larger text, English.",
+    "goal": "Log in and book one seat on today's 08:10 trip from Damascus to Homs with Marqab Coast Lines, paying with MTN Cash and transfer reference AI-TEST. Check the booking shows as waiting for payment confirmation and what the app says will happen next.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "omar",
+    "platform": "android",
+    "profile": "Civil servant in Damascus, 52. Arabic, older small phone, slightly larger text, cautious.",
+    "goal": "Log in, try a discount code AITEST on a booking for today's 08:00 trip from Damascus to Latakia with Ugarit Prestige, then book one seat paying from the wallet. Then cancel that booking, read the refund rules, and check the refund in the wallet history.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "yara",
+    "platform": "android",
+    "profile": "Pharmacist in Hama, 38. Needs very large text, high contrast, English.",
+    "goal": "Log in and find help: read the FAQ, terms and privacy pages, send a support message, report a problem with a trip, and open the notifications list. Judge whether every screen is readable at your text size.",
+    "locale": "en-US",
+    "geo": [
+      35.1318,
+      36.7578
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2.0,
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "karim",
+    "platform": "android",
+    "profile": "Engineer in Damascus, 33. Arabic, dark mode, careful about his personal data.",
+    "goal": "Log in and go through the whole account area: edit the profile, open ID verification, notification preferences and language, and open the change password, change phone and delete account screens, stopping before the final confirm.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "maya",
+    "platform": "android",
+    "profile": "Student in Damascus, 20. Arabic, browses a lot before deciding, weak mobile signal.",
+    "goal": "Log in, search several routes and dates, try the filters, sorting and seat types, then book one seat on today's 08:10 trip from Damascus to Homs with Marqab Coast Lines paying from the wallet. Then look for a way to rate or review a trip.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "light",
+      "network": "flaky"
+    }
+  },
+  {
+    "id": "khaled",
+    "platform": "android",
+    "profile": "Bus driver for Marqab Coast Lines, 45. Arabic, uses the crew app on the road, not technical.",
+    "goal": "Log in to the crew app and open today's 08:10 trip from Damascus to Homs. Open the trip details and the passenger list (riders are booking it right now, so refresh it a few times), check passengers in by hand where the app allows it without the camera, go through the trip check, parcels, report a problem, emergency (do not call) and notifications. Leave Start trip for the very end, then start and end the trip.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "samer",
+    "platform": "android",
+    "profile": "Ticket officer and parcel courier for Marqab Coast Lines, 31. Arabic, quick with phones.",
+    "goal": "Log in to the crew app and work today's 08:10 trip from Damascus to Homs as the ticket officer: open the passenger list (riders are booking it now, refresh it), check passengers in by hand where possible, then look at the parcels and courier screens, trip cases, notifications and the profile.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "fadi",
+    "platform": "android",
+    "profile": "Bus driver for Ugarit Prestige, 39. Uses the crew app in English, dark mode, small phone.",
+    "goal": "Log in to the crew app and work today's 08:00 trip from Damascus to Latakia: trip details, passenger list (riders are booking it now, refresh it), check-in by hand where possible, trip check, history, report a problem and settings. Leave Start trip for the very end, then start and end the trip.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark"
     }
   }
 ]

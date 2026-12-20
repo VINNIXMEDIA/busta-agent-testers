@@ -552,6 +552,26 @@ jobs:
           GH_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}
         run: bash scripts/bug_report.sh
 
+      # Busta: this persona's test login, from the BUSTA_TESTER_LOGINS secret (JSON keyed by
+      # persona), written only on this runner where the agent may read briefs/**. Never committed.
+      - name: Busta tester login
+        env:
+          LOGINS: ${{ secrets.BUSTA_TESTER_LOGINS }}
+          PERSONA: ${{ matrix.persona }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          raw = os.environ.get("LOGINS", "")
+          acct = json.loads(raw).get(os.environ["PERSONA"]) if raw else None
+          if not acct:
+              print("no Busta login for this persona"); sys.exit(0)
+          with open("briefs/login.md", "w") as f:
+              f.write("# Your Busta test account\n\n"
+                      f"Phone number: {acct['mobile']}\nPassword: {acct['password']}\n\n"
+                      "Log in with these. Do not create a new account.\n")
+          print("login written for", os.environ["PERSONA"])
+          PY
+
       # Hosts of block_hosts are blocked inside the browser (scripts/web/browser.py):
       # the tester is told where a link to one of them would have gone.
       - name: Browser + agent

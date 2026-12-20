@@ -424,7 +424,7 @@
     "id": "rania",
     "platform": "android",
     "profile": "Teacher in Damascus, 41. Reads Arabic only, uses large text, careful with money, not technical.",
-    "goal": "Log in, book one seat for herself on today's 08:00 trip from Damascus to Latakia with Ugarit Prestige, paying from the wallet, then open the ticket and check the date, seat, price and QR code.",
+    "goal": "Log in, book one seat for herself on today's 09:05 trip from Damascus to Latakia with Barada Lines, paying from the wallet, then open the ticket and check the date, seat, price and QR code.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -442,7 +442,7 @@
     "id": "sami",
     "platform": "android",
     "profile": "University student in Homs, 22. Impatient, uses the app in English, dark mode, small old phone.",
-    "goal": "Log in, book two seats on today's 08:10 trip from Damascus to Homs with Marqab Coast Lines for himself and a friend, paying from the wallet. Keep this booking (the bus crew will check them in). Open the ticket and My trips.",
+    "goal": "Log in, book two seats on today's 09:45 trip from Damascus to Homs with Marqab Coast Lines for himself and a friend, paying from the wallet. Keep this booking (the bus crew will check them in). Open the ticket and My trips.",
     "locale": "en-US",
     "geo": [
       34.7324,
@@ -496,7 +496,7 @@
     "id": "lina",
     "platform": "android",
     "profile": "Nurse in Damascus, 29. Pays with MTN Cash, slightly larger text, English.",
-    "goal": "Log in and book one seat on today's 08:10 trip from Damascus to Homs with Marqab Coast Lines, paying with MTN Cash and transfer reference AI-TEST. Check the booking shows as waiting for payment confirmation and what the app says will happen next.",
+    "goal": "Log in and book one seat on today's 09:45 trip from Damascus to Homs with Marqab Coast Lines, paying with MTN Cash and transfer reference AI-TEST. Check the booking shows as waiting for payment confirmation and what the app says will happen next.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -514,7 +514,7 @@
     "id": "omar",
     "platform": "android",
     "profile": "Civil servant in Damascus, 52. Arabic, older small phone, slightly larger text, cautious.",
-    "goal": "Log in, try a discount code AITEST on a booking for today's 08:00 trip from Damascus to Latakia with Ugarit Prestige, then book one seat paying from the wallet. Then cancel that booking, read the refund rules, and check the refund in the wallet history.",
+    "goal": "Log in, try a discount code AITEST on a booking for today's 09:05 trip from Damascus to Latakia with Barada Lines, then book one seat paying from the wallet. Then cancel that booking, read the refund rules, and check the refund in the wallet history.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -569,7 +569,7 @@
     "id": "maya",
     "platform": "android",
     "profile": "Student in Damascus, 20. Arabic, browses a lot before deciding, weak mobile signal.",
-    "goal": "Log in, search several routes and dates, try the filters, sorting and seat types, then book one seat on today's 08:10 trip from Damascus to Homs with Marqab Coast Lines paying from the wallet. Then look for a way to rate or review a trip.",
+    "goal": "Log in, search several routes and dates, try the filters, sorting and seat types, then book one seat on today's 09:45 trip from Damascus to Homs with Marqab Coast Lines paying from the wallet. Then look for a way to rate or review a trip.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -588,7 +588,7 @@
     "id": "khaled",
     "platform": "android",
     "profile": "Bus driver for Marqab Coast Lines, 45. Arabic, uses the crew app on the road, not technical.",
-    "goal": "Log in to the crew app and open today's 08:10 trip from Damascus to Homs. Open the trip details and the passenger list (riders are booking it right now, so refresh it a few times), check passengers in by hand where the app allows it without the camera, go through the trip check, parcels, report a problem, emergency (do not call) and notifications. Leave Start trip for the very end, then start and end the trip.",
+    "goal": "Log in to the crew app and open today's 09:45 trip from Damascus to Homs. Open the trip details and the passenger list (riders are booking it right now, so refresh it a few times), check passengers in by hand where the app allows it without the camera, go through the trip check, parcels, report a problem, emergency (do not call) and notifications. Leave Start trip for the very end, then start and end the trip.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -606,7 +606,7 @@
     "id": "samer",
     "platform": "android",
     "profile": "Ticket officer and parcel courier for Marqab Coast Lines, 31. Arabic, quick with phones.",
-    "goal": "Log in to the crew app and work today's 08:10 trip from Damascus to Homs as the ticket officer: open the passenger list (riders are booking it now, refresh it), check passengers in by hand where possible, then look at the parcels and courier screens, trip cases, notifications and the profile.",
+    "goal": "Log in to the crew app and work today's 09:45 trip from Damascus to Homs as the ticket officer: open the passenger list (riders are booking it now, refresh it), check passengers in by hand where possible, then look at the parcels and courier screens, trip cases, notifications and the profile.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -623,8 +623,8 @@
   {
     "id": "fadi",
     "platform": "android",
-    "profile": "Bus driver for Ugarit Prestige, 39. Uses the crew app in English, dark mode, small phone.",
-    "goal": "Log in to the crew app and work today's 08:00 trip from Damascus to Latakia: trip details, passenger list (riders are booking it now, refresh it), check-in by hand where possible, trip check, history, report a problem and settings. Leave Start trip for the very end, then start and end the trip.",
+    "profile": "Bus driver for Barada Lines, 39. Uses the crew app in English, dark mode, small phone.",
+    "goal": "Log in to the crew app and work today's 09:05 trip from Damascus to Latakia: trip details, passenger list (riders are booking it now, refresh it), check-in by hand where possible, trip check, history, report a problem and settings. Leave Start trip for the very end, then start and end the trip.",
     "locale": "en-US",
     "geo": [
       33.5138,

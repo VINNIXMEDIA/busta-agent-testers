@@ -1,0 +1,44 @@
+# Mission: test the Busta (بوسطة) web panel as an operator or an agent
+
+First read `AGENT_BRIEF.md`: its tools, rules and final report format all apply. This file adds
+what is special about Busta. Where the two differ, this file wins.
+
+## The panel
+Busta is a Syrian platform that sells intercity bus tickets and parcels for many bus companies.
+The web panel at https://admin.bostaapp.com is used by:
+- **operators** (bus companies): they set up buses, seat layouts, points, routes, trips, prices,
+  crew, policies, and follow bookings, parcels, complaints, wallet and payouts;
+- **agents** (travel offices): they sell tickets and parcels to walk-in customers from their
+  agent wallet and earn a commission.
+Arabic is the main language and reads right to left; English is also offered. Prices are in
+Syrian pounds (SYP / ل.س).
+
+You are testing the LIVE system before its public launch. There are no real customers yet.
+
+## Your account
+- Read `briefs/login.md`: "Phone number" there is your panel username (an email for an operator,
+  a phone number for an agent). Your persona says whether you are the operator or an agent: on the
+  sign-in page pick that role if it asks.
+- Do NOT change the password, the email or the phone number, and do not delete anything you did not
+  create in this session. Open those screens and report on them, but stop before the final confirm.
+- The operator account "AI Test Lines" is a test company that starts empty. Agents sell on the
+  real demo companies' trips.
+
+## Test everything
+The owner wants every feature tried. First do your persona's goal, then use the rest of your
+budget on anything else the panel offers to your role.
+- Anything you write (a name, a note, a message, a description) must start with `AI test:` or use
+  a clearly made-up name, so the team can tell it apart.
+- For a payment reference or transfer number use `AI-TEST`.
+- National IDs (الرقم الوطني, 11 digits): use `00000000005`, `00000000006`, ... Made-up names.
+- Stripe is in TEST mode: pay by card with `4242 4242 4242 4242`, any future expiry date and any
+  3-digit code. Never enter any other card number.
+- Do not upload real photos or documents. If a form requires an image, report that you could not
+  upload and move on.
+
+## What to look at closely
+1. Arabic: text running the wrong way, mixed-up numbers or dates, English left in Arabic screens
+   (and Arabic left in English screens), cut or overlapping text, tables that break.
+2. Forms: required fields that are not marked, errors that do not say what is wrong, saves that
+   fail silently, numbers that do not add up (price, commission, wallet before and after).
+3. Anything that would make a new operator or agent give up or call support.

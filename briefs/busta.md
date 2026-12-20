@@ -26,6 +26,8 @@ settings, wallet top-up requests, other payment methods, cancellations.
 - Anything you write (a review, a support message, a report, a note) must start with `AI test:`
   so the team can tell it apart.
 - For a payment reference or transfer number use `AI-TEST`.
+- Stripe is in TEST mode: pay by card with `4242 4242 4242 4242`, any future expiry date and any
+  3-digit code. No real money moves. Never enter any other card number.
 - If a form asks for a National ID (الرقم الوطني, 11 digits), use `00000000001` for yourself and
   `00000000002`, `00000000003`... for other passengers. Use made-up names.
 

@@ -431,9 +431,9 @@
       36.2765
     ],
     "device": {
-      "name": "Pixel 6, Android 13, large text",
+      "name": "Pixel 6, Android 11, large text",
       "profile": "pixel_6",
-      "android_api": 33,
+      "android_api": 30,
       "font_scale": 1.3,
       "theme": "light"
     }
@@ -467,9 +467,9 @@
       35.7915
     ],
     "device": {
-      "name": "Pixel Tablet, Android 14",
+      "name": "Pixel Tablet, Android 11",
       "profile": "pixel_tablet",
-      "android_api": 34,
+      "android_api": 30,
       "font_scale": 1.0,
       "theme": "light"
     }
@@ -485,9 +485,9 @@
       36.2765
     ],
     "device": {
-      "name": "Pixel 7, Android 14",
+      "name": "Pixel 7, Android 11",
       "profile": "pixel_7",
-      "android_api": 34,
+      "android_api": 30,
       "font_scale": 1.0,
       "theme": "dark"
     }
@@ -503,9 +503,9 @@
       36.2765
     ],
     "device": {
-      "name": "Pixel 5, Android 12",
+      "name": "Pixel 5, Android 11",
       "profile": "pixel_5",
-      "android_api": 31,
+      "android_api": 30,
       "font_scale": 1.15,
       "theme": "light"
     }
@@ -539,9 +539,9 @@
       36.7578
     ],
     "device": {
-      "name": "Pixel 7, Android 14, 200% font",
+      "name": "Pixel 7, Android 11, 200% font",
       "profile": "pixel_7",
-      "android_api": 34,
+      "android_api": 30,
       "font_scale": 2.0,
       "theme": "light",
       "increase_contrast": true
@@ -576,9 +576,9 @@
       36.2765
     ],
     "device": {
-      "name": "Pixel 3a, Android 12",
+      "name": "Pixel 3a, Android 11",
       "profile": "pixel_3a",
-      "android_api": 31,
+      "android_api": 30,
       "font_scale": 1.0,
       "theme": "light",
       "network": "flaky"
@@ -595,9 +595,9 @@
       36.2765
     ],
     "device": {
-      "name": "Pixel 6, Android 13",
+      "name": "Pixel 6, Android 11",
       "profile": "pixel_6",
-      "android_api": 33,
+      "android_api": 30,
       "font_scale": 1.0,
       "theme": "light"
     }

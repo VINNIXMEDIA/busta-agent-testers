@@ -1,689 +1,705 @@
 [
- {
-  "id": "anna",
-  "platform": "android",
-  "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
-  "goal": "Create an account and set up her first item without help.",
-  "locale": "en-GB",
-  "geo": [
-   51.5072,
-   -0.1276
-  ],
-  "device": {
-   "name": "Small phone, Android 11",
-   "profile": "Nexus 5",
-   "android_api": 30,
-   "font_scale": 1.3,
-   "theme": "light"
+  {
+    "id": "anna",
+    "platform": "android",
+    "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
+    "goal": "Create an account and set up her first item without help.",
+    "locale": "en-GB",
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "malik",
+    "platform": "android",
+    "profile": "Student in Damascus, 21, impatient, skips anything optional.",
+    "goal": "Log in and get a ticket as fast as possible: book one seat on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines, pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. Then book the same trip again for a friend in as few taps as possible.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "layla",
+    "platform": "android",
+    "profile": "Nurse in Homs, 29, Arabic only, travels with her mother.",
+    "goal": "Log in (Arabic) and book two seats on the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines for herself and her mother (made-up name, National ID 00000000006), paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Check that numbers, dates, arrows and the seat map read correctly right to left. Open the ticket.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "kenji",
+    "platform": "android",
+    "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
+    "goal": "Finish the main task in short sessions, leaving the app and coming back.",
+    "locale": "ja-JP",
+    "geo": [
+      35.6762,
+      139.6503
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark",
+      "network": "flaky"
+    }
+  },
+  {
+    "id": "grace",
+    "platform": "android",
+    "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
+    "goal": "Read every screen and complete one task without zooming.",
+    "locale": "en-US",
+    "geo": [
+      41.8781,
+      -87.6298
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2.0,
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "lucia",
+    "platform": "android",
+    "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
+    "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
+    "locale": "es-ES",
+    "geo": [
+      40.4168,
+      -3.7038
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ravi",
+    "platform": "android",
+    "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
+    "goal": "Understand what the app is for and finish one task without English.",
+    "locale": "hi-IN",
+    "geo": [
+      28.6139,
+      77.209
+    ],
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "olga",
+    "platform": "android",
+    "profile": "Accountant, 50, English, checks every setting.",
+    "goal": "Log in and go through every settings and account screen in English: language, notifications, ID verification, wallet, saved passengers, about, terms, privacy, Contact support. Check every label fits and nothing is left in Arabic.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "felipe",
+    "platform": "android",
+    "profile": "Engineer, 33, red-green colour blind, English.",
+    "goal": "Log in and book one seat on the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines, pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. Then do it again for a second seat. Watch for anything that relies on red/green colour only (seat map, statuses, buttons).",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
+  },
+  {
+    "id": "mehmet",
+    "platform": "android",
+    "profile": "Shop owner, 38, types long messages mixing Arabic, English and emoji.",
+    "goal": "Log in and fill every text field the app has (profile, passenger names, a parcel description, a support message, a report) with very long text, emoji and mixed Arabic/English. Start every text with 'AI test:'. Report cut, broken or rejected text. Do not change the phone or password.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 8, Android 15",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "clara",
+    "platform": "ios",
+    "profile": "Designer, 34, English, notices every misaligned pixel.",
+    "goal": "Log in (English) and book one seat on the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then judge every screen of the booking flow on this small iPhone: alignment, spacing, cut text, keyboard covering fields.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "jonas",
+    "platform": "ios",
+    "profile": "QA engineer, 35, English, tries to break forms.",
+    "goal": "Log in (English) on the iPad and book one seat on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then try to break the forms with odd input (empty fields, letters in numbers, very long names, wrong National ID lengths). Start any text with 'AI test:'.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "simulator": "iPad Air 11-inch (M2)",
+      "ios": 18,
+      "text_size": "accessibility-extra-large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "noah",
+    "platform": "ios",
+    "profile": "Sales manager, 40, English, very large text, always in a hurry.",
+    "goal": "Log in (English) and book one seat on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines quickly, pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. Report anything unreadable at this very large text size.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "extra-extra-extra-large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "yuki",
+    "platform": "ios",
+    "profile": "Student, 23, English, explores everything.",
+    "goal": "Log in (English), explore every tab of the app, then send a parcel (1 kg documents) on the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines paying from the wallet, and open its tracking. Decide whether she would recommend the app.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "medium",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "amira",
+    "platform": "ios",
+    "profile": "Teacher in Latakia, 36, Arabic only.",
+    "goal": "Log in (Arabic) and book one seat on the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Check that navigation, back arrows, icons, numbers and the seat map are correct right to left. Open the ticket and its QR code.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "mateo",
+    "platform": "ios",
+    "profile": "Father of three, 42, English, gets interrupted all the time.",
+    "goal": "Log in (English) on the iPad mini, start a booking on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines, leave the app half way (go to the home screen), come back and finish it paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then cancel it and check the refund.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "simulator": "iPad mini (A17 Pro)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "sven",
+    "platform": "ios",
+    "profile": "Bus driver for Marqab Coast Lines, 58, Arabic, poor eyesight, largest text.",
+    "goal": "Log in to the crew app on this small iPhone with the largest text and work the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines as its driver: passenger list, manual check-in, parcels, report, emergency (do NOT call), History. Every button must stay readable and reachable. Only at the very end, start the trip and then end it.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "dark",
+      "increase_contrast": true,
+      "reduce_motion": true
+    }
+  },
+  {
+    "id": "giulia",
+    "platform": "ios",
+    "profile": "Lawyer, 47, English, reads all the fine print.",
+    "goal": "Log in (English) and read every screen including the fine print: terms, privacy, cancellation rules on a trip, the ticket, the wallet history. Open Contact support. Report any cut or overlapping text at this text size.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "simulator": "iPhone 16 Plus",
+      "ios": 18,
+      "text_size": "accessibility-medium",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "minjun",
+    "platform": "ios",
+    "profile": "Ticket officer and courier for Marqab Coast Lines, 30, English, uses a big tablet.",
+    "goal": "Log in to the crew app on the iPad (ticket officer and courier) for the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines: passenger list, manual check-in, parcels and courier screens, trip cases, History. Report wasted space or stretched layouts. Do not start or end the trip.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "simulator": "iPad Pro 13-inch (M4)",
+      "ios": 18,
+      "text_size": "small",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "wei",
+    "platform": "ios",
+    "profile": "Analyst, 31, English, checks numbers and dates.",
+    "goal": "Log in (English) and book one seat on the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Check dates, times, prices and number formats everywhere, and the wallet balance before and after.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "tom",
+    "platform": "web",
+    "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
+    "goal": "On the Busta website, find out what Busta offers riders and how to get in touch, in under two minutes. Then find the app download links and the operators page.",
+    "locale": "en-GB",
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "amelie",
+    "platform": "web",
+    "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
+    "goal": "Read the Busta website in Arabic and English: understand the offer for riders and for bus companies, compare the two, and switch languages on every page. Report English left in Arabic and broken right-to-left layout.",
+    "locale": "ar-SY",
+    "geo": [
+      45.764,
+      4.8357
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "lena",
+    "platform": "web",
+    "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
+    "goal": "Read every page of the Busta website fully, including privacy, terms and account deletion pages, and check nothing is cut, overlapping or broken on this phone.",
+    "locale": "en-US",
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "light",
+      "reduce_motion": true
+    }
+  },
+  {
+    "id": "arjun",
+    "platform": "web",
+    "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
+    "goal": "Reach the main action of the Busta website (getting the app, or a bus company signing up) as fast as possible and report what slows you down. Check every link and button works.",
+    "locale": "en-US",
+    "geo": [
+      12.9716,
+      77.5946
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "rania",
+    "platform": "android",
+    "profile": "Teacher in Damascus, 41. Reads Arabic only, uses large text, careful with money, not technical.",
+    "goal": "Log in, book one seat for herself on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then open the ticket and check the date, seat, price and QR code. Keep the booking.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 6, Android 11, large text",
+      "profile": "pixel_6",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "sami",
+    "platform": "android",
+    "profile": "University student in Homs, 22. Impatient, uses the app in English, dark mode, small old phone.",
+    "goal": "Log in, book two seats on the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines for himself and a friend (made-up name, National ID 00000000005), pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. Then cancel ONE of the two seats if the app allows it and check the refund in the wallet.",
+    "locale": "en-US",
+    "geo": [
+      34.7324,
+      36.7137
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "nour",
+    "platform": "android",
+    "profile": "Shop owner in Latakia, 35. Uses a tablet, switches between Arabic and English.",
+    "goal": "Log in, check the wallet balance and history, top up 25000 SYP with Stripe ((test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed), check the new balance, then send a Syriatel Cash top-up request of 10000 SYP with reference AI-TEST-NOUR and check it shows as pending. Switch the app language back and forth looking for untranslated text.",
+    "locale": "ar-SY",
+    "geo": [
+      35.5317,
+      35.7915
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 11",
+      "profile": "pixel_tablet",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "hadi",
+    "platform": "android",
+    "profile": "Spare-parts trader in Damascus, 47. Sends goods to Homs every week, Arabic, dark mode.",
+    "goal": "Log in and send a small parcel (a 2 kg box of spare parts) from Damascus to Homs on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines, paying from the wallet, to a made-up receiver. Then open the parcel, its tracking and its details. Try a second parcel on the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 7, Android 11",
+      "profile": "pixel_7",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "lina",
+    "platform": "android",
+    "profile": "Nurse in Damascus, 29. Pays with MTN Cash, slightly larger text, English.",
+    "goal": "Log in and book one seat on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines paying with MTN Cash (reference AI-TEST-LINA). Check the booking shows as waiting for payment and what the app tells her to do next.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 5, Android 11",
+      "profile": "pixel_5",
+      "android_api": 30,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "omar",
+    "platform": "android",
+    "profile": "Civil servant in Damascus, 52. Arabic, older small phone, slightly larger text, cautious.",
+    "goal": "Log in, try a discount code AITEST on a booking for the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines (report what happens), then book one seat paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then cancel that booking and check the refund in the wallet history.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "yara",
+    "platform": "android",
+    "profile": "Pharmacist in Hama, 38. Needs very large text, high contrast, English.",
+    "goal": "Log in and find help: open Contact support from the Account page, read the FAQ, terms and privacy pages, report a problem about a booking or trip, and check notifications. Report anything she cannot read at this text size.",
+    "locale": "en-US",
+    "geo": [
+      35.1318,
+      36.7578
+    ],
+    "device": {
+      "name": "Pixel 7, Android 11, 200% font",
+      "profile": "pixel_7",
+      "android_api": 30,
+      "font_scale": 2.0,
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "karim",
+    "platform": "android",
+    "profile": "Engineer in Damascus, 33. Arabic, dark mode, careful about his personal data.",
+    "goal": "Log in and go through the whole account area: edit the profile name to 'AI test Karim', open ID verification, favourites/saved passengers, language, notifications settings, referral, about pages and Contact support. Open change password, change phone and delete account but STOP before the final confirm.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "maya",
+    "platform": "android",
+    "profile": "Student in Damascus, 20. Arabic, browses a lot before deciding, weak mobile signal.",
+    "goal": "Log in, search several routes and dates, try the filters, sorting and seat types, then book one seat on the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Open the ticket. After the trip list, look for reviews and write one if the app allows.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 11",
+      "profile": "pixel_3a",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "light",
+      "network": "flaky"
+    }
+  },
+  {
+    "id": "khaled",
+    "platform": "android",
+    "profile": "Bus driver for Marqab Coast Lines, 45. Arabic, uses the crew app on the road, not technical.",
+    "goal": "Log in to the crew app and open the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines (you are its driver). Riders have been booking it for the last half hour: open the passenger list, refresh it, check passengers in by hand where the app allows it without the camera, open parcels, the trip check, report a problem (start text with 'AI test:'), emergency (do NOT call) and notifications. Only at the very end, start the trip and then end it.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 6, Android 11",
+      "profile": "pixel_6",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "samer",
+    "platform": "android",
+    "profile": "Ticket officer and parcel courier for Marqab Coast Lines, 31. Arabic, quick with phones.",
+    "goal": "Log in to the crew app (ticket officer and courier) for the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines. Open the passenger list and check passengers in by hand, open the parcels on the trip and the courier screens, mark a parcel picked up/delivered where possible, open trip cases and History. Do not start or end the trip (the driver does).",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "fadi",
+    "platform": "android",
+    "profile": "Bus driver for Barada Lines, 39. Uses the crew app in English, dark mode, small phone.",
+    "goal": "Log in to the crew app (English) and work the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines as its driver: passenger list (riders booked it), manual check-in, parcels, report, notifications, History. Only at the very end, start the trip and then end it.",
+    "locale": "en-US",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "rami",
+    "platform": "web",
+    "profile": "Operations manager of a new small bus company (AI Test Lines), 41, in Damascus. Uses the company panel on an office desktop, prefers Arabic.",
+    "goal": "Sign in to the operator panel (company 'AI Test Lines', empty) and set the company up from nothing: company profile, a bus with 20 seats (check the seat map really has 20), crew members (made-up names starting 'AI test'), a schedule/trip, prices, parcel settings, policies, then look at bookings, parcels, complaints, wallet, payouts and reports. Then check every Arabic screen for English left over.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Desktop Chrome",
+      "emulate": "Desktop Chrome",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "salma",
+    "platform": "web",
+    "profile": "Ticket agent at a small travel office near the Damascus Pullman garages, 34. Sells tickets to walk-in customers on a desktop, Arabic.",
+    "goal": "Sign in to the agent panel. Sell a ticket to a walk-in customer on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines (made-up name, National ID 00000000007), open the ticket, then book a parcel for a customer on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines, check the agent wallet and commissions, recharge the agent wallet with Stripe (card 4242 4242 4242 4242, any future expiry, any 3-digit code), and look at reports and the booking history.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Desktop Chrome",
+      "emulate": "Desktop Chrome",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "bilal",
+    "platform": "web",
+    "profile": "Part-time agent, 27, sells tickets from his phone at a shop in Tartus, prefers English.",
+    "goal": "Sign in to the agent panel on the phone. Sell two tickets on the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines (made-up names, National IDs 00000000008 and 00000000009), then cancel one, check the wallet and commission before and after, and try the parcel booking on the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines.",
+    "locale": "en-US",
+    "geo": [
+      34.889,
+      35.8866
+    ],
+    "device": {
+      "name": "iPhone 15, Safari (WebKit)",
+      "emulate": "iPhone 15",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "hala",
+    "platform": "web",
+    "profile": "Platform administrator at Busta, 39, Arabic and English, desktop, methodical.",
+    "goal": "Sign in as the platform admin (on the sign-in page pick the admin/owner role; your username is the 'Phone number' in briefs/login.md). Go through EVERY admin menu and page. Try the real admin flows on test data: approve or reject a pending top-up of an 'AI Tester' rider, look at the agents 'AI Agent One/Two' and the operator 'AI Test Lines', create a coupon named 'AITEST-ADMIN', send a custom notification titled 'AI test' to a single AI Tester only, open bookings, parcels, cases, reports, ledger, payouts, settings and system settings (open them, change nothing there except where the change is clearly test-only, and put back anything you change). Report broken pages, English left in Arabic and anything confusing.",
+    "locale": "ar-SY",
+    "geo": [
+      33.5138,
+      36.2765
+    ],
+    "device": {
+      "name": "Desktop Chrome",
+      "emulate": "Desktop Chrome",
+      "theme": "light"
+    }
   }
- },
- {
-  "id": "malik",
-  "platform": "android",
-  "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
-  "goal": "Reach the main feature as fast as possible, skipping optional steps.",
-  "locale": "en-US",
-  "geo": [
-   40.7128,
-   -74.006
-  ],
-  "device": {
-   "name": "Pixel 7, Android 14",
-   "profile": "pixel_7",
-   "android_api": 34,
-   "font_scale": 1.0,
-   "theme": "dark"
-  }
- },
- {
-  "id": "layla",
-  "platform": "android",
-  "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
-  "goal": "Do the main task end to end and check that text, icons and arrows are mirrored.",
-  "locale": "ar-EG",
-  "geo": [
-   30.0444,
-   31.2357
-  ],
-  "device": {
-   "name": "Pixel 6, Android 13",
-   "profile": "pixel_6",
-   "android_api": 33,
-   "font_scale": 1.15,
-   "theme": "light"
-  }
- },
- {
-  "id": "kenji",
-  "platform": "android",
-  "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
-  "goal": "Finish the main task in short sessions, leaving the app and coming back.",
-  "locale": "ja-JP",
-  "geo": [
-   35.6762,
-   139.6503
-  ],
-  "device": {
-   "name": "Pixel 4, Android 11",
-   "profile": "pixel_4",
-   "android_api": 30,
-   "font_scale": 1.0,
-   "theme": "dark",
-   "network": "flaky"
-  }
- },
- {
-  "id": "grace",
-  "platform": "android",
-  "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
-  "goal": "Read every screen and complete one task without zooming.",
-  "locale": "en-US",
-  "geo": [
-   41.8781,
-   -87.6298
-  ],
-  "device": {
-   "name": "Pixel 7, Android 14, 200% font",
-   "profile": "pixel_7",
-   "android_api": 34,
-   "font_scale": 2.0,
-   "theme": "light",
-   "increase_contrast": true
-  }
- },
- {
-  "id": "lucia",
-  "platform": "android",
-  "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
-  "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
-  "locale": "es-ES",
-  "geo": [
-   40.4168,
-   -3.7038
-  ],
-  "device": {
-   "name": "Pixel Tablet, Android 14",
-   "profile": "pixel_tablet",
-   "android_api": 34,
-   "font_scale": 1.0,
-   "theme": "light"
-  }
- },
- {
-  "id": "ravi",
-  "platform": "android",
-  "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
-  "goal": "Understand what the app is for and finish one task without English.",
-  "locale": "hi-IN",
-  "geo": [
-   28.6139,
-   77.209
-  ],
-  "device": {
-   "name": "Small phone, Android 10",
-   "profile": "Nexus 5X",
-   "android_api": 29,
-   "font_scale": 1.15,
-   "theme": "light"
-  }
- },
- {
-  "id": "olga",
-  "platform": "android",
-  "profile": "Translator, 36, reads Russian, spots clumsy wording and cut-off labels.",
-  "goal": "Go through every settings screen and check that each label fits.",
-  "locale": "ru-RU",
-  "geo": [
-   55.7558,
-   37.6173
-  ],
-  "device": {
-   "name": "Pixel 5, Android 12",
-   "profile": "pixel_5",
-   "android_api": 31,
-   "font_scale": 1.0,
-   "theme": "dark"
-  }
- },
- {
-  "id": "felipe",
-  "platform": "android",
-  "profile": "Delivery rider, 27, reads Portuguese, red-green color blind, cheap phone, taps fast between deliveries.",
-  "goal": "Get to the main feature as fast as possible and use it twice in a row.",
-  "locale": "pt-BR",
-  "geo": [
-   -23.5505,
-   -46.6333
-  ],
-  "device": {
-   "name": "Pixel 3a, Android 12",
-   "profile": "pixel_3a",
-   "android_api": 31,
-   "font_scale": 1.15,
-   "theme": "light",
-   "color_filter": "deuteranopia"
-  }
- },
- {
-  "id": "mehmet",
-  "platform": "android",
-  "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
-  "goal": "Fill every text field with Turkish characters, emoji and very long text.",
-  "locale": "tr-TR",
-  "geo": [
-   41.0082,
-   28.9784
-  ],
-  "device": {
-   "name": "Pixel 8, Android 15",
-   "profile": "pixel_8",
-   "android_api": 35,
-   "font_scale": 1.0,
-   "theme": "dark"
-  }
- },
- {
-  "id": "clara",
-  "platform": "ios",
-  "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
-  "goal": "Explore the app and judge whether it is worth paying for.",
-  "locale": "fr-FR",
-  "geo": [
-   48.8566,
-   2.3522
-  ],
-  "device": {
-   "simulator": "iPhone SE (3rd generation)",
-   "ios": 18,
-   "text_size": "large",
-   "theme": "light"
-  }
- },
- {
-  "id": "jonas",
-  "platform": "ios",
-  "profile": "Engineer, 45, uses an iPad with a large accessibility text size.",
-  "goal": "Complete the main task, then try to break it with odd inputs.",
-  "locale": "de-DE",
-  "geo": [
-   52.52,
-   13.405
-  ],
-  "device": {
-   "simulator": "iPad Air 11-inch (M2)",
-   "ios": 18,
-   "text_size": "accessibility-extra-large",
-   "theme": "dark"
-  }
- },
- {
-  "id": "noah",
-  "platform": "ios",
-  "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
-  "goal": "Do the main task quickly between two meetings.",
-  "locale": "en-US",
-  "geo": [
-   30.2672,
-   -97.7431
-  ],
-  "device": {
-   "simulator": "iPhone 16 Pro Max",
-   "ios": 18,
-   "text_size": "extra-extra-extra-large",
-   "theme": "light"
-  }
- },
- {
-  "id": "yuki",
-  "platform": "ios",
-  "profile": "Student, 20, reads Japanese, dark mode, expects a polished app.",
-  "goal": "Explore everything and decide whether she would recommend it to a friend.",
-  "locale": "ja-JP",
-  "geo": [
-   34.6937,
-   135.5023
-  ],
-  "device": {
-   "simulator": "iPhone 16",
-   "ios": 18,
-   "text_size": "medium",
-   "theme": "dark"
-  }
- },
- {
-  "id": "amira",
-  "platform": "ios",
-  "profile": "Product manager, 31, reads Arabic, expects a mirrored right-to-left layout.",
-  "goal": "Complete the main task and check that navigation, icons and numbers read right to left.",
-  "locale": "ar-SA",
-  "geo": [
-   24.7136,
-   46.6753
-  ],
-  "device": {
-   "simulator": "iPhone 16 Pro",
-   "ios": 18,
-   "text_size": "large",
-   "theme": "light"
-  }
- },
- {
-  "id": "mateo",
-  "platform": "ios",
-  "profile": "Musician, 26, reads Spanish, holds an iPad mini in one hand.",
-  "goal": "Use the main feature, leave the app in the middle of it, then come back.",
-  "locale": "es-MX",
-  "geo": [
-   19.4326,
-   -99.1332
-  ],
-  "device": {
-   "simulator": "iPad mini (A17 Pro)",
-   "ios": 18,
-   "text_size": "large",
-   "theme": "light"
-  }
- },
- {
-  "id": "sven",
-  "platform": "ios",
-  "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
-  "goal": "Complete one task: every button must stay readable and reachable.",
-  "locale": "sv-SE",
-  "geo": [
-   59.3293,
-   18.0686
-  ],
-  "device": {
-   "simulator": "iPhone SE (3rd generation)",
-   "ios": 18,
-   "text_size": "accessibility-extra-extra-extra-large",
-   "theme": "dark",
-   "increase_contrast": true,
-   "reduce_motion": true
-  }
- },
- {
-  "id": "giulia",
-  "platform": "ios",
-  "profile": "Lawyer, 55, reads Italian, larger accessibility text, reads every word.",
-  "goal": "Read every screen, including the fine print, and check that no text is cut off.",
-  "locale": "it-IT",
-  "geo": [
-   41.9028,
-   12.4964
-  ],
-  "device": {
-   "simulator": "iPhone 16 Plus",
-   "ios": 18,
-   "text_size": "accessibility-medium",
-   "theme": "light"
-  }
- },
- {
-  "id": "minjun",
-  "platform": "ios",
-  "profile": "Architect, 33, reads Korean, big iPad with small text, likes dense layouts.",
-  "goal": "Use the app on the big screen and report wasted space or stretched layouts.",
-  "locale": "ko-KR",
-  "geo": [
-   37.5665,
-   126.978
-  ],
-  "device": {
-   "simulator": "iPad Pro 13-inch (M4)",
-   "ios": 18,
-   "text_size": "small",
-   "theme": "dark"
-  }
- },
- {
-  "id": "wei",
-  "platform": "ios",
-  "profile": "Accountant, 45, reads Simplified Chinese, careful, checks every number.",
-  "goal": "Complete the main task and check translations, dates and number formats.",
-  "locale": "zh-CN",
-  "geo": [
-   31.2304,
-   121.4737
-  ],
-  "device": {
-   "simulator": "iPhone 16e",
-   "ios": 18,
-   "text_size": "extra-large",
-   "theme": "light"
-  }
- },
- {
-  "id": "tom",
-  "platform": "web",
-  "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
-  "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
-  "locale": "en-GB",
-  "geo": [
-   51.5072,
-   -0.1276
-  ],
-  "device": {
-   "name": "iPhone SE, Safari (WebKit)",
-   "emulate": "iPhone SE",
-   "theme": "light"
-  }
- },
- {
-  "id": "amelie",
-  "platform": "web",
-  "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
-  "goal": "Understand the main offer and compare the options before deciding.",
-  "locale": "fr-FR",
-  "geo": [
-   45.764,
-   4.8357
-  ],
-  "device": {
-   "name": "Pixel 7, Chrome (Chromium)",
-   "emulate": "Pixel 7",
-   "theme": "dark"
-  }
- },
- {
-  "id": "lena",
-  "platform": "web",
-  "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
-  "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
-  "locale": "de-DE",
-  "geo": [
-   52.52,
-   13.405
-  ],
-  "device": {
-   "name": "iPhone 15 Pro Max, Safari (WebKit)",
-   "emulate": "iPhone 15 Pro Max",
-   "theme": "light",
-   "reduce_motion": true
-  }
- },
- {
-  "id": "arjun",
-  "platform": "web",
-  "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
-  "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
-  "locale": "en-IN",
-  "geo": [
-   12.9716,
-   77.5946
-  ],
-  "device": {
-   "name": "Galaxy S24, Chrome (Chromium)",
-   "emulate": "Galaxy S24",
-   "theme": "light",
-   "increase_contrast": true
-  }
- },
- {
-  "id": "rania",
-  "platform": "android",
-  "profile": "Teacher in Damascus, 41. Reads Arabic only, uses large text, careful with money, not technical.",
-  "goal": "Log in, book one seat for herself on today's 17:55 trip from Damascus to Tartus with Barada Lines, paying from the wallet, then open the ticket and check the date, seat, price and QR code.",
-  "locale": "ar-SY",
-  "geo": [
-   33.5138,
-   36.2765
-  ],
-  "device": {
-   "name": "Pixel 6, Android 11, large text",
-   "profile": "pixel_6",
-   "android_api": 30,
-   "font_scale": 1.3,
-   "theme": "light"
-  }
- },
- {
-  "id": "sami",
-  "platform": "android",
-  "profile": "University student in Homs, 22. Impatient, uses the app in English, dark mode, small old phone.",
-  "goal": "Log in, book two seats on today's 18:10 trip from Tartus to Hama with Marqab Coast Lines for himself and a friend, paying from the wallet. Keep this booking (the bus crew will check them in). Open the ticket and My trips.",
-  "locale": "en-US",
-  "geo": [
-   34.7324,
-   36.7137
-  ],
-  "device": {
-   "name": "Small phone, Android 11",
-   "profile": "Nexus 5",
-   "android_api": 30,
-   "font_scale": 1.0,
-   "theme": "dark"
-  }
- },
- {
-  "id": "nour",
-  "platform": "android",
-  "profile": "Shop owner in Latakia, 35. Uses a tablet, switches between Arabic and English.",
-  "goal": "Log in, check the wallet balance and history, top up 25000 SYP with Stripe (card 4242 4242 4242 4242, any future expiry, any 3-digit code) and check the balance and history update, then send a 50000 SYP Syriatel Cash top-up with reference AI-TEST and check it shows as pending, then open notification settings and switch the language to English and back, looking for untranslated text.",
-  "locale": "ar-SY",
-  "geo": [
-   35.5317,
-   35.7915
-  ],
-  "device": {
-   "name": "Pixel Tablet, Android 11",
-   "profile": "pixel_tablet",
-   "android_api": 30,
-   "font_scale": 1.0,
-   "theme": "light"
-  }
- },
- {
-  "id": "hadi",
-  "platform": "android",
-  "profile": "Spare-parts trader in Damascus, 47. Sends goods to Homs every week, Arabic, dark mode.",
-  "goal": "Log in and send a small parcel (a 2 kg box of spare parts) from Damascus to Homs, paying from the wallet. Then open the parcel's tracking and details, and check the price matches what you were shown.",
-  "locale": "ar-SY",
-  "geo": [
-   33.5138,
-   36.2765
-  ],
-  "device": {
-   "name": "Pixel 7, Android 11",
-   "profile": "pixel_7",
-   "android_api": 30,
-   "font_scale": 1.0,
-   "theme": "dark"
-  }
- },
- {
-  "id": "lina",
-  "platform": "android",
-  "profile": "Nurse in Damascus, 29. Pays with MTN Cash, slightly larger text, English.",
-  "goal": "Log in and book one seat on today's 18:10 trip from Tartus to Hama with Marqab Coast Lines, paying with Stripe (card 4242 4242 4242 4242, any future expiry, any 3-digit code). Check the ticket, My trips and the payment in the history. Then book a second seat paying with MTN Cash and transfer reference AI-TEST, and check it shows as waiting for confirmation.",
-  "locale": "en-US",
-  "geo": [
-   33.5138,
-   36.2765
-  ],
-  "device": {
-   "name": "Pixel 5, Android 11",
-   "profile": "pixel_5",
-   "android_api": 30,
-   "font_scale": 1.15,
-   "theme": "light"
-  }
- },
- {
-  "id": "omar",
-  "platform": "android",
-  "profile": "Civil servant in Damascus, 52. Arabic, older small phone, slightly larger text, cautious.",
-  "goal": "Log in, try a discount code AITEST on a booking for today's 17:55 trip from Damascus to Tartus with Barada Lines, then book one seat paying with Stripe (card 4242 4242 4242 4242, any future expiry, any 3-digit code). Then cancel that booking, read the refund rules, and check where the refund went (wallet or card) and that the amounts add up.",
-  "locale": "ar-SY",
-  "geo": [
-   33.5138,
-   36.2765
-  ],
-  "device": {
-   "name": "Small phone, Android 10",
-   "profile": "Nexus 5X",
-   "android_api": 29,
-   "font_scale": 1.15,
-   "theme": "light"
-  }
- },
- {
-  "id": "yara",
-  "platform": "android",
-  "profile": "Pharmacist in Hama, 38. Needs very large text, high contrast, English.",
-  "goal": "Log in and find help: read the FAQ, terms and privacy pages, send a support message, report a problem with a trip, and open the notifications list. Judge whether every screen is readable at your text size.",
-  "locale": "en-US",
-  "geo": [
-   35.1318,
-   36.7578
-  ],
-  "device": {
-   "name": "Pixel 7, Android 11, 200% font",
-   "profile": "pixel_7",
-   "android_api": 30,
-   "font_scale": 2.0,
-   "theme": "light",
-   "increase_contrast": true
-  }
- },
- {
-  "id": "karim",
-  "platform": "android",
-  "profile": "Engineer in Damascus, 33. Arabic, dark mode, careful about his personal data.",
-  "goal": "Log in and go through the whole account area: edit the profile, open ID verification, notification preferences and language, and open the change password, change phone and delete account screens, stopping before the final confirm.",
-  "locale": "ar-SY",
-  "geo": [
-   33.5138,
-   36.2765
-  ],
-  "device": {
-   "name": "Pixel 4, Android 11",
-   "profile": "pixel_4",
-   "android_api": 30,
-   "font_scale": 1.0,
-   "theme": "dark"
-  }
- },
- {
-  "id": "maya",
-  "platform": "android",
-  "profile": "Student in Damascus, 20. Arabic, browses a lot before deciding, weak mobile signal.",
-  "goal": "Log in, search several routes and dates, try the filters, sorting and seat types, then book one seat on today's 18:10 trip from Tartus to Hama with Marqab Coast Lines paying from the wallet. Then look for a way to rate or review a trip.",
-  "locale": "ar-SY",
-  "geo": [
-   33.5138,
-   36.2765
-  ],
-  "device": {
-   "name": "Pixel 3a, Android 11",
-   "profile": "pixel_3a",
-   "android_api": 30,
-   "font_scale": 1.0,
-   "theme": "light",
-   "network": "flaky"
-  }
- },
- {
-  "id": "khaled",
-  "platform": "android",
-  "profile": "Bus driver for Marqab Coast Lines, 45. Arabic, uses the crew app on the road, not technical.",
-  "goal": "Log in to the crew app and open today's 18:10 trip from Tartus to Hama. Open the trip details and the passenger list (riders are booking it right now, so refresh it a few times), check passengers in by hand where the app allows it without the camera, go through the trip check, parcels, report a problem, emergency (do not call) and notifications. Leave Start trip for the very end, then start and end the trip.",
-  "locale": "ar-SY",
-  "geo": [
-   33.5138,
-   36.2765
-  ],
-  "device": {
-   "name": "Pixel 6, Android 11",
-   "profile": "pixel_6",
-   "android_api": 30,
-   "font_scale": 1.0,
-   "theme": "light"
-  }
- },
- {
-  "id": "samer",
-  "platform": "android",
-  "profile": "Ticket officer and parcel courier for Marqab Coast Lines, 31. Arabic, quick with phones.",
-  "goal": "Log in to the crew app and work today's 18:10 trip from Tartus to Hama as the ticket officer: open the passenger list (riders are booking it now, refresh it), check passengers in by hand where possible, then look at the parcels and courier screens, trip cases, notifications and the profile.",
-  "locale": "ar-SY",
-  "geo": [
-   33.5138,
-   36.2765
-  ],
-  "device": {
-   "name": "Pixel 5, Android 12",
-   "profile": "pixel_5",
-   "android_api": 31,
-   "font_scale": 1.15,
-   "theme": "light"
-  }
- },
- {
-  "id": "fadi",
-  "platform": "android",
-  "profile": "Bus driver for Barada Lines, 39. Uses the crew app in English, dark mode, small phone.",
-  "goal": "Log in to the crew app and work today's 17:55 trip from Damascus to Tartus: trip details, passenger list (riders are booking it now, refresh it), check-in by hand where possible, trip check, history, report a problem and settings. Leave Start trip for the very end, then start and end the trip.",
-  "locale": "en-US",
-  "geo": [
-   33.5138,
-   36.2765
-  ],
-  "device": {
-   "name": "Small phone, Android 11",
-   "profile": "Nexus 5",
-   "android_api": 30,
-   "font_scale": 1.0,
-   "theme": "dark"
-  }
- },
- {
-  "id": "rami",
-  "platform": "web",
-  "profile": "Operations manager of a new small bus company (AI Test Lines), 41, in Damascus. Uses the company panel on an office desktop, prefers Arabic.",
-  "goal": "Sign in to the operator panel and set the company up from nothing: company profile and settings, a bus with its seat layout, boarding and dropping points, a route with prices, a trip for tomorrow, crew (driver and ticket officer), cancellation policy, parcel prices. Then look at bookings, passengers, parcels, reports and complaints, wallet, payouts and statements.",
-  "locale": "ar-SY",
-  "geo": [
-   33.5138,
-   36.2765
-  ],
-  "device": {
-   "name": "Desktop Chrome",
-   "emulate": "Desktop Chrome",
-   "theme": "light"
-  }
- },
- {
-  "id": "salma",
-  "platform": "web",
-  "profile": "Ticket agent at a small travel office near the Damascus Pullman garages, 34. Sells tickets to walk-in customers on a desktop, Arabic.",
-  "goal": "Sign in to the agent panel. Sell a ticket to a walk-in customer on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines (made-up name, National ID 00000000005), print or open the ticket, then book a parcel for a customer, check the agent wallet and commissions, recharge the agent wallet with Stripe (card 4242 4242 4242 4242, any future expiry, any 3-digit code), and look at reports and the booking history.",
-  "locale": "ar-SY",
-  "geo": [
-   33.5138,
-   36.2765
-  ],
-  "device": {
-   "name": "Desktop Chrome",
-   "emulate": "Desktop Chrome",
-   "theme": "light"
-  }
- },
- {
-  "id": "bilal",
-  "platform": "web",
-  "profile": "Part-time agent, 27, sells tickets from his phone at a shop in Tartus, prefers English.",
-  "goal": "Sign in to the agent panel on the phone. Sell two tickets on the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines for two walk-in customers (made-up names, National IDs 00000000006 and 00000000007), then cancel one of them and check the refund and commission, then look at the wallet, statements and settings on this small screen.",
-  "locale": "en-US",
-  "geo": [
-   34.889,
-   35.8866
-  ],
-  "device": {
-   "name": "iPhone 15, Safari (WebKit)",
-   "emulate": "iPhone 15",
-   "theme": "light"
-  }
- }
 ]

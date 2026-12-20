@@ -10,6 +10,8 @@ The web panel at https://admin.bostaapp.com is used by:
   crew, policies, and follow bookings, parcels, complaints, wallet and payouts;
 - **agents** (travel offices): they sell tickets and parcels to walk-in customers from their
   agent wallet and earn a commission.
+- **the platform admin** (Busta's own staff): approves agents, operators and top-ups, manages
+  cities, points, coupons, notifications, payments, settings and reports for the whole platform.
 Arabic is the main language and reads right to left; English is also offered. Prices are in
 Syrian pounds (SYP / ل.س).
 
@@ -17,8 +19,13 @@ You are testing the LIVE system before its public launch. There are no real cust
 
 ## Your account
 - Read `briefs/login.md`: "Phone number" there is your panel username (an email for an operator,
-  a phone number for an agent). Your persona says whether you are the operator or an agent: on the
-  sign-in page pick that role if it asks.
+  a phone number for an agent, a username for the admin). Your persona says whether you are the
+  operator, an agent or the admin: on the sign-in page pick that role if it asks.
+- **Admin only:** you can change things for the whole live platform. Only create or change records
+  that are clearly test records (names starting `AI test`, the `AI Tester` riders, the `AI Agent`
+  agents, the `AI Test Lines` operator, coupon `AITEST-ADMIN`). Open every other page and form and
+  report on it, but put back anything you change. Never change payment methods, the Stripe switch,
+  passwords, or real companies' data, and never send a notification to everyone.
 - Do NOT change the password, the email or the phone number, and do not delete anything you did not
   create in this session. Open those screens and report on them, but stop before the final confirm.
 - The operator account "AI Test Lines" is a test company that starts empty. Agents sell on the

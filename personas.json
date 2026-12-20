@@ -658,7 +658,7 @@
   "id": "salma",
   "platform": "web",
   "profile": "Ticket agent at a small travel office near the Damascus Pullman garages, 34. Sells tickets to walk-in customers on a desktop, Arabic.",
-  "goal": "Sign in to the agent panel. Sell a ticket to a walk-in customer on today's 18:10 trip from Tartus to Hama with Marqab Coast Lines (made-up name, National ID 00000000005), print or open the ticket, then book a parcel for a customer, check the agent wallet and commissions, recharge the agent wallet with Stripe (card 4242 4242 4242 4242, any future expiry, any 3-digit code), and look at reports and the booking history.",
+  "goal": "Sign in to the agent panel. Sell a ticket to a walk-in customer on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines (made-up name, National ID 00000000005), print or open the ticket, then book a parcel for a customer, check the agent wallet and commissions, recharge the agent wallet with Stripe (card 4242 4242 4242 4242, any future expiry, any 3-digit code), and look at reports and the booking history.",
   "locale": "ar-SY",
   "geo": [
    33.5138,
@@ -674,7 +674,7 @@
   "id": "bilal",
   "platform": "web",
   "profile": "Part-time agent, 27, sells tickets from his phone at a shop in Tartus, prefers English.",
-  "goal": "Sign in to the agent panel on the phone. Sell two tickets on today's 17:55 trip from Damascus to Tartus with Barada Lines for two walk-in customers (made-up names, National IDs 00000000006 and 00000000007), then cancel one of them and check the refund and commission, then look at the wallet, statements and settings on this small screen.",
+  "goal": "Sign in to the agent panel on the phone. Sell two tickets on the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines for two walk-in customers (made-up names, National IDs 00000000006 and 00000000007), then cancel one of them and check the refund and commission, then look at the wallet, statements and settings on this small screen.",
   "locale": "en-US",
   "geo": [
    34.889,

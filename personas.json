@@ -21,7 +21,7 @@
     "id": "malik",
     "platform": "android",
     "profile": "Student in Damascus, 21, impatient, skips anything optional.",
-    "goal": "Log in and get a ticket as fast as possible: book one seat on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines, pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. Then book the same trip again for a friend in as few taps as possible.",
+    "goal": "سجّل الدخول واحجز مقعداً واحداً في رحلة الساعة 07:10 يوم 22 كانون الأول من دمشق إلى حماة مع شركة بردى (Barada Lines). اترك خيار الدفع من المحفظة مطفأً وادفع بالبطاقة عبر Stripe (بطاقة الاختبار 4242 4242 4242 4242، أي تاريخ انتهاء مستقبلي، أي رمز من 3 أرقام). إذا كانت صفحة Stripe بطيئة انتظر حتى دقيقة. بعد الدفع تأكد أن التذكرة ظهرت في حجوزاتي بتاريخ الرحلة الصحيح، وأن رصيد المحفظة لم يتغير (سجّله قبل الدفع). صِف بالضبط ما عرضه التطبيق بعد الضغط على ادفع.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -149,7 +149,7 @@
     "id": "felipe",
     "platform": "android",
     "profile": "Engineer, 33, red-green colour blind, English.",
-    "goal": "Log in and book one seat on the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines, pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. Then do it again for a second seat. Watch for anything that relies on red/green colour only (seat map, statuses, buttons).",
+    "goal": "Log in and book one seat on the 07:50 trip on 22 December from Damascus to Aleppo with Barada Lines. Leave 'pay from wallet' OFF and pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. After paying, check that a ticket appears in My bookings with the right trip date, open it and the ticket PDF, and check the wallet balance did NOT change (note it before paying). Report exactly what the app showed after Pay.",
     "locale": "en-US",
     "geo": [
       33.5138,

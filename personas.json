@@ -3,7 +3,7 @@
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
-    "goal": "Create an account and set up her first item without help.",
+    "goal": "Without logging in: open the Busta rider app fresh, go through the welcome/onboarding, pick a language, then try to create an account with a made-up name starting 'AI test', the e-mail ai-test@example.com and phone 0900000000. Stop at the verification-code screen (you cannot read the code) and report every step's clarity, errors and validation messages. Also open Forgot password and the terms/privacy links from the sign-up screens.",
     "locale": "en-GB",
     "geo": [
       51.5072,
@@ -21,7 +21,7 @@
     "id": "malik",
     "platform": "android",
     "profile": "Student in Damascus, 21, impatient, skips anything optional.",
-    "goal": "سجّل الدخول واحجز مقعداً واحداً في رحلة الساعة 07:10 يوم 22 كانون الأول من دمشق إلى حماة مع شركة بردى (Barada Lines). اترك خيار الدفع من المحفظة مطفأً وادفع بالبطاقة عبر Stripe (بطاقة الاختبار 4242 4242 4242 4242، أي تاريخ انتهاء مستقبلي، أي رمز من 3 أرقام). إذا كانت صفحة Stripe بطيئة انتظر حتى دقيقة. بعد الدفع تأكد أن التذكرة ظهرت في حجوزاتي بتاريخ الرحلة الصحيح، وأن رصيد المحفظة لم يتغير (سجّله قبل الدفع). صِف بالضبط ما عرضه التطبيق بعد الضغط على ادفع.",
+    "goal": "سجّل الدخول واحجز مقعداً واحداً في رحلة الساعة 09:45 يوم 22 كانون الأول من دمشق إلى حمص مع شركة مرقب (Marqab Coast Lines). اترك خيار الدفع من المحفظة مطفأً وادفع بالبطاقة عبر Stripe (بطاقة الاختبار 4242 4242 4242 4242، أي تاريخ انتهاء مستقبلي، أي رمز من 3 أرقام). تأكد أن التذكرة ظهرت في حجوزاتي بتاريخ الرحلة الصحيح وأن رصيد المحفظة لم يتغير. ثم افتح التذكرة وملف PDF، وتحقق من الأرقام والتواريخ من اليمين إلى اليسار.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -39,7 +39,7 @@
     "id": "layla",
     "platform": "android",
     "profile": "Nurse in Homs, 29, Arabic only, travels with her mother.",
-    "goal": "Log in (Arabic) and book two seats on the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines for herself and her mother (made-up name, National ID 00000000006), paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Check that numbers, dates, arrows and the seat map read correctly right to left. Open the ticket.",
+    "goal": "Log in (Arabic) and book two seats on the 12:10 trip on 22 December from Damascus to Latakia with Marqab Coast Lines for herself and her mother (made-up name, National ID 00000000006), paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Check that numbers, dates, arrows and the seat map read correctly right to left. Open the ticket.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -57,7 +57,7 @@
     "id": "kenji",
     "platform": "android",
     "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
-    "goal": "Finish the main task in short sessions, leaving the app and coming back.",
+    "goal": "Without logging in: browse as a guest. Search trips from Damascus to Homs for 22 December, open several trips, the seat map and the operator details, and try to book (see what the app asks for). Leave the app in the middle and come back several times on the flaky network; report anything lost, stuck or confusing.",
     "locale": "ja-JP",
     "geo": [
       35.6762,
@@ -76,16 +76,16 @@
     "id": "grace",
     "platform": "android",
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
-    "goal": "Read every screen and complete one task without zooming.",
+    "goal": "Without logging in, at 200% text: read every screen you can reach as a guest (welcome, language, sign-in, sign-up, forgot password, trip search, trip results, trip details, seat map, terms, privacy, about) and report any text that is cut, overlapping or needs zooming, and any button you cannot reach.",
     "locale": "en-US",
     "geo": [
       41.8781,
       -87.6298
     ],
     "device": {
-      "name": "Pixel 7, Android 14, 200% font",
+      "name": "Pixel 7, Android 11, 200% font",
       "profile": "pixel_7",
-      "android_api": 34,
+      "android_api": 30,
       "font_scale": 2.0,
       "theme": "light",
       "increase_contrast": true
@@ -95,16 +95,16 @@
     "id": "lucia",
     "platform": "android",
     "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
-    "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
+    "goal": "Without logging in, on the tablet: search trips from Damascus to Latakia for 22 December, compare results, open trip details and the seat map, and judge whether each screen uses the big screen well (narrow centred column, stretched images, tiny targets). Rotate to landscape and repeat.",
     "locale": "es-ES",
     "geo": [
       40.4168,
       -3.7038
     ],
     "device": {
-      "name": "Pixel Tablet, Android 14",
+      "name": "Pixel Tablet, Android 11",
       "profile": "pixel_tablet",
-      "android_api": 34,
+      "android_api": 30,
       "font_scale": 1.0,
       "theme": "light"
     }
@@ -113,7 +113,7 @@
     "id": "ravi",
     "platform": "android",
     "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
-    "goal": "Understand what the app is for and finish one task without English.",
+    "goal": "Without logging in and without English: switch the app to Arabic, understand what Busta is for, and search trips from Damascus to Aleppo for 22 December. Report any English words left on Arabic screens, wrong right-to-left order of numbers, dates or arrows, and anything you could not understand.",
     "locale": "hi-IN",
     "geo": [
       28.6139,
@@ -149,7 +149,7 @@
     "id": "felipe",
     "platform": "android",
     "profile": "Engineer, 33, red-green colour blind, English.",
-    "goal": "Log in and book one seat on the 07:50 trip on 22 December from Damascus to Aleppo with Barada Lines. Leave 'pay from wallet' OFF and pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. After paying, check that a ticket appears in My bookings with the right trip date, open it and the ticket PDF, and check the wallet balance did NOT change (note it before paying). Report exactly what the app showed after Pay.",
+    "goal": "Log in and book one seat on the 09:05 trip on 22 December from Damascus to Latakia with Barada Lines. Leave 'pay from wallet' OFF and pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute. Note the wallet balance before paying and check it did NOT change. Then open the ticket and its PDF, check the trip date, and try cancelling a second card-paid booking to see the refund summary. Watch for anything that relies on red/green colour only.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -186,7 +186,7 @@
     "id": "clara",
     "platform": "ios",
     "profile": "Designer, 34, English, notices every misaligned pixel.",
-    "goal": "Log in (English) and book one seat on the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then judge every screen of the booking flow on this small iPhone: alignment, spacing, cut text, keyboard covering fields.",
+    "goal": "Log in (English) and book one seat on the 12:10 trip on 22 December from Damascus to Latakia with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then judge every screen of the booking flow on this small iPhone: alignment, spacing, cut text, keyboard covering fields.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -203,7 +203,7 @@
     "id": "jonas",
     "platform": "ios",
     "profile": "QA engineer, 35, English, tries to break forms.",
-    "goal": "Log in (English) on the iPad and book one seat on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then try to break the forms with odd input (empty fields, letters in numbers, very long names, wrong National ID lengths). Start any text with 'AI test:'.",
+    "goal": "Log in (English) on the iPad and book one seat on the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then try to break the forms with odd input (empty fields, letters in numbers, very long names, wrong National ID lengths). Start any text with 'AI test:'.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -220,7 +220,7 @@
     "id": "noah",
     "platform": "ios",
     "profile": "Sales manager, 40, English, very large text, always in a hurry.",
-    "goal": "Log in (English) and book one seat on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines quickly, pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. Report anything unreadable at this very large text size.",
+    "goal": "Log in (English) and book one seat on the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines quickly, pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. Report anything unreadable at this very large text size.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -237,7 +237,7 @@
     "id": "yuki",
     "platform": "ios",
     "profile": "Student, 23, English, explores everything.",
-    "goal": "Log in (English), explore every tab of the app, then send a parcel (1 kg documents) on the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines paying from the wallet, and open its tracking. Decide whether she would recommend the app.",
+    "goal": "Log in (English), explore every tab of the app, then send a parcel (1 kg documents) on the 12:10 trip on 22 December from Damascus to Latakia with Marqab Coast Lines paying from the wallet, and open its tracking. Decide whether she would recommend the app.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -254,7 +254,7 @@
     "id": "amira",
     "platform": "ios",
     "profile": "Teacher in Latakia, 36, Arabic only.",
-    "goal": "Log in (Arabic) and book one seat on the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Check that navigation, back arrows, icons, numbers and the seat map are correct right to left. Open the ticket and its QR code.",
+    "goal": "Log in (Arabic) and book one seat on the 12:10 trip on 22 December from Damascus to Latakia with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Check that navigation, back arrows, icons, numbers and the seat map are correct right to left. Open the ticket and its QR code.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -271,7 +271,7 @@
     "id": "mateo",
     "platform": "ios",
     "profile": "Father of three, 42, English, gets interrupted all the time.",
-    "goal": "Log in (English) on the iPad mini, start a booking on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines, leave the app half way (go to the home screen), come back and finish it paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then cancel it and check the refund.",
+    "goal": "Log in (English) on the iPad mini, start a booking on the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines, leave the app half way (go to the home screen), come back and finish it paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then cancel it and check the refund.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -288,7 +288,7 @@
     "id": "sven",
     "platform": "ios",
     "profile": "Bus driver for Marqab Coast Lines, 58, Arabic, poor eyesight, largest text.",
-    "goal": "Log in to the crew app on this small iPhone with the largest text and work the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines as its driver: passenger list, manual check-in, parcels, report, emergency (do NOT call), History. Every button must stay readable and reachable. Only at the very end, start the trip and then end it.",
+    "goal": "Log in to the crew app on this small iPhone with the largest text and work the 12:10 trip on 22 December from Damascus to Latakia with Marqab Coast Lines as its driver: passenger list, manual check-in, parcels, report, emergency (do NOT call), History. Every button must stay readable and reachable. Only at the very end, start the trip and then end it.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -324,7 +324,7 @@
     "id": "minjun",
     "platform": "ios",
     "profile": "Ticket officer and courier for Marqab Coast Lines, 30, English, uses a big tablet.",
-    "goal": "Log in to the crew app on the iPad (ticket officer and courier) for the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines: passenger list, manual check-in, parcels and courier screens, trip cases, History. Report wasted space or stretched layouts. Do not start or end the trip.",
+    "goal": "Log in to the crew app on the iPad (ticket officer and courier) for the 12:10 trip on 22 December from Damascus to Latakia with Marqab Coast Lines: passenger list, manual check-in, parcels and courier screens, trip cases, History. Report wasted space or stretched layouts. Do not start or end the trip.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -341,7 +341,7 @@
     "id": "wei",
     "platform": "ios",
     "profile": "Analyst, 31, English, checks numbers and dates.",
-    "goal": "Log in (English) and book one seat on the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Check dates, times, prices and number formats everywhere, and the wallet balance before and after.",
+    "goal": "Log in (English) and book one seat on the 09:05 trip on 22 December from Damascus to Latakia with Barada Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Check dates, times, prices and number formats everywhere, and the wallet balance before and after.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -424,7 +424,7 @@
     "id": "rania",
     "platform": "android",
     "profile": "Teacher in Damascus, 41. Reads Arabic only, uses large text, careful with money, not technical.",
-    "goal": "Log in, book one seat for herself on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then open the ticket and check the date, seat, price and QR code. Keep the booking.",
+    "goal": "Log in, book one seat for herself on the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then open the ticket and check the date, seat, price and QR code. Keep the booking.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -442,7 +442,7 @@
     "id": "sami",
     "platform": "android",
     "profile": "University student in Homs, 22. Impatient, uses the app in English, dark mode, small old phone.",
-    "goal": "Log in, book two seats on the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines for himself and a friend (made-up name, National ID 00000000005), pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. Then cancel ONE of the two seats if the app allows it and check the refund in the wallet.",
+    "goal": "Log in, book two seats on the 09:05 trip on 22 December from Damascus to Latakia with Barada Lines for himself and a friend (made-up name, National ID 00000000005), pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. Then cancel ONE of the two seats if the app allows it and check the refund in the wallet.",
     "locale": "en-US",
     "geo": [
       34.7324,
@@ -478,7 +478,7 @@
     "id": "hadi",
     "platform": "android",
     "profile": "Spare-parts trader in Damascus, 47. Sends goods to Homs every week, Arabic, dark mode.",
-    "goal": "Log in and send a small parcel (a 2 kg box of spare parts) from Damascus to Homs on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines, paying from the wallet, to a made-up receiver. Then open the parcel, its tracking and its details. Try a second parcel on the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines.",
+    "goal": "Log in and send a small parcel (a 2 kg box of spare parts) from Damascus to Homs on the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines, paying from the wallet, to a made-up receiver. Then open the parcel, its tracking and its details. Try a second parcel on the 12:10 trip on 22 December from Damascus to Latakia with Marqab Coast Lines.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -496,7 +496,7 @@
     "id": "lina",
     "platform": "android",
     "profile": "Nurse in Damascus, 29. Pays with MTN Cash, slightly larger text, English.",
-    "goal": "Log in and book one seat on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines paying with MTN Cash (reference AI-TEST-LINA). Check the booking shows as waiting for payment and what the app tells her to do next.",
+    "goal": "Log in and book one seat on the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines paying with MTN Cash (reference AI-TEST-LINA). Check the booking shows as waiting for payment and what the app tells her to do next.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -514,7 +514,7 @@
     "id": "omar",
     "platform": "android",
     "profile": "Civil servant in Damascus, 52. Arabic, older small phone, slightly larger text, cautious.",
-    "goal": "Log in, try a discount code AITEST on a booking for the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines (report what happens), then book one seat paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then cancel that booking and check the refund in the wallet history.",
+    "goal": "Log in, try a discount code AITEST on a booking for the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines (report what happens), then book one seat paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then cancel that booking and check the refund in the wallet history.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -569,7 +569,7 @@
     "id": "maya",
     "platform": "android",
     "profile": "Student in Damascus, 20. Arabic, browses a lot before deciding, weak mobile signal.",
-    "goal": "Log in, search several routes and dates, try the filters, sorting and seat types, then book one seat on the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Open the ticket. After the trip list, look for reviews and write one if the app allows.",
+    "goal": "Log in, search several routes and dates, try the filters, sorting and seat types, then book one seat on the 09:05 trip on 22 December from Damascus to Latakia with Barada Lines paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Open the ticket. After the trip list, look for reviews and write one if the app allows.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -588,7 +588,7 @@
     "id": "khaled",
     "platform": "android",
     "profile": "Bus driver for Marqab Coast Lines, 45. Arabic, uses the crew app on the road, not technical.",
-    "goal": "Log in to the crew app and open the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines (you are its driver). Riders have been booking it for the last half hour: open the passenger list, refresh it, check passengers in by hand where the app allows it without the camera, open parcels, the trip check, report a problem (start text with 'AI test:'), emergency (do NOT call) and notifications. Only at the very end, start the trip and then end it.",
+    "goal": "Log in to the crew app and open the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines (you are its driver). Riders have been booking it for the last half hour: open the passenger list, refresh it, check passengers in by hand where the app allows it without the camera, open parcels, the trip check, report a problem (start text with 'AI test:'), emergency (do NOT call) and notifications. Only at the very end, start the trip and then end it.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -606,7 +606,7 @@
     "id": "samer",
     "platform": "android",
     "profile": "Ticket officer and parcel courier for Marqab Coast Lines, 31. Arabic, quick with phones.",
-    "goal": "Log in to the crew app (ticket officer and courier) for the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines. Open the passenger list and check passengers in by hand, open the parcels on the trip and the courier screens, mark a parcel picked up/delivered where possible, open trip cases and History. Do not start or end the trip (the driver does).",
+    "goal": "Log in to the crew app (ticket officer and courier) for the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines. Open the passenger list and check passengers in by hand, open the parcels on the trip and the courier screens, mark a parcel picked up/delivered where possible, open trip cases and History. Do not start or end the trip (the driver does).",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -624,7 +624,7 @@
     "id": "fadi",
     "platform": "android",
     "profile": "Bus driver for Barada Lines, 39. Uses the crew app in English, dark mode, small phone.",
-    "goal": "Log in to the crew app (English) and work the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines as its driver: passenger list (riders booked it), manual check-in, parcels, report, notifications, History. Only at the very end, start the trip and then end it.",
+    "goal": "Log in to the crew app (English) and work the 09:05 trip on 22 December from Damascus to Latakia with Barada Lines as its driver: passenger list (riders booked it), manual check-in, parcels, report, notifications, History. Only at the very end, start the trip and then end it.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -658,7 +658,7 @@
     "id": "salma",
     "platform": "web",
     "profile": "Ticket agent at a small travel office near the Damascus Pullman garages, 34. Sells tickets to walk-in customers on a desktop, Arabic.",
-    "goal": "Sign in to the agent panel. Sell a ticket to a walk-in customer on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines (made-up name, National ID 00000000007), open the ticket, then book a parcel for a customer on the 09:45 trip on 21 December from Damascus to Homs with Marqab Coast Lines, check the agent wallet and commissions, recharge the agent wallet with Stripe (card 4242 4242 4242 4242, any future expiry, any 3-digit code), and look at reports and the booking history.",
+    "goal": "Sign in to the agent panel. Sell a ticket to a walk-in customer on the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines (made-up name, National ID 00000000007), open the ticket, then book a parcel for a customer on the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines, check the agent wallet and commissions, recharge the agent wallet with Stripe (card 4242 4242 4242 4242, any future expiry, any 3-digit code), and look at reports and the booking history.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -674,7 +674,7 @@
     "id": "bilal",
     "platform": "web",
     "profile": "Part-time agent, 27, sells tickets from his phone at a shop in Tartus, prefers English.",
-    "goal": "Sign in to the agent panel on the phone. Sell two tickets on the 09:05 trip on 21 December from Damascus to Latakia with Barada Lines (made-up names, National IDs 00000000008 and 00000000009), then cancel one, check the wallet and commission before and after, and try the parcel booking on the 12:10 trip on 21 December from Damascus to Latakia with Marqab Coast Lines.",
+    "goal": "Sign in to the agent panel on the phone. Sell two tickets on the 09:05 trip on 22 December from Damascus to Latakia with Barada Lines (made-up names, National IDs 00000000008 and 00000000009), then cancel one, check the wallet and commission before and after, and try the parcel booking on the 12:10 trip on 22 December from Damascus to Latakia with Marqab Coast Lines.",
     "locale": "en-US",
     "geo": [
       34.889,

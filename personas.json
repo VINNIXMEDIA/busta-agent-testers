@@ -21,7 +21,7 @@
     "id": "malik",
     "platform": "android",
     "profile": "Student in Damascus, 21, impatient, skips anything optional.",
-    "goal": "سجّل الدخول واحجز مقعداً واحداً في رحلة الساعة 09:45 يوم 22 كانون الأول من دمشق إلى حمص مع شركة مرقب (Marqab Coast Lines). اترك خيار الدفع من المحفظة مطفأً وادفع بالبطاقة عبر Stripe (بطاقة الاختبار 4242 4242 4242 4242، أي تاريخ انتهاء مستقبلي، أي رمز من 3 أرقام). تأكد أن التذكرة ظهرت في حجوزاتي بتاريخ الرحلة الصحيح وأن رصيد المحفظة لم يتغير. ثم افتح التذكرة وملف PDF، وتحقق من الأرقام والتواريخ من اليمين إلى اليسار.",
+    "goal": "Log in and book one seat on the 09:45 trip on 23 December from Damascus to Homs with Marqab Coast Lines, paying by card: leave 'pay from wallet' OFF, choose Stripe / card and pay with the test card 4242 4242 4242 4242, any future expiry date, any 3-digit code, any name. After paying, report word for word what the confirmation says about HOW it was paid (it must say by card, not from the wallet), open the ticket and write down the seat number, the travel date and the price, and check that your wallet balance did not change. Then check the tabs: on Home tap the card of your upcoming trip so My Tickets opens, go back, tap the My Tickets tab in the bottom bar, open the ticket, go back, open the Wallet tab, the Account tab, then My Tickets again. Report any red error screen, any text like 'not found', or a tab that stays empty or stuck.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -149,7 +149,7 @@
     "id": "felipe",
     "platform": "android",
     "profile": "Engineer, 33, red-green colour blind, English.",
-    "goal": "Log in and book one seat on the 09:05 trip on 22 December from Damascus to Latakia with Barada Lines. Leave 'pay from wallet' OFF and pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute. Note the wallet balance before paying and check it did NOT change. Then open the ticket and its PDF, check the trip date, and try cancelling a second card-paid booking to see the refund summary. Watch for anything that relies on red/green colour only.",
+    "goal": "Do this first and without delay, because the bus leaves at 17:55 Syria time: log in and book one seat on the 17:55 trip TODAY (22 December) from Damascus to Tartus with Barada Lines, paying by card: leave 'pay from wallet' OFF, choose Stripe / card and pay with the test card 4242 4242 4242 4242, any future expiry date, any 3-digit code, any name. After paying, report word for word what the confirmation says about HOW it was paid (it must say by card, not from the wallet), open the ticket and write down the seat number, the travel date and the price, and check that your wallet balance did not change. Then check the tabs: on Home tap the card of your upcoming trip so My Tickets opens, go back, tap the My Tickets tab in the bottom bar, open the ticket, go back, open the Wallet tab, the Account tab, then My Tickets again. Report any red error screen, any text like 'not found', or a tab that stays empty or stuck.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -424,7 +424,7 @@
     "id": "rania",
     "platform": "android",
     "profile": "Teacher in Damascus, 41. Reads Arabic only, uses large text, careful with money, not technical.",
-    "goal": "Log in, book one seat for herself on the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines, paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then open the ticket and check the date, seat, price and QR code. Keep the booking.",
+    "goal": "Do this first and without delay, because the bus leaves at 17:55 Syria time: log in and book one seat for yourself on the 17:55 trip TODAY (22 December) from Damascus to Tartus with Barada Lines, paying from the wallet (turn 'pay from wallet' ON). Write down the seat number and the amount taken from the wallet. Then check the tabs: on Home tap the card of your upcoming trip so My Tickets opens, go back, tap the My Tickets tab in the bottom bar, open the ticket, go back, open the Wallet tab, the Account tab, then My Tickets again. Report any red error screen, any text like 'not found', or a tab that stays empty or stuck.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -442,7 +442,7 @@
     "id": "sami",
     "platform": "android",
     "profile": "University student in Homs, 22. Impatient, uses the app in English, dark mode, small old phone.",
-    "goal": "Log in, book two seats on the 09:05 trip on 22 December from Damascus to Latakia with Barada Lines for himself and a friend (made-up name, National ID 00000000005), pay by card with Stripe (test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed. Then cancel ONE of the two seats if the app allows it and check the refund in the wallet.",
+    "goal": "Log in and book two seats (yourself and a made-up friend, 'AI test Friend') on the 09:05 trip on 23 December from Damascus to Latakia with Barada Lines, paying with Syriatel Cash. On the payment page leave 'pay from wallet' OFF, choose Syriatel Cash, and when the app asks for the transfer reference enter AI-TEST-SYR-R6. This is the thing under test: earlier app versions failed here with 'Price validation failed'. Write down the subtotal, tax and total the app shows before you confirm, and exactly what it says after you confirm (success, waiting for confirmation, or an error, word for word). If it fails, try once more and report the exact message. Then open My Tickets and report how the booking appears (status, amount, seat) and whether the app tells you where to send the Syriatel Cash money and what happens next.",
     "locale": "en-US",
     "geo": [
       34.7324,
@@ -460,7 +460,7 @@
     "id": "nour",
     "platform": "android",
     "profile": "Shop owner in Latakia, 35. Uses a tablet, switches between Arabic and English.",
-    "goal": "Log in, check the wallet balance and history, top up 25000 SYP with Stripe ((test card 4242 4242 4242 4242, any future expiry, any 3-digit code); if Stripe's page is slow, wait up to a minute before deciding it failed), check the new balance, then send a Syriatel Cash top-up request of 10000 SYP with reference AI-TEST-NOUR and check it shows as pending. Switch the app language back and forth looking for untranslated text.",
+    "goal": "Log in and book one seat on the 12:10 trip on 23 December from Damascus to Latakia with Marqab Coast Lines, paying with Sham Cash. On the payment page leave 'pay from wallet' OFF, choose Sham Cash, and when the app asks for the transfer reference enter AI-TEST-SHAM-R6. This is the thing under test: earlier app versions failed here with 'Price validation failed'. Write down the subtotal, tax and total the app shows before you confirm, and exactly what it says after you confirm (success, waiting for confirmation, or an error, word for word). If it fails, try once more and report the exact message. Then open My Tickets and report how the booking appears (status, amount, seat) and whether the app tells you where to send the Sham Cash money and what happens next. Do it in Arabic, then switch the app to English and look at the same booking again.",
     "locale": "ar-SY",
     "geo": [
       35.5317,
@@ -496,7 +496,7 @@
     "id": "lina",
     "platform": "android",
     "profile": "Nurse in Damascus, 29. Pays with MTN Cash, slightly larger text, English.",
-    "goal": "Log in and book one seat on the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines paying with MTN Cash (reference AI-TEST-LINA). Check the booking shows as waiting for payment and what the app tells her to do next.",
+    "goal": "Log in and book one seat on the 09:45 trip on 23 December from Damascus to Homs with Marqab Coast Lines, paying with MTN Cash. On the payment page leave 'pay from wallet' OFF, choose MTN Cash, and when the app asks for the transfer reference enter AI-TEST-MTN-R6. This is the thing under test: earlier app versions failed here with 'Price validation failed'. Write down the subtotal, tax and total the app shows before you confirm, and exactly what it says after you confirm (success, waiting for confirmation, or an error, word for word). If it fails, try once more and report the exact message. Then open My Tickets and report how the booking appears (status, amount, seat) and whether the app tells you where to send the MTN Cash money and what happens next.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -514,7 +514,7 @@
     "id": "omar",
     "platform": "android",
     "profile": "Civil servant in Damascus, 52. Arabic, older small phone, slightly larger text, cautious.",
-    "goal": "Log in, try a discount code AITEST on a booking for the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines (report what happens), then book one seat paying from the wallet. On the payment screen turn on the 'pay from wallet' switch (it sits above the list of methods; scroll to find it). Then cancel that booking and check the refund in the wallet history.",
+    "goal": "Log in. Open My Tickets, Wallet and Account and note what each shows. Then sign out from the Account page and sign in again with the same account from briefs/login.md (this one time signing out is wanted; stay signed in afterwards). Open My Tickets, Wallet, Account and Home again: report any red error screen, 'not found' text, a tab that stays empty or loading, or data that differs from before you signed out. Then book one seat on the 09:45 trip on 23 December from Damascus to Homs with Marqab Coast Lines paying from the wallet, and check the amount taken from the wallet equals the total the app showed.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -588,7 +588,7 @@
     "id": "khaled",
     "platform": "android",
     "profile": "Bus driver for Marqab Coast Lines, 45. Arabic, uses the crew app on the road, not technical.",
-    "goal": "Log in to the crew app and open the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines (you are its driver). Riders have been booking it for the last half hour: open the passenger list, refresh it, check passengers in by hand where the app allows it without the camera, open parcels, the trip check, report a problem (start text with 'AI test:'), emergency (do NOT call) and notifications. Only at the very end, start the trip and then end it.",
+    "goal": "Log in to the crew app. You are the driver of the 09:45 trip on 23 December from Damascus to Homs with Marqab Coast Lines. It is tomorrow, so look in upcoming trips if Home does not show it. Open the trip's details. In the Seat Layout tab write down exactly which seat numbers are marked as booked. In the passenger list write down every passenger with seat and status. These must agree: the seats marked on the layout must be the passengers' own seat numbers, not the first seats of the bus. Then check one passenger in by hand (not by QR; start the trip first only if the app requires it), close the check-in screen and report whether the passenger list shows that passenger as boarded straight away, without restarting the app. Pull down to refresh on each passenger tab and report whether it works. Report the boarded count on the Home card before and after, and again after closing and reopening the app. Do NOT end or complete the trip.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -606,7 +606,7 @@
     "id": "samer",
     "platform": "android",
     "profile": "Ticket officer and parcel courier for Marqab Coast Lines, 31. Arabic, quick with phones.",
-    "goal": "Log in to the crew app (ticket officer and courier) for the 09:45 trip on 22 December from Damascus to Homs with Marqab Coast Lines. Open the passenger list and check passengers in by hand, open the parcels on the trip and the courier screens, mark a parcel picked up/delivered where possible, open trip cases and History. Do not start or end the trip (the driver does).",
+    "goal": "Log in to the crew app. You are the ticket officer of the 09:45 trip on 23 December from Damascus to Homs with Marqab Coast Lines. It is tomorrow, so look in upcoming trips if Home does not show it. Open the trip's details. In the Seat Layout tab write down exactly which seat numbers are marked as booked. In the passenger list write down every passenger with seat and status. These must agree: the seats marked on the layout must be the passengers' own seat numbers, not the first seats of the bus. Then check one passenger in by hand (not by QR; start the trip first only if the app requires it), close the check-in screen and report whether the passenger list shows that passenger as boarded straight away, without restarting the app. Pull down to refresh on each passenger tab and report whether it works. Report the boarded count on the Home card before and after, and again after closing and reopening the app. Do NOT end or complete the trip.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -624,7 +624,7 @@
     "id": "fadi",
     "platform": "android",
     "profile": "Bus driver for Barada Lines, 39. Uses the crew app in English, dark mode, small phone.",
-    "goal": "Log in to the crew app (English) and work the 09:05 trip on 22 December from Damascus to Latakia with Barada Lines as its driver: passenger list (riders booked it), manual check-in, parcels, report, notifications, History. Only at the very end, start the trip and then end it.",
+    "goal": "Log in to the crew app (English). You are the driver of the 17:55 trip TODAY (22 December) from Damascus to Tartus with Barada Lines. Riders book seats on it until it leaves, so refresh the lists a few times. Open the trip's details. In the Seat Layout tab write down exactly which seat numbers are marked as booked. In the passenger list write down every passenger with seat and status. These must agree: the seats marked on the layout must be the passengers' own seat numbers, not the first seats of the bus. Then check one passenger in by hand (not by QR; start the trip first only if the app requires it), close the check-in screen and report whether the passenger list shows that passenger as boarded straight away, without restarting the app. Pull down to refresh on each passenger tab and report whether it works. Report the boarded count on the Home card before and after, and again after closing and reopening the app. Do NOT end or complete the trip.",
     "locale": "en-US",
     "geo": [
       33.5138,

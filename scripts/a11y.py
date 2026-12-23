@@ -48,6 +48,11 @@ def _bounds(n):
 def _name(n):
     for m in n.iter("node"):
         t = (m.get("text") or "").strip() or (m.get("content-desc") or "").strip()
+        # An empty Flutter field carries its label as the hint, which TalkBack reads out but older
+        # uiautomator dumps leave out; the apps repeat it as the resource-id. Both count as a name.
+        t = t or (m.get("hint") or "").strip()
+        if not t and m.get("class", "").endswith("EditText"):
+            t = (m.get("resource-id") or "").split("/")[-1].strip()
         if t:
             return t
     return ""

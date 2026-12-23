@@ -606,7 +606,7 @@
     "id": "samer",
     "platform": "android",
     "profile": "Ticket officer and parcel courier for Marqab Coast Lines, 31. Arabic, quick with phones.",
-    "goal": "Log in to the crew app (Arabic). You are ticket officer and courier of the 14:20 trip TODAY (23 December) from Damascus to Tartus with Marqab Coast Lines. Passengers are already booked on it, and riders may book more while you work. On the 14:20 trip one passenger's payment is not confirmed: say how the app shows that. Check in one passenger other than the first in the list, by hand. Open the scanner: there is no camera, so report what it says and whether it leads you to the way without a camera. Open parcels: load one if there is one, station parcels, parcel history. Open the passengers of tomorrow's trip if you have one: check-in must say it opens on the trip day. Do NOT start or end the trip.",
+    "goal": "Log in to the crew app (Arabic). You are ticket officer and courier of the 14:20 trip TODAY (23 December) from Damascus to Tartus with Marqab Coast Lines. Riders have booked on it. A passenger's payment may be unconfirmed. Verify what was fixed today: (1) check in the passenger whose payment is not confirmed: the app must ask first; answer no, then yes; (2) in Parcels find 'At my station' and open its lists and history; (3) search a passenger directly on the Passengers tab; (4) undo a check-in and see Home, list and seat map follow at once; (5) a boarded seat must look boarded on the trip sheet's seat map too. Do NOT start or end the trip.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -624,7 +624,7 @@
     "id": "fadi",
     "platform": "android",
     "profile": "Bus driver for Barada Lines, 39. Uses the crew app in English, dark mode, small phone.",
-    "goal": "Log in to the crew app (English, small phone, dark). You are the driver of the 17:55 trip TODAY (23 December) from Damascus to Tartus with Barada Lines. Passengers are already booked on it, and riders may book more while you work. On the 14:20 trip one passenger's payment is not confirmed: say how the app shows that. Refresh the lists a few times while riders book. Tap 'View Full Seat Map & Passengers' and check it opens. Check one passenger in by hand and compare Home, list and seat map before and after, and after reopening the app. Open every page of My account, notifications and preferences, and emergency (never call). The English name must read 'Bosta'. Do NOT start or end the trip.",
+    "goal": "Log in to the crew app (English, small phone, dark). You are the driver of the 17:55 trip TODAY (23 December) from Damascus to Tartus with Barada Lines. Verify what was fixed today: (1) open a parcel on this trip and move its status one step: the app must ask first, and a double tap must not move it two steps; (2) the parcel's payment must read Wallet, with no raw code; (3) the route map must be in English; (4) the language picker has no flags; (5) titles are not cut on this small screen. Then check one passenger in and compare Home, list and seat map. Do NOT start or end the trip.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -658,7 +658,7 @@
     "id": "salma",
     "platform": "web",
     "profile": "Ticket agent at a small travel office near the Damascus Pullman garages, 34. Sells tickets to walk-in customers on a desktop, Arabic.",
-    "goal": "Sign in to the agent panel (Arabic, desktop). Sell a ticket on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines to a made-up customer (National ID 00000000007), open and print the ticket, then cancel it from its page and check wallet and commission before, after the sale and after the cancellation. Book a parcel for a customer TODAY on the 17:55 trip TODAY (23 December) from Damascus to Tartus with Barada Lines: today must be possible until 2 hours before departure. Recharge the wallet by Stripe (4242 4242 4242 4242). Open bookings, parcels, cases, notifications, commissions, wallet report, payouts, booking reports and account.",
+    "goal": "Sign in to the agent panel (Arabic, desktop). FIRST book a parcel for a customer TODAY on the 17:55 trip TODAY (23 December) from Damascus to Tartus with Barada Lines, leaving the optional size fields empty, all the way to the stored parcel: this crashed this morning. Open the parcel's page and print it. Then sell ONE ticket on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines, cancel it, and check that commission, revenue and wallet show the same figures on the dashboard, bookings, commission ledger, wallet and reports, and that the cancel dialog says who keeps the commission. Read the notifications page: every text must be in Arabic.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -674,7 +674,7 @@
     "id": "bilal",
     "platform": "web",
     "profile": "Part-time agent, 27, sells tickets from his phone at a shop in Tartus, prefers English.",
-    "goal": "Sign in to the agent panel on the phone (English). Sell two seats on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines (made-up names, National IDs 00000000008 and 00000000009), cancel one, and check wallet and commission each time. Book a parcel for tomorrow on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines and open its page. Then open every menu entry on this small screen. List every Arabic text in English and every 'Busta'.",
+    "goal": "Sign in to the agent panel on the phone (English). FIRST book a parcel for tomorrow on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines with only the required fields, to the end, and open its page. Then sell TWO seats on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines (made-up names, National IDs 00000000018 and 00000000019) and cancel ONE: every amount in the cancel box must be for that one seat and add up to what was paid for it; check the booking page and wallet afterwards. Open the command search and the menu on this small screen.",
     "locale": "en-US",
     "geo": [
       34.889,
@@ -690,7 +690,7 @@
     "id": "hala",
     "platform": "web",
     "profile": "Platform administrator at Bosta, 39, Arabic and English, desktop, methodical.",
-    "goal": "Sign in as the platform admin (pick the admin role; your username is the 'Phone number' in briefs/login.md). FIRST approve the pending top-up with reference AI-TEST-R7-MTN and reject the one with reference AI-TEST-R7-SYR if they are there (test riders only; look again later if not). Then open EVERY admin menu, list, detail page, report and export, in Arabic: all were translated this week, so list every English text left, every 'Busta' and every page that errors or takes more than 10 seconds. Test on test data only: a coupon 'AITEST-ADMIN2', a notification titled 'AI test' to one AI Tester, a FAQ starting 'AI test' that you delete again. Open settings, payment methods and operators but save nothing there.",
+    "goal": "Sign in as the platform admin (admin role; your username is the 'Phone number' in briefs/login.md). FIRST open Wallet Top-ups and finish the three test requests of the AI Tester riders: APPROVE the one with reference AI-TEST-R7-MTN (50,000), APPROVE AI-TEST-R7-SHAM (40,000) and REJECT AI-TEST-R7-SYR (30,000) with the reason 'AI test'. This is what you are here for and you are allowed to do it: they are test accounts and no real money. Check each rider's wallet afterwards on the user's page. Then compare users, bookings, revenue and commission on Dashboard, Ledger, Reports and Analytics: the same number must be the same everywhere or the label must say why. Then open Cancelled passengers, Reviews, Cities, Notifications and Trips, and list every English text left in Arabic. Save nothing in settings.",
     "locale": "ar-SY",
     "geo": [
       33.5138,

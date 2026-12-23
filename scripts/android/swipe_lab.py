@@ -37,10 +37,20 @@ W, H = map(int, re.findall(r"(\d+)x(\d+)", adb("shell", "wm", "size"))[-1])
 x, hi, lo = W // 2, int(H * .30), int(H * .72)
 API = adb("shell", "getprop", "ro.build.version.sdk")
 print("LAB2 size", W, H, "api", API, flush=True)
+def labels(ns):
+    return [((n.get("content-desc") or n.get("text") or "").replace("\n", " / "))[:28] for n in ns if (n.get("content-desc") or n.get("text"))][:26]
+def settle(tag):
+    """Answer system permission prompts with their last button, then say what is on the screen."""
+    for _ in range(5):
+        ns = nodes(); pk = {n.get("package") for n in ns}
+        if any("permissioncontroller" in (k or "") for k in pk):
+            btn = [n for n in ns if n.get("class", "").endswith("Button") and "RadioButton" not in n.get("class", "")][-1]
+            q = list(map(int, re.findall(r"\d+", btn.get("bounds")))); adb("shell", "input", "tap", str((q[0]+q[2])//2), str((q[1]+q[3])//2))
+            print("LAB2", tag, "answered a permission prompt", flush=True); time.sleep(6); continue
+        break
+    ns = nodes(); print("LAB2", tag, "package", {n.get("package") for n in ns}, labels(ns), flush=True)
 adb("shell", "monkey", "-p", APP, "-c", "android.intent.category.LAUNCHER", "1"); time.sleep(20)
-for step in (("Skip", "تخطي", "تخطّي"), ("Don’t allow", "Deny", "رفض", "عدم السماح"), ("Don’t allow", "Deny", "رفض", "عدم السماح"), ("Account", "حسابي", "الحساب")):
-    print("LAB2 tap", step[0], tap(*step), flush=True)
-print("LAB2 scrollable nodes:", [(n.get("class", "").split(".")[-1], n.get("bounds")) for n in nodes() if n.get("scrollable") == "true"], flush=True)
+settle("start"); print("LAB2 skip", tap("Skip", "تخطي", "تخطّي"), flush=True); time.sleep(4); settle("home")
 
 def swipe(ms, up=True):
     a, b = (lo, hi) if up else (hi, lo)
@@ -51,7 +61,23 @@ def motion(up=True, steps=8, pause=.05):
     adb("shell", f"; sleep {pause}; ".join(seq))
 def roll(up=True):
     adb("shell", "input", "mouse", "scroll", str(x), str((hi + lo) // 2), "--axis", f"VSCROLL,{-5 if up else 5}")
-G = {"swipe-300": lambda u: swipe(300, u), "swipe-800": lambda u: swipe(800, u), "swipe-2000": lambda u: swipe(2000, u), "motionevent": motion}
+def finger(up=True, steps=10):
+    """The same drag as kernel touch events, i.e. what a real finger sends (tool type FINGER). Needs adb root."""
+    dev = None
+    for blk in adb("shell", "getevent -lp").split("add device")[1:]:
+        if "ABS_MT_POSITION_X" in blk and re.search(r"(/dev/input/event\d+)", blk):
+            dev = re.search(r"(/dev/input/event\d+)", blk).group(1)
+            mx = int(re.search(r"ABS_MT_POSITION_X.*?max (\d+)", blk).group(1)); my = int(re.search(r"ABS_MT_POSITION_Y.*?max (\d+)", blk).group(1)); break
+    if not dev: return print("LAB2 no touch device", flush=True)
+    a, b = (lo, hi) if up else (hi, lo)
+    X = x * mx // W; Y = lambda v: v * my // H
+    e = lambda t, c, v: f"sendevent {dev} {t} {c} {v}"
+    q = [e(3, 47, 0), e(3, 57, 7), e(3, 53, X), e(3, 54, Y(a)), e(3, 58, 80), e(1, 330, 1), e(0, 0, 0)]
+    for i in range(1, steps + 1): q += [e(3, 54, Y(a + (b - a) * i // steps)), e(0, 0, 0), "sleep 0.03"]
+    q += [e(3, 57, -1), e(1, 330, 0), e(0, 0, 0)]
+    adb("shell", "; ".join(q))
+adb("root"); time.sleep(4); adb("wait-for-device")
+G = {"swipe-300": lambda u: swipe(300, u), "swipe-800": lambda u: swipe(800, u), "kernel-finger": finger}
 
 def series(label):
     for name, go in G.items():
@@ -63,13 +89,9 @@ def series(label):
     print(f"LAB2 {label} load", adb("shell", "cat", "/proc/loadavg"), flush=True)
 
 adb("logcat", "-c")
-series("app rec=off")
-adb("shell", "settings put system show_touches 1")
-rec = subprocess.Popen(["adb", "shell", "screenrecord --size 720x1280 --bit-rate 4000000 --time-limit 180 /data/local/tmp/r.mp4"])
-time.sleep(4); series("app rec=on"); rec.terminate(); adb("shell", "pkill -INT screenrecord")
-a = shot(); adb("shell", "input", "swipe", str(x), "5", str(x), str(int(H * .7)), "400"); time.sleep(3)
-print("LAB2 shade over app:", moved(a, shot()), flush=True); adb("shell", "cmd", "statusbar", "collapse")
+series("home")
+print("LAB2 account", tap("Account", "حسابي", "الحساب"), flush=True); settle("account"); series("account")
+faq = tap("FAQ, Frequently asked questions", "FAQ", "الأسئلة الشائعة"); settle("faq " + str(faq)); series("faq")
 log = adb("logcat", "-d", t=90)
 for pat in ("stale", "Dropped event", "Dropping event", "ANR in", "Skipped \\d+ frames", "Davey"):
     print("LAB2 logcat", pat, len(re.findall(pat, log)), flush=True)
-adb("shell", "am", "start", "-W", "-a", "android.settings.SETTINGS"); time.sleep(8); series("settings after app")

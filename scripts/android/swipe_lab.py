@@ -63,11 +63,15 @@ def roll(up=True):
     adb("shell", "input", "mouse", "scroll", str(x), str((hi + lo) // 2), "--axis", f"VSCROLL,{-5 if up else 5}")
 def finger(up=True, steps=10):
     """The same drag as kernel touch events, i.e. what a real finger sends (tool type FINGER). Needs adb root."""
-    dev = None
+    dev = None; found = []
     for blk in adb("shell", "getevent -lp").split("add device")[1:]:
-        if "ABS_MT_POSITION_X" in blk and re.search(r"(/dev/input/event\d+)", blk):
-            dev = re.search(r"(/dev/input/event\d+)", blk).group(1)
-            mx = int(re.search(r"ABS_MT_POSITION_X.*?max (\d+)", blk).group(1)); my = int(re.search(r"ABS_MT_POSITION_Y.*?max (\d+)", blk).group(1)); break
+        m = re.search(r"(/dev/input/event\d+)", blk); nm = re.search(r'name:\s+"([^"]+)"', blk)
+        if m and nm and "ABS_MT_POSITION_X" in blk:
+            found.append((nm.group(1), m.group(1), int(re.search(r"ABS_MT_POSITION_X.*?max (\d+)", blk).group(1)), int(re.search(r"ABS_MT_POSITION_Y.*?max (\d+)", blk).group(1))))
+    # the main display's touch screen is ..._multi_touch_1 (or the only one there is)
+    main = [f for f in found if f[0].endswith("multi_touch_1")] or found[:1]
+    if main: _, dev, mx, my = main[0]
+    if not finger.told: finger.told = True; print("LAB2 touch devices", len(found), "using", main[:1], flush=True)
     if not dev: return print("LAB2 no touch device", flush=True)
     a, b = (lo, hi) if up else (hi, lo)
     X = x * mx // W; Y = lambda v: v * my // H
@@ -76,6 +80,7 @@ def finger(up=True, steps=10):
     for i in range(1, steps + 1): q += [e(3, 54, Y(a + (b - a) * i // steps)), e(0, 0, 0), "sleep 0.03"]
     q += [e(3, 57, -1), e(1, 330, 0), e(0, 0, 0)]
     adb("shell", "; ".join(q))
+finger.told = False
 adb("root"); time.sleep(4); adb("wait-for-device")
 G = {"swipe-300": lambda u: swipe(300, u), "swipe-800": lambda u: swipe(800, u), "kernel-finger": finger}
 
@@ -90,8 +95,7 @@ def series(label):
 
 adb("logcat", "-c")
 series("home")
-print("LAB2 account", tap("Account", "حسابي", "الحساب"), flush=True); settle("account"); series("account")
-faq = tap("FAQ, Frequently asked questions", "FAQ", "الأسئلة الشائعة"); settle("faq " + str(faq)); series("faq")
+adb("shell", "am", "start", "-W", "-a", "android.settings.SETTINGS"); time.sleep(8); series("settings (control)")
 log = adb("logcat", "-d", t=90)
 for pat in ("stale", "Dropped event", "Dropping event", "ANR in", "Skipped \\d+ frames", "Davey"):
     print("LAB2 logcat", pat, len(re.findall(pat, log)), flush=True)

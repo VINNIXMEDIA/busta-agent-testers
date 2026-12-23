@@ -4,6 +4,10 @@
 # installs the app and hands the emulator to Claude Code. The agent's output
 # goes to results/ (encrypted later), never to the public log.
 set -uo pipefail
+# Bosta: some of GitHub's machines cannot reach our server at all (proven 2026-12-23: their connection
+# attempts never arrive there). Stop at once and say so, instead of testing an app with no network.
+reach=000; for try in 1 2 3; do reach=$(curl -s -o /dev/null -m 15 -w '%{http_code}' https://api.bostaapp.com/api/health); [ "$reach" = 200 ] && break; sleep 5; done
+if [ "$reach" != 200 ]; then echo "::error::NO ROUTE: this GitHub machine cannot reach api.bostaapp.com ($reach). Not an app result: run this persona again."; exit 1; fi
 adb wait-for-device
 mkdir -p "results/$PERSONA"
 # 1. Blocked hosts must not resolve to a real IP from inside the emulator

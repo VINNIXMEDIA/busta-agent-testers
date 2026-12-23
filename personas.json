@@ -39,7 +39,7 @@
     "id": "layla",
     "platform": "android",
     "profile": "Nurse in Homs, 29, Arabic only, travels with her mother.",
-    "goal": "Log in (Arabic) and book two seats on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines, paying by card with Stripe (test card 4242 4242 4242 4242, any future date, any 3 digits), wallet switch OFF. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered as a way to pay a trip; the page must point to a wallet top-up instead. The app must say paid by card, and the wallet must not change. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then cancel the whole booking and report where the refund goes and what the app says about it. Fixed since the last run, check it FIRST after paying: tap View ticket, scroll down and open Cancel ticket: this showed a red error before.",
+    "goal": "Log in (Arabic). Book ONE seat on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines from the wallet ('pay from wallet' ON). Open the ticket and tap PDF: check the page is not blank, that station names are in Arabic, and that no line runs into another. Go back and cancel the whole booking with a reason typed by you (choose Others and write a long sentence in Arabic). BEFORE you confirm, the box must say that the refund goes to the Bosta wallet, and the 'cancel before' line must read as getting money back. After the cancel open PDF again: it must show a cancelled ticket with the reason, never a blank page. The amounts on the ticket must add up to what you paid.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -168,7 +168,7 @@
     "id": "mehmet",
     "platform": "android",
     "profile": "Shop owner, 38, types long messages mixing Arabic, English and emoji.",
-    "goal": "Log in (Arabic). Fill every text field the app has with difficult input: spaces before and after the phone number and password at sign-in, very long names, Arabic and Latin digits, letters in number fields, emoji, empty required fields. Every error must be in Arabic and say what to do. Then turn on airplane mode (adb shell cmd connectivity airplane-mode enable), look at Home, search and My Tickets, turn it off again and check the app recovers. Then send a small parcel for tomorrow on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines from the wallet. Fixed since the last run, check it: Home and My Tickets must reload by themselves when the network returns.",
+    "goal": "Log in (Arabic). On Send parcel search with a length of 99999999999 cm, then 1001, then 1000: only 1000 or less may go on, with an Arabic reason. Then fill the form for tomorrow, 24 December, on the 12:10 trip from Damascus to Latakia with Marqab Coast Lines: type a father's name longer than 50 letters for the sender, press continue: the field itself must say in Arabic what is wrong, and the message must go when you correct it and leave the field. Leave required fields empty and correct them the same way. Use 'fill' with a recent contact: the phone number must start with 0. Then send a small parcel from the wallet and check its page.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -424,7 +424,7 @@
     "id": "rania",
     "platform": "android",
     "profile": "Teacher in Damascus, 41. Reads Arabic only, uses large text, careful with money, not technical.",
-    "goal": "Log in (Arabic, large text) and FIRST book one seat on the 17:55 trip TODAY (23 December) from Damascus to Tartus with Barada Lines; pay from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then open every bottom tab and scroll each page to its end. Then find how to rate a past trip and how to follow the bus on the map. Fixed since the last run, check it: the route arrow must point the reading way in Arabic; 'View ticket' after paying must open the ticket itself; passenger gender must not be preselected for others.",
+    "goal": "Log in (Arabic, large text). Open My Tickets, Completed: open two past tickets, check their PDF is a full page in Arabic with Arabic station names, and look for a way to rate the trip. Then open the wallet and check that every date reads day, month, year in Arabic order. Then book one seat on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines from the wallet, check that every amount adds up and the PDF of the new ticket shows the QR code and Arabic station names.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -442,7 +442,7 @@
     "id": "sami",
     "platform": "android",
     "profile": "University student in Homs, 22. Impatient, uses the app in English, dark mode, small old phone.",
-    "goal": "Log in and first open My Tickets and note what is there. Then start a booking of TWO seats (you and 'AI test Friend') on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered as a way to pay a trip; the page must point to a wallet top-up instead. From that page open the wallet top-up, send an MTN Cash request of 50000 with reference AI-TEST-R8-MTN, and come back: the same seats and passenger names must still be there. Pay from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Then cancel ONE of the two seats, note the fee and refund shown before confirming, and check the wallet received exactly that. Fixed since the last run, check it: after cancelling one of two seats the ticket must say what was paid, what came back and what the remaining seat costs, with a status that is not simply 'Refunded'; the cancel buttons must be visible without hunting on this small phone.",
+    "goal": "Log in (English, small phone). Book TWO seats (you and 'AI test Friend') on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines from the wallet ('pay from wallet' ON). The price per seat on the payment page must say it is before tax. Note every amount. Then cancel ONE seat, note the fee and refund shown before confirming. Afterwards press Back at once: My Tickets must show the seat that is left and the new total, not the old one. On the ticket the lines (refund, remaining seat, not refunded) must add up exactly to what you paid. Open the PDF: it must show the remaining seat, not a blank page.",
     "locale": "en-US",
     "geo": [
       34.7324,
@@ -460,7 +460,7 @@
     "id": "nour",
     "platform": "android",
     "profile": "Shop owner in Latakia, 35. Uses a tablet, switches between Arabic and English.",
-    "goal": "On the tablet (Arabic): send one wallet top-up request with Syriatel Cash (reference AI-TEST-R8-SYR, 30000) and one with Sham Cash (reference AI-TEST-R8-SHAM, 40000). For each report what the app says about where to send the money, the pending status and the history entry. Then book one seat on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered as a way to pay a trip; the page must point to a wallet top-up instead. Switch the language to English and back and look at every screen in both. Judge the tablet layout: wasted space, stretched or narrow parts. Fixed since the last run, check it: pending requests appear in the wallet with their reference; sending the same reference twice says it was already received.",
+    "goal": "On the tablet (Arabic): open the wallet and read every history line, every day heading and three transactions in detail: a date must read day, month, year in the Arabic order and the time must be on its own row. Open Account: the 'change password' row must be there; switch the language to English and back twice, open Personal info and save it without a change, open other tabs and return: the row must still be there every time. Then try a wallet top-up of 5 with MTN Cash (reference AI-TEST-R9): it must be refused with the minimum of 1,000, in both languages; do not send a valid one.",
     "locale": "ar-SY",
     "geo": [
       35.5317,
@@ -514,7 +514,7 @@
     "id": "omar",
     "platform": "android",
     "profile": "Civil servant in Damascus, 52. Arabic, older small phone, slightly larger text, cautious.",
-    "goal": "Log in. Note what My Tickets, Wallet and Account show. Sign out from the Account page (this once it is wanted), look at every signed-out tab, sign in again with the same account and compare: nothing may be missing, stuck or in red. Then book one seat on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Then cancel the whole booking and check fee, refund and wallet. Fixed since the last run, check it: the booking time and the free-cancel deadline must be on the same clock; the refund box must say in money what comes back and what is kept as service fee.",
+    "goal": "Log in, look at My Tickets, Wallet and Account. Sign out from the Account page (this once it is wanted). Choose to browse without an account and open every tab: My Tickets, Wallet and Send parcel must ask you to sign in, Account must open with language, dark mode, FAQ and terms and a sign-in card, without sign out or delete. Nothing may be red, stuck or loading for ever. Sign in again and compare. Then book one seat on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines from the wallet, cancel it, press Back at once and check My Tickets no longer shows it as upcoming.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -569,7 +569,7 @@
     "id": "maya",
     "platform": "android",
     "profile": "Student in Damascus, 20. Arabic, browses a lot before deciding, weak mobile signal.",
-    "goal": "Log in and search several routes and dates. Try every filter, every sort, the date strip, the calendar, swapping the cities, a day without trips and a route without trips. Open a company's reviews, amenities, policies and points. Compare boarding and dropping points. Then book one seat on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines, choosing a stop other than the first if there is one, from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Try to pick a seat that is already taken. Fixed since the last run, check it: a stop other than the first must keep its own time on the ticket, My Tickets and the PDF.",
+    "goal": "Log in (Arabic). Search Damascus to Latakia for 24 December. Scroll to the end of the list, then sort by cheapest: the list must start at its top with the cheapest trip. Set a departure filter that hides every trip (00:00 to 06:00): the page must say that no trip matches your filters and offer to clear them, and clearing must bring the trips back. Search a route and date without trips far in the future: a calm Arabic 'no trips' page, not a red error. On the Map tab open Barada Lines: route lines must read in Arabic (kilometres, hours, minutes, number of stops), in the right order. Open its offices and tap one on the map: the box must say it opens directions.",
     "locale": "ar-SY",
     "geo": [
       33.5138,

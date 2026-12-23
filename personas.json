@@ -3,7 +3,7 @@
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
-    "goal": "Without logging in: go through the welcome pages, pick the language, search Damascus to Latakia for tomorrow, open a trip, choose a seat and see where the app asks you to sign in. The app must NOT ask for location before you do something that needs it: report exactly when it asks. Then start creating an account with a made-up name and stop at the code screen: report every message on the way.",
+    "goal": "Without logging in: go through the welcome pages, pick the language, search Damascus to Latakia for tomorrow, open a trip, choose a seat and see where the app asks you to sign in. The app must NOT ask for location before you do something that needs it: report exactly when it asks. Then start creating an account with a made-up name and stop at the code screen: report every message on the way. Fixed since the last run, check it: welcome texts are not cut; the code screen says where the code went and gives plain errors; 'Create account' says why it is grey.",
     "locale": "en-GB",
     "geo": [
       51.5072,
@@ -21,7 +21,7 @@
     "id": "malik",
     "platform": "android",
     "profile": "Student in Damascus, 21, impatient, skips anything optional.",
-    "goal": "Log in (Arabic) and start a booking on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines by card. On Stripe's page press Back and report the question the app asks; go back into the payment and finish it with 4242 4242 4242 4242. Check there is ONE booking and ONE payment, not two. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then open notifications: times, order, and whether today's items are under Today.",
+    "goal": "Log in (Arabic) and start a booking on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines by card. On Stripe's page press Back and report the question the app asks; go back into the payment and finish it with 4242 4242 4242 4242. Check there is ONE booking and ONE payment, not two. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then open notifications: times, order, and whether today's items are under Today. Fixed since the last run, check it: after leaving Stripe's page the Book button must work at once.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -39,7 +39,7 @@
     "id": "layla",
     "platform": "android",
     "profile": "Nurse in Homs, 29, Arabic only, travels with her mother.",
-    "goal": "Log in (Arabic) and book two seats on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines, paying by card with Stripe (test card 4242 4242 4242 4242, any future date, any 3 digits), wallet switch OFF. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered as a way to pay a trip; the page must point to a wallet top-up instead. The app must say paid by card, and the wallet must not change. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then cancel the whole booking and report where the refund goes and what the app says about it.",
+    "goal": "Log in (Arabic) and book two seats on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines, paying by card with Stripe (test card 4242 4242 4242 4242, any future date, any 3 digits), wallet switch OFF. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered as a way to pay a trip; the page must point to a wallet top-up instead. The app must say paid by card, and the wallet must not change. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then cancel the whole booking and report where the refund goes and what the app says about it. Fixed since the last run, check it FIRST after paying: tap View ticket, scroll down and open Cancel ticket: this showed a red error before.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -57,7 +57,7 @@
     "id": "kenji",
     "platform": "android",
     "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
-    "goal": "Without logging in: browse as a guest, dark theme. Open every tab and every page a guest can open. Search Damascus to Homs for tomorrow, open filters, a company's reviews and the points. Report anything that needs an account without saying so.",
+    "goal": "Without logging in: browse as a guest, dark theme. Open every tab and every page a guest can open. Search Damascus to Homs for tomorrow, open filters, a company's reviews and the points. Report anything that needs an account without saying so. Fixed since the last run, check it: the guest Account tab has language, dark mode, FAQ, Terms and Privacy; the map does not say 'nearby' without a location.",
     "locale": "ja-JP",
     "geo": [
       35.6762,
@@ -76,7 +76,7 @@
     "id": "grace",
     "platform": "android",
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
-    "goal": "Without logging in, at 200% text: read every screen a guest can reach, including Terms, Privacy, FAQ and the sign-in, sign-up and forgot-password sheets. Report cut text, overlaps and buttons you cannot reach.",
+    "goal": "Without logging in, at 200% text: read every screen a guest can reach, including Terms, Privacy, FAQ and the sign-in, sign-up and forgot-password sheets. Report cut text, overlaps and buttons you cannot reach. Fixed since the last run, check it: FAQ, Terms and Privacy can be read without an account.",
     "locale": "en-US",
     "geo": [
       41.8781,
@@ -131,7 +131,7 @@
     "id": "olga",
     "platform": "android",
     "profile": "Accountant, 50, English, checks every setting.",
-    "goal": "Log in (English) and check every setting and page in English: Home, Map tab (company cards, stations, directions), booking history, wallet and any withdraw screen, saved passengers, notifications, Terms, Privacy. List every Arabic word left in English and every 'Busta'. Then book one seat on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total.",
+    "goal": "Log in (English) and check every setting and page in English: Home, Map tab (company cards, stations, directions), booking history, wallet and any withdraw screen, saved passengers, notifications, Terms, Privacy. List every Arabic word left in English and every 'Busta'. Then book one seat on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total.  Fixed since the last run, check it: on the Map an office's box must be fully visible and offer directions; dates and times use one format.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -149,7 +149,7 @@
     "id": "felipe",
     "platform": "android",
     "profile": "Engineer, 33, red-green colour blind, English.",
-    "goal": "Log in and book one seat on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines by card. First use Stripe's public decline test card 4000 0000 0000 0002 (allowed for you, this once): the app must say the payment failed, make no booking and take nothing. Then pay with 4242 4242 4242 4242. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Check My Tickets shows one booking only, and that the wallet did not change.",
+    "goal": "Log in and book one seat on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines by card. First use Stripe's public decline test card 4000 0000 0000 0002 (allowed for you, this once): the app must say the payment failed, make no booking and take nothing. Then pay with 4242 4242 4242 4242. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Check My Tickets shows one booking only, and that the wallet did not change. Fixed since the last run, check it: the declined card message must say declined and nothing charged; the PDF must be in English.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -168,7 +168,7 @@
     "id": "mehmet",
     "platform": "android",
     "profile": "Shop owner, 38, types long messages mixing Arabic, English and emoji.",
-    "goal": "Log in (Arabic). Fill every text field the app has with difficult input: spaces before and after the phone number and password at sign-in, very long names, Arabic and Latin digits, letters in number fields, emoji, empty required fields. Every error must be in Arabic and say what to do. Then turn on airplane mode (adb shell cmd connectivity airplane-mode enable), look at Home, search and My Tickets, turn it off again and check the app recovers. Then send a small parcel for tomorrow on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines from the wallet.",
+    "goal": "Log in (Arabic). Fill every text field the app has with difficult input: spaces before and after the phone number and password at sign-in, very long names, Arabic and Latin digits, letters in number fields, emoji, empty required fields. Every error must be in Arabic and say what to do. Then turn on airplane mode (adb shell cmd connectivity airplane-mode enable), look at Home, search and My Tickets, turn it off again and check the app recovers. Then send a small parcel for tomorrow on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines from the wallet. Fixed since the last run, check it: Home and My Tickets must reload by themselves when the network returns.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -186,7 +186,7 @@
     "id": "clara",
     "platform": "ios",
     "profile": "Designer, 34, English, notices every misaligned pixel.",
-    "goal": "Log in (English) and book one seat on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then cancel it and check fee, refund and wallet.",
+    "goal": "Log in (English) and book one seat on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then cancel it and check fee, refund and wallet. Fixed since the last run, check it: after cancelling, the PDF must say cancelled and carry no QR code; the price lines must add up.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -203,7 +203,7 @@
     "id": "jonas",
     "platform": "ios",
     "profile": "QA engineer, 35, English, tries to break forms.",
-    "goal": "Log in (English) on the iPad with the largest text. Sign out from Account and sign in again. Then book one seat on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Report cut text and stretched layouts.",
+    "goal": "Log in (English) on the iPad with the largest text. Sign out from Account and sign in again. Then book one seat on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Report cut text and stretched layouts. Fixed since the last run, check it: stop names use the free width on the iPad.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -237,7 +237,7 @@
     "id": "yuki",
     "platform": "ios",
     "profile": "Student, 23, English, explores everything.",
-    "goal": "Log in (English), open every tab, then send a parcel (1 kg documents) TODAY on the 17:55 trip TODAY (23 December) from Damascus to Tartus with Barada Lines from the wallet; if today cannot be chosen, report exactly what the app says and use the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines. Open its tracking and details.",
+    "goal": "Log in (English), open every tab, then send a parcel (1 kg documents) TODAY on the 17:55 trip TODAY (23 December) from Damascus to Tartus with Barada Lines from the wallet; if today cannot be chosen, report exactly what the app says and use the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines. Open its tracking and details. Fixed since the last run, check it: after sending a parcel there is a way to view it; the attachment opens the photo library.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -254,7 +254,7 @@
     "id": "amira",
     "platform": "ios",
     "profile": "Teacher in Latakia, 36, Arabic only.",
-    "goal": "Log in (Arabic) and book one seat on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines from the wallet with the discount code AITEST10. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then open help for this trip (trip case) from the ticket and read every option; start 'AI test:' if you write anything.",
+    "goal": "Log in (Arabic) and book one seat on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines from the wallet with the discount code AITEST10. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then open help for this trip (trip case) from the ticket and read every option; start 'AI test:' if you write anything. Fixed since the last run, check it: 'from wallet' must drop at once when the code is applied; the ticket total must be the discounted one.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -307,7 +307,7 @@
     "id": "giulia",
     "platform": "ios",
     "profile": "Lawyer, 47, English, reads all the fine print.",
-    "goal": "Log in (English) and read every screen including the fine print: Terms, Privacy, cancellation policy, FAQ, About, Contact support. The English name must read 'Bosta' everywhere. Send a report starting 'AI test:' and find it in My reports.",
+    "goal": "Log in (English) and read every screen including the fine print: Terms, Privacy, cancellation policy, FAQ, About, Contact support. The English name must read 'Bosta' everywhere. Send a report starting 'AI test:' and find it in My reports. Fixed since the last run, check it: an unpaid old booking must not ask for a rating; trip duration is the same everywhere.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -341,7 +341,7 @@
     "id": "wei",
     "platform": "ios",
     "profile": "Analyst, 31, English, checks numbers and dates.",
-    "goal": "Log in (English). Your wallet is almost empty on purpose. Start a booking on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines: the app must show clearly how much is missing and lead you to a top-up. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered as a way to pay a trip; the page must point to a wallet top-up instead. Send an MTN Cash top-up request (reference AI-TEST-R7-WEI, 20000), come back to the same booking, and report what a rider is told while the top-up waits for approval. Then finish by card with 4242 4242 4242 4242.",
+    "goal": "Log in (English). Your wallet is almost empty on purpose. Start a booking on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines: the app must show clearly how much is missing and lead you to a top-up. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered as a way to pay a trip; the page must point to a wallet top-up instead. Send an MTN Cash top-up request (reference AI-TEST-R8-WEI, 20000), come back to the same booking, and report what a rider is told while the top-up waits for approval. Then finish by card with 4242 4242 4242 4242. Fixed since the last run, check it: the payment page must mention your pending top-up and say why the wallet switch does not turn on.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -424,7 +424,7 @@
     "id": "rania",
     "platform": "android",
     "profile": "Teacher in Damascus, 41. Reads Arabic only, uses large text, careful with money, not technical.",
-    "goal": "Log in (Arabic, large text) and FIRST book one seat on the 17:55 trip TODAY (23 December) from Damascus to Tartus with Barada Lines; pay from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then open every bottom tab and scroll each page to its end. Then find how to rate a past trip and how to follow the bus on the map.",
+    "goal": "Log in (Arabic, large text) and FIRST book one seat on the 17:55 trip TODAY (23 December) from Damascus to Tartus with Barada Lines; pay from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then open every bottom tab and scroll each page to its end. Then find how to rate a past trip and how to follow the bus on the map. Fixed since the last run, check it: the route arrow must point the reading way in Arabic; 'View ticket' after paying must open the ticket itself; passenger gender must not be preselected for others.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -442,7 +442,7 @@
     "id": "sami",
     "platform": "android",
     "profile": "University student in Homs, 22. Impatient, uses the app in English, dark mode, small old phone.",
-    "goal": "Log in and first open My Tickets: an old booking of yours was held without payment; report its status, what the screen says and any notification about it. Then start a booking of TWO seats (you and 'AI test Friend') on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered as a way to pay a trip; the page must point to a wallet top-up instead. From that page open the wallet top-up, send an MTN Cash request of 50000 with reference AI-TEST-R7-MTN, and come back: the same seats and passenger names must still be there. Pay from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Then cancel ONE of the two seats, note the fee and refund shown before confirming, and check the wallet received exactly that.",
+    "goal": "Log in and first open My Tickets and note what is there. Then start a booking of TWO seats (you and 'AI test Friend') on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered as a way to pay a trip; the page must point to a wallet top-up instead. From that page open the wallet top-up, send an MTN Cash request of 50000 with reference AI-TEST-R8-MTN, and come back: the same seats and passenger names must still be there. Pay from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Then cancel ONE of the two seats, note the fee and refund shown before confirming, and check the wallet received exactly that. Fixed since the last run, check it: after cancelling one of two seats the ticket must say what was paid, what came back and what the remaining seat costs, with a status that is not simply 'Refunded'; the cancel buttons must be visible without hunting on this small phone.",
     "locale": "en-US",
     "geo": [
       34.7324,
@@ -460,7 +460,7 @@
     "id": "nour",
     "platform": "android",
     "profile": "Shop owner in Latakia, 35. Uses a tablet, switches between Arabic and English.",
-    "goal": "On the tablet (Arabic): send one wallet top-up request with Syriatel Cash (reference AI-TEST-R7-SYR, 30000) and one with Sham Cash (reference AI-TEST-R7-SHAM, 40000). For each report what the app says about where to send the money, the pending status and the history entry. Then book one seat on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered as a way to pay a trip; the page must point to a wallet top-up instead. Switch the language to English and back and look at every screen in both. Judge the tablet layout: wasted space, stretched or narrow parts.",
+    "goal": "On the tablet (Arabic): send one wallet top-up request with Syriatel Cash (reference AI-TEST-R8-SYR, 30000) and one with Sham Cash (reference AI-TEST-R8-SHAM, 40000). For each report what the app says about where to send the money, the pending status and the history entry. Then book one seat on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered as a way to pay a trip; the page must point to a wallet top-up instead. Switch the language to English and back and look at every screen in both. Judge the tablet layout: wasted space, stretched or narrow parts. Fixed since the last run, check it: pending requests appear in the wallet with their reference; sending the same reference twice says it was already received.",
     "locale": "ar-SY",
     "geo": [
       35.5317,
@@ -478,7 +478,7 @@
     "id": "hadi",
     "platform": "android",
     "profile": "Spare-parts trader in Damascus, 47. Sends goods to Homs every week, Arabic, dark mode.",
-    "goal": "Log in and send a parcel TODAY: 2 kg of spare parts on the 17:55 trip TODAY (23 December) from Damascus to Tartus with Barada Lines. Same-day parcels are new and allowed until 2 hours before departure; report whether today can be chosen and whether trips that are too close to departure are hidden or refused with a clear message. Pay from the wallet and check the amounts. Open the parcel's details, QR code and tracking. Then start a second parcel for tomorrow with packaging and extra services, compare the price line by line, finish it, and cancel it; check the refund.",
+    "goal": "Log in and send a parcel TODAY: 2 kg of spare parts on the 17:55 trip TODAY (23 December) from Damascus to Tartus with Barada Lines. Same-day parcels are new and allowed until 2 hours before departure; report whether today can be chosen and whether trips that are too close to departure are hidden or refused with a clear message. Pay from the wallet and check the amounts. Open the parcel's details, QR code and tracking. Then start a second parcel for tomorrow with packaging and extra services, compare the price line by line, finish it, and cancel it; check the refund. Fixed since the last run, check it: Back keeps what you typed in the parcel form; the packaging name shows instead of a raw placeholder; a search with no date says what is missing.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -496,7 +496,7 @@
     "id": "lina",
     "platform": "android",
     "profile": "Nurse in Damascus, 29. Pays with MTN Cash, slightly larger text, English.",
-    "goal": "Log in and first open My Tickets: an old booking of yours was held without payment; report its status and any notification about it. Then book one seat on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines using the discount code AITEST10 and pay from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. The wallet must drop by the DISCOUNTED total. Try a wrong code first (AITEST-NO) and report the message. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map.",
+    "goal": "Log in and book one seat on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines using the discount code AITEST10 and pay from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. The wallet must drop by the DISCOUNTED total. Try a wrong code first (AITEST-NO) and report the message. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map.  Fixed since the last run, check it: the ticket's total must be the discounted amount you paid.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -514,7 +514,7 @@
     "id": "omar",
     "platform": "android",
     "profile": "Civil servant in Damascus, 52. Arabic, older small phone, slightly larger text, cautious.",
-    "goal": "Log in. Note what My Tickets, Wallet and Account show. Sign out from the Account page (this once it is wanted), look at every signed-out tab, sign in again with the same account and compare: nothing may be missing, stuck or in red. Then book one seat on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Then cancel the whole booking and check fee, refund and wallet.",
+    "goal": "Log in. Note what My Tickets, Wallet and Account show. Sign out from the Account page (this once it is wanted), look at every signed-out tab, sign in again with the same account and compare: nothing may be missing, stuck or in red. Then book one seat on the 09:45 trip on 24 December from Damascus to Homs with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Then cancel the whole booking and check fee, refund and wallet. Fixed since the last run, check it: the booking time and the free-cancel deadline must be on the same clock; the refund box must say in money what comes back and what is kept as service fee.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -532,7 +532,7 @@
     "id": "yara",
     "platform": "android",
     "profile": "Pharmacist in Hama, 38. Needs very large text, high contrast, English.",
-    "goal": "At 200% text, log in and find help: Contact support in Account, FAQ, Terms, Privacy, About. The English name must read 'Bosta' everywhere, never 'Busta': list every place that is wrong. Send a report about a trip starting 'AI test:' and find it again under My reports. Then book one seat on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines from the wallet and report every cut or overlapping text on the way. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total.",
+    "goal": "At 200% text, log in and find help: Contact support in Account, FAQ, Terms, Privacy, About. The English name must read 'Bosta' everywhere, never 'Busta': list every place that is wrong. Send a report about a trip starting 'AI test:' and find it again under My reports. Then book one seat on the 12:10 trip on 24 December from Damascus to Latakia with Marqab Coast Lines from the wallet and report every cut or overlapping text on the way. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total.  Fixed since the last run, check it: every form field has a name; station names are readable.",
     "locale": "en-US",
     "geo": [
       35.1318,
@@ -551,7 +551,7 @@
     "id": "karim",
     "platform": "android",
     "profile": "Engineer in Damascus, 33. Arabic, dark mode, careful about his personal data.",
-    "goal": "Log in and go through the whole account area: edit the profile (name 'AI test Karim', then back to 'AI Tester'), open identity verification and read every step (do not upload a photo), refer and earn (code, share), notification preferences and quiet hours, dark mode off, on and following the phone, language. Open change phone number, password and delete account, read them and stop before the final confirm. Scroll every page to its end.",
+    "goal": "Log in and go through the whole account area: edit the profile (name 'AI test Karim', then back to 'AI Tester'), open identity verification and read every step (do not upload a photo), refer and earn (code, share), notification preferences and quiet hours, dark mode off, on and following the phone, language. Open change phone number, password and delete account, read them and stop before the final confirm. Scroll every page to its end. Fixed since the last run, check it: Change password under Account (open it, stop before asking for a code), dark mode 'match the phone', quiet hours refusing the same start and end.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -569,7 +569,7 @@
     "id": "maya",
     "platform": "android",
     "profile": "Student in Damascus, 20. Arabic, browses a lot before deciding, weak mobile signal.",
-    "goal": "Log in and search several routes and dates. Try every filter, every sort, the date strip, the calendar, swapping the cities, a day without trips and a route without trips. Open a company's reviews, amenities, policies and points. Compare boarding and dropping points. Then book one seat on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines, choosing a stop other than the first if there is one, from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Try to pick a seat that is already taken.",
+    "goal": "Log in and search several routes and dates. Try every filter, every sort, the date strip, the calendar, swapping the cities, a day without trips and a route without trips. Open a company's reviews, amenities, policies and points. Compare boarding and dropping points. Then book one seat on the 09:05 trip on 24 December from Damascus to Latakia with Barada Lines, choosing a stop other than the first if there is one, from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Try to pick a seat that is already taken. Fixed since the last run, check it: a stop other than the first must keep its own time on the ticket, My Tickets and the PDF.",
     "locale": "ar-SY",
     "geo": [
       33.5138,

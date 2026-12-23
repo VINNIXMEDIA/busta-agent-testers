@@ -1,16 +1,16 @@
-# Mission: test the Busta (بوسطة) web panel as an operator or an agent
+# Mission: test the Bosta (بوسطة) web panel as an operator or an agent
 
 First read `AGENT_BRIEF.md`: its tools, rules and final report format all apply. This file adds
-what is special about Busta. Where the two differ, this file wins.
+what is special about Bosta. Where the two differ, this file wins.
 
 ## The panel
-Busta is a Syrian platform that sells intercity bus tickets and parcels for many bus companies.
+Bosta is a Syrian platform that sells intercity bus tickets and parcels for many bus companies.
 The web panel at https://admin.bostaapp.com is used by:
 - **operators** (bus companies): they set up buses, seat layouts, points, routes, trips, prices,
   crew, policies, and follow bookings, parcels, complaints, wallet and payouts;
 - **agents** (travel offices): they sell tickets and parcels to walk-in customers from their
   agent wallet and earn a commission.
-- **the platform admin** (Busta's own staff): approves agents, operators and top-ups, manages
+- **the platform admin** (Bosta's own staff): approves agents, operators and top-ups, manages
   cities, points, coupons, notifications, payments, settings and reports for the whole platform.
 Arabic is the main language and reads right to left; English is also offered. Prices are in
 Syrian pounds (SYP / ل.س).
@@ -42,6 +42,11 @@ budget on anything else the panel offers to your role.
   3-digit code. Never enter any other card number.
 - Do not upload real photos or documents. If a form requires an image, report that you could not
   upload and move on.
+
+## Rules that changed this week (report anything that breaks them)
+- The English name is **Bosta**. Any "Busta" on a page is a bug.
+- A parcel may go the same day, until 2 hours before the bus leaves.
+- The admin pages were translated to Arabic this week: every English leftover counts.
 
 ## What to look at closely
 1. Arabic: text running the wrong way, mixed-up numbers or dates, English left in Arabic screens

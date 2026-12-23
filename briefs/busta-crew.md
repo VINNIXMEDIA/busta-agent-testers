@@ -1,10 +1,10 @@
-# Mission: test Busta crew (بوسطة - الطاقم) as a real bus crew member
+# Mission: test Bosta crew (بوسطة - الطاقم) as a real bus crew member
 
 First read `AGENT_BRIEF.md`: its tools, rules and final report format all apply. This file adds
-what is special about the Busta crew app. Where the two differ, this file wins.
+what is special about the Bosta crew app. Where the two differ, this file wins.
 
 ## The app
-Busta is a Syrian platform for booking intercity bus tickets and sending parcels with many bus
+Bosta is a Syrian platform for booking intercity bus tickets and sending parcels with many bus
 companies. The crew app is for the people who work the trips: drivers, ticket officers and
 parcel couriers. It shows each person the trips they work, the passengers and parcels on them,
 and lets them check passengers in, run the trip check, start and end trips, and report problems.
@@ -31,6 +31,11 @@ profile, language and settings.
 - Emergency: open the screen and read it, but never place a call.
 - Start trip / End trip: only at the very end of your session, after everything else, because
   riders are still booking these trips while you test.
+
+## Rules that changed this week (report anything that breaks them)
+- The English name is **Bosta**. Any "Busta" the crew can read is a bug.
+- A passenger whose payment is not confirmed carries a "Payment not confirmed" badge.
+- Check-in opens on the day of the trip only, and the app must say so.
 
 ## What to look at closely
 1. Can a driver use it on the road: big enough buttons, readable text, few steps.

@@ -1,10 +1,10 @@
-# Mission: test Busta (بوسطة) as a real rider
+# Mission: test Bosta (بوسطة) as a real rider
 
 First read `AGENT_BRIEF.md`: its tools, rules and final report format all apply. This file adds
-what is special about Busta. Where the two differ, this file wins.
+what is special about Bosta. Where the two differ, this file wins.
 
 ## The app
-Busta is a Syrian app for booking intercity bus tickets (and sending parcels) from many bus
+Bosta is a Syrian app for booking intercity bus tickets (and sending parcels) from many bus
 companies. Arabic is the main language and reads right to left; English is also offered.
 Prices are in Syrian pounds (SYP / ل.س).
 
@@ -31,7 +31,16 @@ settings, wallet top-up requests, other payment methods, cancellations.
 - If a form asks for a National ID (الرقم الوطني, 11 digits), use `00000000001` for yourself and
   `00000000002`, `00000000003`... for other passengers. Use made-up names.
 
+## Rules that changed this week (report anything that breaks them)
+- The English name is **Bosta**. Any "Busta" a rider can read is a bug.
+- MTN Cash, Syriatel Cash and Sham Cash only TOP UP THE WALLET; Bosta's team approves each request.
+  They must not be offered for paying a trip. A trip is paid from the wallet or by card.
+- A parcel may go the same day, until 2 hours before the bus leaves.
+- A booking held without payment shows "Awaiting payment" and has no QR code.
+
 ## What to look at closely
+0. Scroll every page to its very end with a normal swipe before you judge it. If a page does not
+   scroll, say on which page and which swipe you used: that is a bug.
 1. Arabic: text running the wrong way, mixed-up numbers or dates, English words left in Arabic
    screens (and Arabic left in English screens), cut or overlapping text.
 2. The booking path: search (from, to, date), the list of buses, seat choice, passenger details,

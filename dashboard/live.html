@@ -63,6 +63,7 @@ const WORDS={waiting:'Waiting for a free machine',building:'App is being built',
 const langs={ar:'Arabic',en:'English',ja:'Japanese',es:'Spanish',hi:'Hindi'};
 let data=null,pick='all',open=null;
 const kind=t=>/desktop/i.test(t.device||'')?'desk':/ipad|tablet/i.test(t.device||'')?'tablet':'';
+const ORD={'':0,tablet:1,desk:2};
 const cap=s=>s?s[0].toUpperCase()+s.slice(1):'';
 const line=t=>t.state==='testing'?`Step ${t.shots}`:t.state==='done'?(t.score!=null?`Finished, ${t.score} out of 10`:'Finished'):WORDS[t.state];
 const src=t=>`/frame/${t.run}/${t.id}?v=${t.v}`;
@@ -97,7 +98,7 @@ function draw(){
   if(!T.length){const d=el('div');d.id='none';d.append(el('strong','','No round is running yet'),'This page fills with phones by itself when a round starts on GitHub. Leave it open.');main.replaceChildren(d);return}
   const want=[];
   for(const run of data.rounds){
-    const L=T.filter(t=>t.run===run.run&&(pick==='all'||(pick==='live'?LIVE.includes(t.state):t.platform===pick)));if(!L.length)continue;
+    const L=T.filter(t=>t.run===run.run&&(pick==='all'||(pick==='live'?LIVE.includes(t.state):t.platform===pick))).sort((a,b)=>ORD[kind(a)]-ORD[kind(b)]);if(!L.length)continue;
     let s=document.getElementById('r'+run.run);
     if(!s){s=el('section');s.id='r'+run.run;s.append(el('h2'),el('div','wall'))}
     const w=L.filter(t=>LIVE.includes(t.state)).length,h=el('span','',`${L.length} ${L.length===1?'tester':'testers'}${w?`, ${w} at work`:run.done?', round ended':''}${run.locked?". This computer's key can't open this round":''}`);

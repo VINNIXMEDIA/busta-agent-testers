@@ -21,7 +21,7 @@ jobs:
         with:
           token: ${{ github.token }}
           app: Check with pretend phones
-          plan: '{"android": [{"persona": "anna", "device": "Small phone, Android 11", "locale": "en-GB"}, {"persona": "lucia", "device": "Pixel Tablet, Android 11", "locale": "es-ES"}], "ios": [{"persona": "clara", "simulator": "iPhone SE (3rd generation)", "locale": "en-US"}], "web": [{"persona": "tom", "device": "iPhone SE, Safari (WebKit)", "locale": "en-GB"}]}'
+          plan: '{"android": [{"persona": "anna", "device": "Small phone, Android 11", "locale": "en-GB"}, {"persona": "lucia", "device": "Pixel Tablet, Android 11", "locale": "es-ES"}], "ios": [{"persona": "clara", "simulator": "iPhone SE (3rd generation)", "locale": "en-US"}, {"persona": "jonas", "simulator": "iPad Air", "locale": "en-US"}, {"persona": "noah", "simulator": "iPhone 16 Pro Max", "locale": "en-US"}, {"persona": "yuki", "simulator": "iPhone 16", "locale": "en-US"}], "web": [{"persona": "tom", "device": "iPhone SE, Safari (WebKit)", "locale": "en-GB"}]}'
   android:
     runs-on: ubuntu-latest
     strategy: { matrix: { include: [{ persona: anna, from: "2/anna" }, { persona: lucia, from: "2/lucia" }] } }
@@ -42,8 +42,8 @@ jobs:
         env: { P: "${{ matrix.persona }}" }
       - run: d="$RUNNER_TEMP/live"; touch "$d/stop"; for _ in $(seq 1 60); do [ -f "$d/stopped" ] && break; sleep 1; done; cat "$d/send.log"
   ios:
-    runs-on: macos-15
-    strategy: { matrix: { include: [{ persona: clara }] } }
+    runs-on: ${{ matrix.os }}
+    strategy: { matrix: { include: [{ persona: clara, os: macos-15 }, { persona: jonas, os: macos-26 }, { persona: noah, os: macos-latest }, { persona: yuki, os: macos-14 }] } }
     name: ios (${{ matrix.persona }}, check)
     steps: *steps
   web:

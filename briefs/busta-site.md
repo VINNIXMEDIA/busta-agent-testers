@@ -12,6 +12,7 @@ legal pages (privacy, terms, account deletion). There is no sign-in on this site
 You are testing the LIVE site before its public launch.
 
 ## Rules
+- Read only: never submit a form in this round. Open it, judge it, and stop before the send button.
 - Do not submit any form with real personal data. If a form asks for contact details, use a
   made-up name starting with `AI test`, the e-mail `ai-test@example.com` and the phone `0900000000`.
 - Do not download or install the apps; just check that the store links point somewhere sensible.

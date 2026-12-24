@@ -2,6 +2,7 @@
 
 Usage: python3 scripts/live.py --setup     # once: makes this computer's key, prints the half you may share
        python3 scripts/live.py             # opens http://127.0.0.1:8766
+       python3 scripts/live.py --save <run id> <folder>   # reports and steps of a finished round
        python3 scripts/live.py --demo      # the page with made-up movement, no network
 
 Each phone of a round uploads its newest screenshot, encrypted; the round puts them on the branch
@@ -104,6 +105,25 @@ class Wall:
                     os.close(r)
             return json.loads(out)
         return None
+
+    def save(self, rid, out):
+        """Writes a round's reports and steps to a folder: <out>/<tester>/report.md, findings.json, NN.jpg"""
+        self.git("fetch", "-q", "--no-tags", "--depth", "1", self.remote, f"+refs/heads/live/{rid}:refs/live/{rid}")
+        for line in self.git("ls-tree", "-r", f"refs/live/{rid}", "packs/").decode().splitlines():
+            head, name = line.split("\t")
+            who = Path(name).stem
+            pack = self.open_frame(self.git("cat-file", "blob", head.split()[2])) if SAFE.match(who) else None
+            if not pack:
+                continue
+            d = Path(out) / who
+            d.mkdir(parents=True, exist_ok=True)
+            for f, key in (("report.md", "report"), ("findings.json", "findings")):
+                if pack.get(key):
+                    (d / f).write_text(pack[key], encoding="utf-8")
+            for step, b64 in pack["steps"].items():
+                if step.isdigit():
+                    (d / f"{step}.jpg").write_bytes(base64.b64decode(b64))
+            print(f"{who}: {len(pack['steps'])} steps, {'report' if pack.get('report') else 'no report'}")
 
     def poll(self):
         refs = {}
@@ -281,12 +301,15 @@ def main():
     ap.add_argument("--port", type=int, default=8766)
     ap.add_argument("--remote", default="origin")
     ap.add_argument("--no-open", action="store_true")
+    ap.add_argument("--save", nargs=2, metavar=("RUN", "FOLDER"), help="write a round's reports and steps to a folder, then stop")
     a = ap.parse_args()
     if a.setup:
         return setup()
     wall = Demo() if a.demo else Wall(ROOT, a.remote)
     if not a.demo and not wall.keys:
         sys.exit("No key on this computer yet: python3 scripts/live.py --setup")
+    if a.save:
+        return wall.save(*a.save)
     server = ThreadingHTTPServer(("127.0.0.1", a.port), handler(wall))
     threading.Thread(target=wall.watch, daemon=True).start()
     url = f"http://127.0.0.1:{server.server_port}/"

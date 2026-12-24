@@ -40,7 +40,7 @@ jobs:
             n=$((n + 1)); cp "$f" "results/$P/$(printf %02d $n).png"; sleep 9; done
           echo '{"score": 7, "issues": [{"title": "Pretend finding", "severity": "minor", "screen": "Settings"}]}' > "results/$P/findings.json"
         env: { P: "${{ matrix.persona }}" }
-      - run: d="$RUNNER_TEMP/live"; touch "$d/stop"; for _ in $(seq 1 25); do [ -f "$d/stopped" ] && break; sleep 1; done; cat "$d/send.log"
+      - run: d="$RUNNER_TEMP/live"; touch "$d/stop"; for _ in $(seq 1 60); do [ -f "$d/stopped" ] && break; sleep 1; done; cat "$d/send.log"
   ios:
     runs-on: macos-15
     strategy: { matrix: { include: [{ persona: clara }] } }
@@ -53,6 +53,7 @@ jobs:
     steps: *steps
   page:
     runs-on: ubuntu-24.04
+    permissions: { contents: write }
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
@@ -81,5 +82,9 @@ jobs:
               print("errors:", errors)
               b.close()
           PY
-      - uses: actions/upload-artifact@v4
-        with: { name: page-pictures, path: "*.png", retention-days: 3 }
+      - name: Keep the pictures on a branch (made-up testers, open-source screenshots)
+        env: { T: "${{ github.token }}" }
+        run: |
+          mkdir /tmp/pics && cp *.png /tmp/pics && cd /tmp/pics && git init -q && git add . 
+          git -c user.name=check -c user.email=noreply@github.com commit -qm "Pictures of the live page, made-up testers"
+          git push -q -f "https://x-access-token:$T@github.com/$GITHUB_REPOSITORY" HEAD:refs/heads/cloud/live-check-pictures

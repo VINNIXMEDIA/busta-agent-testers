@@ -48,6 +48,22 @@ function look() {
     if (stop) break;
     await sleep(5000);
   }
+  // At the end, once: the report and every step, small, so the whole visit can be read back
+  try {
+    const steps = {};
+    for (const f of fs.readdirSync(dir).filter((f) => /^\d{1,4}\.png$/.test(f)).slice(0, 150)) {
+      const small = path.join(tmp, "step.jpg");
+      try {
+        execFileSync("python3", ["scripts/live_frame.py", path.join(dir, f), small], { cwd: root, stdio: "ignore", timeout: 20000 });
+        steps[f.slice(0, -4)] = fs.readFileSync(small).toString("base64");
+      } catch {}
+    }
+    const read = (f) => { try { return fs.readFileSync(path.join(dir, f), "utf8").slice(0, 200000); } catch { return null; } };
+    const file = path.join(tmp, "pack", `${persona}.json`);
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, seal(Buffer.from(JSON.stringify({ report: read("report.md"), findings: read("findings.json"), steps }))));
+    await client.uploadArtifact(`pack-${persona}`, [file], path.dirname(file), { retentionDays: 1, compressionLevel: 1 });
+  } catch (e) { console.log(String(e?.message || e).slice(0, 200)); }
   fs.writeFileSync(path.join(tmp, "stopped"), "");
   process.exit(0);
 })().catch((e) => { console.log(String(e?.message || e)); process.exit(0); });

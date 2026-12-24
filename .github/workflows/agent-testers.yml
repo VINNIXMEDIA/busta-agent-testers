@@ -427,7 +427,7 @@ jobs:
         run: git checkout -- scripts results_public.pem results_readers
       - name: Last frame of the live view
         if: always()
-        run: d="$RUNNER_TEMP/live"; [ -d "$d" ] && { touch "$d/stop"; for _ in $(seq 1 25); do [ -f "$d/stopped" ] && break; sleep 1; done; } || true
+        run: d="$RUNNER_TEMP/live"; [ -d "$d" ] && { touch "$d/stop"; for _ in $(seq 1 60); do [ -f "$d/stopped" ] && break; sleep 1; done; } || true
       - name: Encrypt results
         if: always()
         run: bash scripts/encrypt_results.sh "${{ matrix.persona }}"
@@ -562,7 +562,7 @@ jobs:
         run: git checkout -- scripts results_public.pem results_readers
       - name: Last frame of the live view
         if: always()
-        run: d="$RUNNER_TEMP/live"; [ -d "$d" ] && { touch "$d/stop"; for _ in $(seq 1 25); do [ -f "$d/stopped" ] && break; sleep 1; done; } || true
+        run: d="$RUNNER_TEMP/live"; [ -d "$d" ] && { touch "$d/stop"; for _ in $(seq 1 60); do [ -f "$d/stopped" ] && break; sleep 1; done; } || true
       - name: Encrypt results
         if: always()
         run: bash scripts/encrypt_results.sh "${{ matrix.persona }}"
@@ -672,7 +672,7 @@ jobs:
         run: git checkout -- scripts results_public.pem results_readers
       - name: Last frame of the live view
         if: always()
-        run: d="$RUNNER_TEMP/live"; [ -d "$d" ] && { touch "$d/stop"; for _ in $(seq 1 25); do [ -f "$d/stopped" ] && break; sleep 1; done; } || true
+        run: d="$RUNNER_TEMP/live"; [ -d "$d" ] && { touch "$d/stop"; for _ in $(seq 1 60); do [ -f "$d/stopped" ] && break; sleep 1; done; } || true
       - name: Encrypt results
         if: always()
         run: bash scripts/encrypt_results.sh "${{ matrix.persona }}"

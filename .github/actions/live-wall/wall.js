@@ -19,7 +19,7 @@ async function jobs() {
 }
 
 (async () => {
-  fs.mkdirSync(path.join(repo, "frames"), { recursive: true });
+  for (const d of ["frames", "packs"]) fs.mkdirSync(path.join(repo, d), { recursive: true });
   execFileSync("npm", ["install", "--silent", "--no-audit", "--no-fund", "--ignore-scripts", "--prefix", tmp, "@actions/artifact@2.3.2"], { stdio: "ignore", timeout: 120000 });
   const { DefaultArtifactClient } = require(path.join(tmp, "node_modules", "@actions/artifact"));
   const client = new DefaultArtifactClient();
@@ -40,13 +40,13 @@ async function jobs() {
     }
     try {
       const { artifacts } = await client.listArtifacts({ latest: true });
-      await Promise.all(artifacts.filter((a) => a.name.startsWith("live-") && seen[a.name] !== a.id).map(async (a) => {
+      await Promise.all(artifacts.filter((a) => /^(live|pack)-/.test(a.name) && seen[a.name] !== a.id).map(async (a) => {
         try {
           const to = path.join(tmp, "in", String(a.id));
           await client.downloadArtifact(a.id, { path: to });
           const who = a.name.slice(5);
           if (!/^[a-z0-9_-]{1,40}$/i.test(who)) return;
-          fs.copyFileSync(path.join(to, `${who}.json`), path.join(repo, "frames", `${who}.json`));
+          fs.copyFileSync(path.join(to, `${who}.json`), path.join(repo, a.name.startsWith("pack-") ? "packs" : "frames", `${who}.json`));
           fs.rmSync(to, { recursive: true, force: true });
           seen[a.name] = a.id;
         } catch {}   // replaced while we read it: the next round has the newer one
@@ -66,5 +66,5 @@ async function jobs() {
     if (done) break;
     await sleep(Math.max(2000, 12000 - (Date.now() - t0)));
   }
-  console.error(`Live view ended: ${Object.keys(seen).length} testers seen, ${pushes} updates`);
+  console.error(`Live view ended: ${Object.keys(seen).filter((n) => n.startsWith("live-")).length} testers seen, ${pushes} updates`);
 })().catch((e) => { console.error(`Live view stopped: ${String(e?.message || e).split("\n")[0]}`); });

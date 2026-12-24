@@ -39,7 +39,7 @@
     "id": "layla",
     "platform": "android",
     "profile": "Nurse in Homs, 29, Arabic only, travels with her mother.",
-    "goal": "Log in (Arabic). Book ONE seat on the 12:10 trip on 26 December from Damascus to Latakia with Marqab Coast Lines from the wallet ('pay from wallet' ON). Open the ticket and tap PDF: check the page is not blank, that station names are in Arabic, and that no line runs into another. Go back and cancel the whole booking with a reason typed by you (choose Others and write a long sentence in Arabic). BEFORE you confirm, the box must say that the refund goes to the Bosta wallet, and the 'cancel before' line must read as getting money back. After the cancel open PDF again: it must show a cancelled ticket with the reason, never a blank page. The amounts on the ticket must add up to what you paid. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Log in (Arabic). Second visit. Book ONE seat on the 14:20 trip TODAY (25 December) from Damascus to Tartus with Marqab Coast Lines from the wallet ('pay from wallet' ON) and open the ticket; do NOT cancel it, a crew tester checks this passenger in. Then start another booking of ONE seat on the same trip by card, wallet OFF, and when Stripe's page opens do NOT pay: leave the app to the home screen, come back, and leave the payment unfinished. Report what My Tickets, the booking page and the notifications say about the unpaid seat, whether the seat stays taken, for how long the app says it is held, and how you could still pay. Do not cancel it.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -168,7 +168,7 @@
     "id": "mehmet",
     "platform": "android",
     "profile": "Shop owner, 38, types long messages mixing Arabic, English and emoji.",
-    "goal": "Log in (Arabic). On Send parcel search with a length of 99999999999 cm, then 1001, then 1000: only 1000 or less may go on, with an Arabic reason. Then fill the form for tomorrow, 26 December, on the 12:10 trip from Damascus to Latakia with Marqab Coast Lines: type a father's name longer than 50 letters for the sender, press continue: the field itself must say in Arabic what is wrong, and the message must go when you correct it and leave the field. Leave required fields empty and correct them the same way. Use 'fill' with a recent contact: the phone number must start with 0. Then send a small parcel from the wallet and check its page. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Log in (Arabic). Second visit: parcels are switched on for a few trips now. Send a small parcel (1 kg documents) TODAY on the 14:20 trip TODAY (25 December) from Damascus to Tartus with Marqab Coast Lines from the wallet: fill the whole form, using 'fill' with a recent contact once (the phone number must start with 0), check price, tax and total line by line, pay, and open its page, QR code and tracking. Do NOT cancel it, a crew tester works with it. Then book ONE seat on the 12:10 trip TODAY (25 December) from Damascus to Latakia with Marqab Coast Lines from the wallet and open the ticket; do not cancel it. If a trip is not offered, say so and take nothing else.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -658,7 +658,7 @@
     "id": "salma",
     "platform": "web",
     "profile": "Ticket agent at a small travel office near the Damascus Pullman garages, 34. Sells tickets to walk-in customers on a desktop, Arabic.",
-    "goal": "Sign in to the agent panel (Arabic, desktop). FIRST book a parcel for a customer TODAY on the 17:55 trip TODAY (25 December) from Damascus to Tartus with Barada Lines, leaving the optional size fields empty, all the way to the stored parcel: this crashed this morning. Open the parcel's page and print it. Then sell ONE ticket on the 09:45 trip on 26 December from Damascus to Homs with Marqab Coast Lines, cancel it, and check that commission, revenue and wallet show the same figures on the dashboard, bookings, commission ledger, wallet and reports, and that the cancel dialog says who keeps the commission. Read the notifications page: every text must be in Arabic. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Sign in to the agent panel (Arabic, desktop). Second visit: parcels are switched on for a few trips now. FIRST book a parcel for a customer TODAY on the 17:55 trip TODAY (25 December) from Damascus to Tartus with Barada Lines, leaving the optional size fields empty, all the way to the stored parcel. Open the parcel's page and print it. Then sell TWO seats on that same 17:55 trip and TWO seats on the 14:20 trip TODAY (25 December) from Damascus to Tartus with Marqab Coast Lines (made-up names starting 'AI test', National IDs 00000000021 to 00000000024). Do NOT cancel any of them: crew testers check these passengers in. Write down seat numbers, amounts and your commission for the parcel and the tickets, and compare them with the wallet and the commission ledger. If a trip is not offered, say so and take nothing else.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -674,7 +674,7 @@
     "id": "bilal",
     "platform": "web",
     "profile": "Part-time agent, 27, sells tickets from his phone at a shop in Tartus, prefers English.",
-    "goal": "Sign in to the agent panel on the phone (English). FIRST book a parcel for tomorrow on the 12:10 trip on 26 December from Damascus to Latakia with Marqab Coast Lines with only the required fields, to the end, and open its page. Then sell TWO seats on the 09:05 trip on 26 December from Damascus to Latakia with Barada Lines (made-up names, National IDs 00000000018 and 00000000019) and cancel ONE: every amount in the cancel box must be for that one seat and add up to what was paid for it; check the booking page and wallet afterwards. Open the command search and the menu on this small screen. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Sign in to the agent panel on the phone (English). Second visit: parcels are switched on for a few trips now. FIRST book a parcel (1 kg, only the required fields) TODAY on the 12:10 trip TODAY (25 December) from Damascus to Latakia with Marqab Coast Lines, to the end, and open its page. Then book a second parcel TODAY on the 14:20 trip TODAY (25 December) from Damascus to Tartus with Marqab Coast Lines. Then sell TWO seats on the 12:10 trip and ONE seat on the 14:20 trip (made-up names starting 'AI test', National IDs 00000000025 to 00000000027). Do NOT cancel any of them: crew testers check these passengers in. Write down seat numbers and amounts and check the wallet afterwards. If a trip is not offered, say so and take nothing else.",
     "locale": "en-US",
     "geo": [
       34.889,

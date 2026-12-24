@@ -18,6 +18,10 @@ the bookings you make take real seats, so stay inside the limits below.
   logs in with this same account. Open those screens and report on them, but stop before the
   final confirm.
 
+- New: at the first start the app may show Bosta's usage policy and ask you to agree. Read it to the
+  end, report anything unclear, wrong or missing (also a message that the latest text did not load),
+  then agree and go on: you are testing it on a test account.
+
 ## Test everything
 The owner wants every feature tried. First do your persona's goal, then use the rest of your
 budget to explore anything else the app offers: other routes and dates, parcels, reviews and

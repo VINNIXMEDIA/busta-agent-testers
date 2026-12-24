@@ -20,6 +20,10 @@ work, so passengers may appear while you test: refresh the lists a few times.
 - Do NOT change the password and do not log out at the end: the next test run uses this account.
   Open those screens and report on them, but stop before the final confirm.
 
+- New: at the first start the app may show Bosta's usage policy and ask you to agree. Read it to the
+  end, report anything unclear, wrong or missing (also a message that the latest text did not load),
+  then agree and go on: you are testing it on a test account.
+
 ## Test everything
 The owner wants every feature tried. First do your persona's goal, then explore the rest:
 today's trips, upcoming trips, history, trip details, passenger list, check-in by hand, the

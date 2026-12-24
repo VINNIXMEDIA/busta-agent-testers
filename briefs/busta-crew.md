@@ -24,6 +24,9 @@ work, so passengers may appear while you test: refresh the lists a few times.
   end, report anything unclear, wrong or missing (also a message that the latest text did not load),
   then agree and go on: you are testing it on a test account.
 
+- The clock of your phone or browser runs on UTC, up to 3 hours behind Syria. Around midnight it can
+  still show the day before: go by the dates in your goal, and do not report the clock as a bug.
+
 ## Test everything
 The owner wants every feature tried. First do your persona's goal, then explore the rest:
 today's trips, upcoming trips, history, trip details, passenger list, check-in by hand, the

@@ -31,6 +31,9 @@ You are testing the LIVE system before its public launch. There are no real cust
 - The operator account "AI Test Lines" is a test company that starts empty. Agents sell on the
   real demo companies' trips.
 
+- The clock of your phone or browser runs on UTC, up to 3 hours behind Syria. Around midnight it can
+  still show the day before: go by the dates in your goal, and do not report the clock as a bug.
+
 ## Test everything
 The owner wants every feature tried. First do your persona's goal, then use the rest of your
 budget on anything else the panel offers to your role.

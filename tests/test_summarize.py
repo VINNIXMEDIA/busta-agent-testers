@@ -207,13 +207,13 @@ class Reproduction(unittest.TestCase):
         self.assertIn("Reproduced on 1 of 3 devices, not reproduced on 1, unclear on 1.", md)
         rows = [line for line in md.splitlines() if line.startswith(("| yes", "| no", "| unclear"))]
         self.assertEqual([r.split(" | ")[1] for r in rows], ["layla", "kenji", "anna"])
-        self.assertEqual(rows[0], "| yes | layla | Pixel 6, Android 13 | ar-EG | x1.15 | 04, 05 | Crash \\| on Send |")
+        self.assertEqual(rows[0], "| yes | layla | Pixel 6, Android 11 | ar-SY | x1.15 | 04, 05 | Crash \\| on Send |")
         self.assertIn("## Everything else the agents reported", md)
         self.assertIn("| minor | Arabic digits mixed | 1 (layla) | Send |", md)
 
     def test_ios_persona_shows_simulator_and_text_size(self):
         self.assertEqual(summarize.phone(summarize.personas_by_id()["clara"]),
-                         ("iPhone SE (3rd generation), iOS 18", "fr-FR", "large"))
+                         ("iPhone SE (3rd generation), iOS 18", "en-US", "large"))
 
     def test_a_normal_run_has_no_reproduction_table(self):
         with tempfile.TemporaryDirectory() as d:

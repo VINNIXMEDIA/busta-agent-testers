@@ -4,7 +4,7 @@
 set -uo pipefail
 # Bosta: some of GitHub's machines cannot reach our server at all (proven 2026-12-23: their connection
 # attempts never arrive there). Stop at once and say so, instead of testing an app with no network.
-reach=000; for try in 1 2 3; do reach=$(curl -s -o /dev/null -m 15 -w '%{http_code}' https://api.bostaapp.com/api/health); [ "$reach" = 200 ] && break; sleep 5; done
+reach=000; for _ in 1 2 3; do reach=$(curl -s -o /dev/null -m 15 -w '%{http_code}' https://api.bostaapp.com/api/health); [ "$reach" = 200 ] && break; sleep 5; done
 if [ "$reach" != 200 ]; then echo "::error::NO ROUTE: this GitHub machine cannot reach api.bostaapp.com ($reach). Not an app result: run this persona again."; exit 1; fi
 : "${WEB_URL:?web_url missing}" "${PERSONA:?}"
 export WEB_PORT="${WEB_PORT:-9333}"

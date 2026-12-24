@@ -369,7 +369,7 @@ jobs:
       - name: Live view
         continue-on-error: true
         uses: ./.github/actions/live-phone
-        env: { PERSONA: "${{ matrix.persona }}", LIVE_PLATFORM: android, DEVICE_NAME: "${{ matrix.device || matrix.simulator }}" }
+        env: { PERSONA: "${{ matrix.persona }}", LIVE_PLATFORM: android, DEVICE_NAME: "${{ matrix.device }}" }
         with:
           app: ${{ contains(inputs.brief, 'crew') && 'Crew app' || contains(inputs.brief, 'panel') && 'Company panel' || contains(inputs.brief, 'site') && 'Website' || 'Passenger app' }}
       - name: Emulator + agent
@@ -531,7 +531,7 @@ jobs:
       - name: Live view
         continue-on-error: true
         uses: ./.github/actions/live-phone
-        env: { PERSONA: "${{ matrix.persona }}", LIVE_PLATFORM: ios, DEVICE_NAME: "${{ matrix.device || matrix.simulator }}" }
+        env: { PERSONA: "${{ matrix.persona }}", LIVE_PLATFORM: ios, DEVICE_NAME: "${{ matrix.simulator }}" }
         with:
           app: ${{ contains(inputs.brief, 'crew') && 'Crew app' || contains(inputs.brief, 'panel') && 'Company panel' || contains(inputs.brief, 'site') && 'Website' || 'Passenger app' }}
       - name: Agent
@@ -636,7 +636,7 @@ jobs:
       - name: Live view
         continue-on-error: true
         uses: ./.github/actions/live-phone
-        env: { PERSONA: "${{ matrix.persona }}", LIVE_PLATFORM: web, DEVICE_NAME: "${{ matrix.device || matrix.simulator }}" }
+        env: { PERSONA: "${{ matrix.persona }}", LIVE_PLATFORM: web, DEVICE_NAME: "${{ matrix.device }}" }
         with:
           app: ${{ contains(inputs.brief, 'crew') && 'Crew app' || contains(inputs.brief, 'panel') && 'Company panel' || contains(inputs.brief, 'site') && 'Website' || 'Passenger app' }}
       # Hosts of block_hosts are blocked inside the browser (scripts/web/browser.py):

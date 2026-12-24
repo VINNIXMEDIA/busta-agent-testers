@@ -1,0 +1,10 @@
+name: Mac probe
+on: { push: { branches: [cloud/mac-probe] } }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
+    strategy: { fail-fast: false, matrix: { os: [macos-15, macos-15-intel, macos-26, macos-26-intel] } }
+    steps:
+      - run: uname -m; sw_vers; ls /Applications | grep -i xcode; xcrun simctl list runtimes | grep iOS

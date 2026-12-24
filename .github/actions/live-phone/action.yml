@@ -1,0 +1,10 @@
+name: Live phone
+description: >-
+  Sends this tester's newest screenshot, encrypted, while the agent works, for the live page
+  (scripts/live.py). An action and not a script, because only actions may upload in the middle of
+  a job: the phones' jobs keep a read-only token.
+inputs:
+  app: { description: "What is tested, shown on the page", required: true }
+runs:
+  using: node24
+  main: main.js

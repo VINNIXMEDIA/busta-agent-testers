@@ -125,6 +125,26 @@ jobs:
             PERSONAS="$W" PLATFORM=web python3 scripts/matrix.py; } >> "$GITHUB_OUTPUT"
           case "$(printf '%s' "$W" | tr -d ' ,')" in ""|none) ;; *) case "$U" in https://*|http://*) ;; *) echo "::error::web_personas needs web_url (https://...)"; exit 1 ;; esac ;; esac
 
+  # The live page: gathers the phones' encrypted frames on the branch live/<run id>. No app code and
+  # no agent runs here, so only this job may write.
+  live:
+    name: live view
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: ./.github/actions/live-wall
+        env: { LIVE_JOB_NAME: live view }
+        with:
+          token: ${{ github.token }}
+          app: ${{ contains(inputs.brief, 'crew') && 'Crew app' || contains(inputs.brief, 'panel') && 'Company panel' || contains(inputs.brief, 'site') && 'Website' || 'Passenger app' }}
+          plan: '{"android": ${{ needs.plan.outputs.android }}, "ios": ${{ needs.plan.outputs.ios }}, "web": ${{ needs.plan.outputs.web }}}'
+
   build-android:
     needs: plan
     if: needs.plan.outputs.android != '[]'
@@ -182,7 +202,7 @@ jobs:
         with: { name: app-android, path: out/, retention-days: 3 }
       - name: Restore the workflow's own scripts
         if: always()
-        run: git checkout -- scripts results_public.pem
+        run: git checkout -- scripts results_public.pem results_readers
       - name: Encrypt build log
         if: always()
         run: bash scripts/encrypt_results.sh build-log-android
@@ -235,7 +255,7 @@ jobs:
         with: { name: app-ios, path: out/, retention-days: 3 }
       - name: Restore the workflow's own scripts
         if: always()
-        run: git checkout -- scripts results_public.pem
+        run: git checkout -- scripts results_public.pem results_readers
       - name: Encrypt build log
         if: always()
         run: bash scripts/encrypt_results.sh build-log-ios
@@ -345,6 +365,13 @@ jobs:
           sudo iptables -I OUTPUT -m owner --gid-owner noinet ! -o lo -j REJECT
           sudo ip6tables -I OUTPUT -m owner --gid-owner noinet ! -o lo -j REJECT
 
+      # The live page (scripts/live.py): this phone's newest screenshot, encrypted, while the agent works
+      - name: Live view
+        continue-on-error: true
+        uses: ./.github/actions/live-phone
+        env: { PERSONA: "${{ matrix.persona }}", LIVE_PLATFORM: android, DEVICE_NAME: "${{ matrix.device || matrix.simulator }}" }
+        with:
+          app: ${{ contains(inputs.brief, 'crew') && 'Crew app' || contains(inputs.brief, 'panel') && 'Company panel' || contains(inputs.brief, 'site') && 'Website' || 'Passenger app' }}
       - name: Emulator + agent
         uses: reactivecircus/android-emulator-runner@v2
         env:
@@ -397,7 +424,10 @@ jobs:
       # runs a script by name afterwards: put the trusted scripts and the public key back first.
       - name: Restore the workflow's own scripts
         if: always()
-        run: git checkout -- scripts results_public.pem
+        run: git checkout -- scripts results_public.pem results_readers
+      - name: Last frame of the live view
+        if: always()
+        run: d="$RUNNER_TEMP/live"; [ -d "$d" ] && { touch "$d/stop"; for _ in $(seq 1 25); do [ -f "$d/stopped" ] && break; sleep 1; done; } || true
       - name: Encrypt results
         if: always()
         run: bash scripts/encrypt_results.sh "${{ matrix.persona }}"
@@ -497,6 +527,13 @@ jobs:
           print("login written for", os.environ["PERSONA"])
           PY
 
+      # The live page (scripts/live.py): this phone's newest screenshot, encrypted, while the agent works
+      - name: Live view
+        continue-on-error: true
+        uses: ./.github/actions/live-phone
+        env: { PERSONA: "${{ matrix.persona }}", LIVE_PLATFORM: ios, DEVICE_NAME: "${{ matrix.device || matrix.simulator }}" }
+        with:
+          app: ${{ contains(inputs.brief, 'crew') && 'Crew app' || contains(inputs.brief, 'panel') && 'Company panel' || contains(inputs.brief, 'site') && 'Website' || 'Passenger app' }}
       - name: Agent
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -522,7 +559,10 @@ jobs:
       # runs a script by name afterwards: put the trusted scripts and the public key back first.
       - name: Restore the workflow's own scripts
         if: always()
-        run: git checkout -- scripts results_public.pem
+        run: git checkout -- scripts results_public.pem results_readers
+      - name: Last frame of the live view
+        if: always()
+        run: d="$RUNNER_TEMP/live"; [ -d "$d" ] && { touch "$d/stop"; for _ in $(seq 1 25); do [ -f "$d/stopped" ] && break; sleep 1; done; } || true
       - name: Encrypt results
         if: always()
         run: bash scripts/encrypt_results.sh "${{ matrix.persona }}"
@@ -592,6 +632,13 @@ jobs:
           print("login written for", os.environ["PERSONA"])
           PY
 
+      # The live page (scripts/live.py): this phone's newest screenshot, encrypted, while the agent works
+      - name: Live view
+        continue-on-error: true
+        uses: ./.github/actions/live-phone
+        env: { PERSONA: "${{ matrix.persona }}", LIVE_PLATFORM: web, DEVICE_NAME: "${{ matrix.device || matrix.simulator }}" }
+        with:
+          app: ${{ contains(inputs.brief, 'crew') && 'Crew app' || contains(inputs.brief, 'panel') && 'Company panel' || contains(inputs.brief, 'site') && 'Website' || 'Passenger app' }}
       # Hosts of block_hosts are blocked inside the browser (scripts/web/browser.py):
       # the tester is told where a link to one of them would have gone.
       - name: Browser + agent
@@ -622,7 +669,10 @@ jobs:
       # runs a script by name afterwards: put the trusted scripts and the public key back first.
       - name: Restore the workflow's own scripts
         if: always()
-        run: git checkout -- scripts results_public.pem
+        run: git checkout -- scripts results_public.pem results_readers
+      - name: Last frame of the live view
+        if: always()
+        run: d="$RUNNER_TEMP/live"; [ -d "$d" ] && { touch "$d/stop"; for _ in $(seq 1 25); do [ -f "$d/stopped" ] && break; sleep 1; done; } || true
       - name: Encrypt results
         if: always()
         run: bash scripts/encrypt_results.sh "${{ matrix.persona }}"

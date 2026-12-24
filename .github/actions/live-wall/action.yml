@@ -1,0 +1,13 @@
+name: Live wall
+description: >-
+  Gathers the encrypted frames of every phone of this run and puts them on the branch
+  live/<run id>, about five times a minute, until the run ends. The page (scripts/live.py) reads that
+  branch with plain git: no login, no key on GitHub. This job runs no app code and no agent, so it
+  alone gets a token that can write.
+inputs:
+  token: { description: "contents: write, actions: read", required: true }
+  plan: { description: "The testers of this run, JSON", required: true }
+  app: { description: "What is tested", required: true }
+runs:
+  using: node24
+  main: wall.js

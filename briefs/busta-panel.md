@@ -25,11 +25,15 @@ You are testing the LIVE system before its public launch. There are no real cust
   that are clearly test records (names starting `AI test`, the `AI Tester` riders, the `AI Agent`
   agents, the `AI Test Lines` operator, coupon `AITEST-ADMIN`). Open every other page and form and
   report on it, but put back anything you change. Never change payment methods, the Stripe switch,
-  passwords, or real companies' data, and never send a notification to everyone.
+  passwords, or real companies' data, and never send a notification to everyone. Leave everything that
+  switches messages, notifications, background jobs or the trip check on or off as it is. If your goal
+  has you save a settings form, save the same values, and put back at once anything that differs.
+- **Cancelling a whole trip:** only the one trip your goal names, of the company `AI Test Lines`, after
+  you checked its company, date and time twice. Never any other trip.
 - Do NOT change the password, the email or the phone number, and do not delete anything you did not
   create in this session. Open those screens and report on them, but stop before the final confirm.
-- The operator account "AI Test Lines" is a test company that starts empty. Agents sell on the
-  real demo companies' trips.
+- The operator account "AI Test Lines" is a test company. Agents sell on its trips and on the demo
+  companies' trips.
 
 - The clock of your phone or browser runs on UTC, up to 3 hours behind Syria. Around midnight it can
   still show the day before: go by the dates in your goal, and do not report the clock as a bug.
@@ -45,6 +49,14 @@ budget on anything else the panel offers to your role.
   3-digit code. Never enter any other card number.
 - Do not upload real photos or documents. If a form requires an image, report that you could not
   upload and move on.
+
+## When something goes wrong on a trip
+The owner wants to know what each side can do and see when a bus is late, breaks down or has an
+accident, when a passenger does not come, a parcel is missing, or a whole trip is cancelled. For each
+of these your goal names, write in your report: what you could do, which words or category you had to
+pick, and what you saw afterwards. If there is no way to do it, say "no way found" and where you looked.
+App messages are switched off in this round: a message that does not arrive is NOT a bug. Note only
+where a passenger would have needed one.
 
 ## Rules that changed this week (report anything that breaks them)
 - The English name is **Bosta**. Any "Busta" on a page is a bug.

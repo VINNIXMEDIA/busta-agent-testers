@@ -85,8 +85,8 @@ on:
         description: "With replay_traces: replays of each trace, the last one with the network of the tools closed"
         type: number
         default: 20
-      repair:
-        description: "With replay_traces, uses your model credit: when a trace does not replay as recorded, at most this many proposals of the agent for the step, each checked by ecr repair (docs/replay.md). Add ', public' to print the proposals (open-source apps only)"
+      app_run:
+        description: "Empty: build the app, then test it. build: only build it (encrypted, kept 3 days). A run id: test the app that run built"
         default: ""
 
 permissions:
@@ -119,10 +119,12 @@ jobs:
           I: ${{ inputs.ios_personas }}
           W: ${{ inputs.web_personas }}
           U: ${{ inputs.web_url }}
+          APP_RUN: ${{ inputs.app_run }}
         run: |
           { PERSONAS="$A" PLATFORM=android python3 scripts/matrix.py
             PERSONAS="$I" PLATFORM=ios python3 scripts/matrix.py
             PERSONAS="$W" PLATFORM=web python3 scripts/matrix.py; } >> "$GITHUB_OUTPUT"
+          case "$APP_RUN" in ""|build) ;; *[!0-9]*) echo "::error::app_run must be empty, build or a run id"; exit 1 ;; esac
           case "$(printf '%s' "$W" | tr -d ' ,')" in ""|none) ;; *) case "$U" in https://*|http://*) ;; *) echo "::error::web_personas needs web_url (https://...)"; exit 1 ;; esac ;; esac
 
   # The live page: gathers the phones' encrypted frames on the branch live/<run id>. No app code and
@@ -130,6 +132,7 @@ jobs:
   live:
     name: live view
     needs: plan
+    if: inputs.app_run != 'build'
     runs-on: ubuntu-latest
     timeout-minutes: 355
     permissions:
@@ -147,7 +150,7 @@ jobs:
 
   build-android:
     needs: plan
-    if: needs.plan.outputs.android != '[]'
+    if: needs.plan.outputs.android != '[]' && (inputs.app_run == '' || inputs.app_run == 'build')
     runs-on: ubuntu-latest
     timeout-minutes: 60
     outputs:
@@ -155,22 +158,25 @@ jobs:
       apk_sha256: ${{ steps.built.outputs.apk_sha256 }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
+      # Quiet on purpose: actions/checkout prints the title of the commit it takes, and this log is public.
+      - name: App source
         id: app_source
         if: inputs.source_repo != ''
-        with:
-          repository: ${{ inputs.source_repo }}
-          ref: ${{ inputs.ref }}
-          token: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}   # the secret only for a private app repo
-          path: src
-          persist-credentials: false
+        env:
+          SOURCE: ${{ inputs.source_repo }}
+          REF: ${{ inputs.ref }}
+          TOKEN: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}   # the secret only for a private app repo
+        run: bash scripts/build/source.sh src
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: "17" }
+      # Caches of a public repo are stored in the open: only for an app whose source is here, never for source_repo
       - uses: gradle/actions/setup-gradle@v4   # Gradle cache between runs
+        if: inputs.source_repo == ''
         with: { cache-read-only: false }
       - uses: actions/cache@v4
+        if: inputs.source_repo == ''
         with:
           path: ~/.npm
           key: npm-android-${{ hashFiles('**/package-lock.json') }}
@@ -197,7 +203,9 @@ jobs:
           echo "Android app: $SOURCE ${REF:-default branch} at $COMMIT, APK SHA-256 $SHA" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Encrypt APK
         env: { ARTIFACT_PASSPHRASE: "${{ secrets.ARTIFACT_PASSPHRASE }}" }
-        run: mkdir -p out && openssl enc -aes-256-cbc -pbkdf2 -salt -in app.apk -out out/app.apk.enc -pass env:ARTIFACT_PASSPHRASE
+        run: |
+          [ "${#ARTIFACT_PASSPHRASE}" -ge 32 ] || { echo "::error::ARTIFACT_PASSPHRASE is missing or shorter than 32 characters: run ./setup.sh"; exit 1; }
+          mkdir -p out && openssl enc -aes-256-cbc -pbkdf2 -iter 600000 -salt -in app.apk -out out/app.apk.enc -pass env:ARTIFACT_PASSPHRASE
       - uses: actions/upload-artifact@v4
         with: { name: app-android, path: out/, retention-days: 3 }
       - name: Restore the workflow's own scripts
@@ -212,19 +220,20 @@ jobs:
 
   build-ios:
     needs: plan
-    if: needs.plan.outputs.ios != '[]'
+    if: needs.plan.outputs.ios != '[]' && (inputs.app_run == '' || inputs.app_run == 'build')
     runs-on: macos-15
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
+      # Quiet on purpose: actions/checkout prints the title of the commit it takes, and this log is public.
+      - name: App source
+        id: app_source
         if: inputs.source_repo != ''
-        with:
-          repository: ${{ inputs.source_repo }}
-          ref: ${{ inputs.ref }}
-          token: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}   # the secret only for a private app repo
-          path: src
-          persist-credentials: false
+        env:
+          SOURCE: ${{ inputs.source_repo }}
+          REF: ${{ inputs.ref }}
+          TOKEN: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}   # the secret only for a private app repo
+        run: bash scripts/build/source.sh src
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - uses: actions/setup-java@v4   # Kotlin Multiplatform builds call Gradle from Xcode
@@ -232,6 +241,7 @@ jobs:
       - name: Latest Xcode
         run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)"
       - uses: actions/cache@v4
+        if: inputs.source_repo == ''
         with:
           path: |
             ~/.npm
@@ -250,7 +260,9 @@ jobs:
         run: bash scripts/build/ios.sh "$APP_DIR" "$FRAMEWORK"
       - name: Encrypt .app
         env: { ARTIFACT_PASSPHRASE: "${{ secrets.ARTIFACT_PASSPHRASE }}" }
-        run: mkdir -p out && openssl enc -aes-256-cbc -pbkdf2 -salt -in app-ios.tgz -out out/app-ios.tgz.enc -pass env:ARTIFACT_PASSPHRASE
+        run: |
+          [ "${#ARTIFACT_PASSPHRASE}" -ge 32 ] || { echo "::error::ARTIFACT_PASSPHRASE is missing or shorter than 32 characters: run ./setup.sh"; exit 1; }
+          mkdir -p out && openssl enc -aes-256-cbc -pbkdf2 -iter 600000 -salt -in app-ios.tgz -out out/app-ios.tgz.enc -pass env:ARTIFACT_PASSPHRASE
       - uses: actions/upload-artifact@v4
         with: { name: app-ios, path: out/, retention-days: 3 }
       - name: Restore the workflow's own scripts
@@ -265,6 +277,7 @@ jobs:
 
   android:
     needs: [plan, build-android]
+    if: ${{ !cancelled() && inputs.app_run != 'build' && needs.plan.outputs.android != '[]' && (needs.build-android.result == 'success' || (inputs.app_run != '' && needs.build-android.result == 'skipped')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -276,10 +289,13 @@ jobs:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }   # no token in .git/config: the agent reads text the app wrote
       - uses: actions/download-artifact@v4
-        with: { name: app-android }
+        with:
+          name: app-android
+          run-id: ${{ inputs.app_run || github.run_id }}
+          github-token: ${{ github.token }}
       - name: Decrypt APK
         env: { ARTIFACT_PASSPHRASE: "${{ secrets.ARTIFACT_PASSPHRASE }}" }
-        run: openssl enc -d -aes-256-cbc -pbkdf2 -in app.apk.enc -out app.apk -pass env:ARTIFACT_PASSPHRASE
+        run: openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in app.apk.enc -out app.apk -pass env:ARTIFACT_PASSPHRASE
       - run: pip install -q pillow && npm install -g --silent @anthropic-ai/claude-code
       - name: Codex CLI (model codex:<model>)
         if: startsWith(inputs.model, 'codex')
@@ -375,10 +391,10 @@ jobs:
       - name: Emulator + agent
         uses: reactivecircus/android-emulator-runner@v2
         env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ (inputs.replay_traces == '' || inputs.repair != '') && secrets.CLAUDE_CODE_OAUTH_TOKEN || '' }}
-          ANTHROPIC_API_KEY: ${{ (inputs.replay_traces == '' || inputs.repair != '') && secrets.ANTHROPIC_API_KEY || '' }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ inputs.replay_traces == '' && secrets.CLAUDE_CODE_OAUTH_TOKEN || '' }}
+          ANTHROPIC_API_KEY: ${{ inputs.replay_traces == '' && secrets.ANTHROPIC_API_KEY || '' }}
           # Codex CLI only (model codex:<model>): scripts/codex_agent.py gives it to the codex process alone
-          OPENAI_API_KEY: ${{ startsWith(inputs.model, 'codex') && (inputs.replay_traces == '' || inputs.repair != '') && secrets.OPENAI_API_KEY || '' }}
+          OPENAI_API_KEY: ${{ startsWith(inputs.model, 'codex') && inputs.replay_traces == '' && secrets.OPENAI_API_KEY || '' }}
           PERSONA: ${{ matrix.persona }}
           DEVICE: ${{ matrix.device }}
           FONT_SCALE: ${{ matrix.font_scale }}
@@ -392,14 +408,13 @@ jobs:
           BRIEF: ${{ inputs.bug_report != '' && inputs.brief == 'AGENT_BRIEF.md' && 'briefs/reproduce.md' || inputs.brief }}
           MODEL: ${{ inputs.model }}
           LLM_BASE_URL: ${{ inputs.llm_base_url }}
-          LLM_API_KEY: ${{ (inputs.replay_traces == '' || inputs.repair != '') && secrets.LLM_API_KEY || '' }}
+          LLM_API_KEY: ${{ inputs.replay_traces == '' && secrets.LLM_API_KEY || '' }}
           BLOCK_HOSTS: ${{ inputs.block_hosts }}
           RECORD_VIDEO: ${{ inputs.record_video }}
           REPLAY_PATH: ${{ inputs.replay_path }}
           MAP: ${{ inputs.map }}
           REPLAY_TRACES: ${{ inputs.replay_traces }}
           REPLAY_TIMES: ${{ inputs.replay_times }}
-          REPAIR: ${{ inputs.repair }}
           REPLAY_CLOSED_GROUP: ${{ inputs.replay_traces != '' && 'noinet' || '' }}
           REPLAY_PARAMS: ${{ inputs.replay_traces != '' && secrets.REPLAY_PARAMS || '' }}
           APP_SOURCE: ${{ inputs.source_repo || github.repository }}
@@ -437,6 +452,7 @@ jobs:
 
   ios:
     needs: [plan, build-ios]
+    if: ${{ !cancelled() && inputs.app_run != 'build' && needs.plan.outputs.ios != '[]' && (needs.build-ios.result == 'success' || (inputs.app_run != '' && needs.build-ios.result == 'skipped')) }}
     runs-on: macos-15
     timeout-minutes: 120
     strategy:
@@ -448,11 +464,14 @@ jobs:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }   # no token in .git/config: the agent reads text the app wrote
       - uses: actions/download-artifact@v4
-        with: { name: app-ios }
+        with:
+          name: app-ios
+          run-id: ${{ inputs.app_run || github.run_id }}
+          github-token: ${{ github.token }}
       - name: Decrypt .app
         env: { ARTIFACT_PASSPHRASE: "${{ secrets.ARTIFACT_PASSPHRASE }}" }
         run: |
-          openssl enc -d -aes-256-cbc -pbkdf2 -in app-ios.tgz.enc -out app-ios.tgz -pass env:ARTIFACT_PASSPHRASE
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in app-ios.tgz.enc -out app-ios.tgz -pass env:ARTIFACT_PASSPHRASE
           mkdir -p app && tar xzf app-ios.tgz -C app
       - name: Latest Xcode
         run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)"
@@ -572,7 +591,7 @@ jobs:
 
   web:
     needs: plan
-    if: needs.plan.outputs.web != '[]'
+    if: needs.plan.outputs.web != '[]' && inputs.app_run != 'build'
     # Playwright 1.58.0 has no dependency list yet for Ubuntu 26.04, which
     # ubuntu-latest now resolves to, so `playwright install --with-deps` fails
     # before the browser even starts (#46). Pin to 24.04 until Playwright adds support.

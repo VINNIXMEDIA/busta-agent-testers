@@ -38,12 +38,22 @@ settings, wallet top-up requests, other payment methods, cancellations.
 - If a form asks for a National ID (الرقم الوطني, 11 digits), use `00000000001` for yourself and
   `00000000002`, `00000000003`... for other passengers. Use made-up names.
 
+## When something goes wrong on a trip
+The owner wants to know what each side can do and see when a bus is late, breaks down or has an
+accident, when a passenger does not come, a parcel is missing, or a whole trip is cancelled. For each
+of these your goal names, write in your report: what you could do, which words or category you had to
+pick, and what you saw afterwards. If there is no way to do it, say "no way found" and where you looked.
+App messages are switched off in this round: a message that does not arrive is NOT a bug. Note only
+where a passenger would have needed one.
+
 ## Rules that changed this week (report anything that breaks them)
 - The English name is **Bosta**. Any "Busta" a rider can read is a bug.
 - MTN Cash, Syriatel Cash and Sham Cash only TOP UP THE WALLET; Bosta's team approves each request.
   They must not be offered for paying a trip. A trip is paid from the wallet or by card.
 - A parcel may go the same day, until 2 hours before the bus leaves.
 - A booking held without payment shows "Awaiting payment" and has no QR code.
+
+- Known, not a new finding: a wallet top-up may still ask for at least 1,000 pounds.
 
 ## What to look at closely
 0. Scroll every page to its very end with a normal swipe before you judge it. If a page does not

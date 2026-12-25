@@ -36,8 +36,16 @@ profile, language and settings.
   what it shows, then use whatever way the app offers to check a passenger in without it.
 - Anything you write (a report, a note, a case answer) must start with `AI test:`.
 - Emergency: open the screen and read it, but never place a call.
-- Start trip / End trip: only at the very end of your session, after everything else, because
-  riders are still booking these trips while you test.
+- Start trip / End trip: only if your goal says so, at the very end of your session, because other
+  testers are still using these trips.
+
+## When something goes wrong on a trip
+The owner wants to know what each side can do and see when a bus is late, breaks down or has an
+accident, when a passenger does not come, a parcel is missing, or a whole trip is cancelled. For each
+of these your goal names, write in your report: what you could do, which words or category you had to
+pick, and what you saw afterwards. If there is no way to do it, say "no way found" and where you looked.
+App messages are switched off in this round: a message that does not arrive is NOT a bug. Note only
+where a passenger would have needed one.
 
 ## Rules that changed this week (report anything that breaks them)
 - The English name is **Bosta**. Any "Busta" the crew can read is a bug.

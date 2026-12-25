@@ -36,6 +36,8 @@ profile, language and settings.
   what it shows, then use whatever way the app offers to check a passenger in without it.
 - Anything you write (a report, a note, a case answer) must start with `AI test:`.
 - Emergency: open the screen and read it, but never place a call.
+- Work only on the trip your goal names. The app may show you other trips: look, but press nothing on
+  them that starts, ends or changes something.
 - Start trip / End trip: only if your goal says so, at the very end of your session, because other
   testers are still using these trips.
 

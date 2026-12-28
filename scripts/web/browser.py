@@ -100,6 +100,8 @@ class Browser:
             blocked = lambda url: host_blocked(url, self.hosts)  # noqa: E731
             self.context.route(blocked, self._block)
             self.context.route_web_socket(blocked, lambda ws: ws.close())
+        if env.get("READ_ONLY") == "true":  # visitor rounds: nothing is ever sent to the site
+            self.context.route("**/*", lambda r: r.fallback() if r.request.method in ("GET", "HEAD", "OPTIONS") else (self.note("a form was not sent: this round only reads"), r.abort("blockedbyclient"))[1])
         self._watch(self.context.new_page(), opened=False)
         self.context.on("page", self._watch)  # after the first page: only tabs the site opens
         try:

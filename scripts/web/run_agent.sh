@@ -10,6 +10,7 @@ if [ "$reach" != 200 ]; then echo "::error::NO ROUTE: this GitHub machine cannot
 : "${WEB_URL:?web_url missing}" "${PERSONA:?}"
 export WEB_PORT="${WEB_PORT:-9333}"
 mkdir -p "results/$PERSONA"
+case "${BRIEF:-}" in *visitor*) export READ_ONLY=true MAX_TURNS=110 ;; esac
 LOG="${RUNNER_TEMP:-/tmp}/browser-$PERSONA.log"
 python3 scripts/web/browser.py serve > "$LOG" 2>&1 &
 BROWSER=$!
@@ -46,12 +47,12 @@ PROMPT="Read $BRIEF and personas.json, then do the mission until the final repor
 if [ "$AGENT_CLI" = codex ]; then
   # Codex CLI (model codex:<model>): the same commands and files, through scripts/codex_agent.py.
   # The tools reach the browser on 127.0.0.1, so they run outside Codex's sandbox, by full path.
-  python3 scripts/codex_agent.py --model "${CODEX_MODEL:-}" --max-turns 400 --allowed "$ALLOWED" \
+  python3 scripts/codex_agent.py --model "${CODEX_MODEL:-}" --max-turns "${MAX_TURNS:-400}" --allowed "$ALLOWED" \
     --events results/agent-events.jsonl --prompt "$PROMPT" \
     > results/agent-output.json 2> results/agent-errors.txt
 else
   claude -p "$PROMPT" \
-    --model "${MODEL:-sonnet}" --max-turns 400 --output-format json \
+    --model "${MODEL:-sonnet}" --max-turns "${MAX_TURNS:-400}" --output-format json \
     --tools "$AGENT_TOOLS" --system-prompt "$AGENT_SYSTEM_PROMPT" --allowedTools "$ALLOWED" \
     > results/agent-output.json 2> results/agent-errors.txt
 fi

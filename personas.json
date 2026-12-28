@@ -701,5 +701,118 @@
       "emulate": "Desktop Chrome",
       "theme": "light"
     }
+  },
+  {
+    "id": "v-hurry",
+    "platform": "web",
+    "profile": "Shop owner, 38, in Damascus, always in a hurry, reads only headings and buttons, Arabic.",
+    "goal": "You need a written agreement today with somebody who will run your shop's Instagram and make AI pictures for it every month. Describe it in your own words in the box on the first page, in three different ways, then look for it in the list. Then try the same for a shop rental. Say how far you get in five minutes.",
+    "locale": "ar-SY",
+    "geo": [
+      33.51,
+      36.28
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "v-elder",
+    "platform": "web",
+    "profile": "Retired teacher, 71, weak eyes, small old iPhone, reads only Arabic, afraid to press the wrong thing.",
+    "goal": "You lent your nephew money and want it on paper. Find out on this website whether it can help, what it costs, whether it is safe, and how you would start. Read slowly. Say which words or buttons you did not understand.",
+    "locale": "ar-SY",
+    "geo": [
+      33.51,
+      36.28
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "v-ai",
+    "platform": "web",
+    "profile": "Freelancer, 27, in Utrecht, builds AI agents and trains chatbots for small companies, Dutch.",
+    "goal": "You want a Dutch contract for building and running an AI agent for a client, with a monthly fee, who owns the prompts and data, and what happens when the AI makes a mistake. Find out if this website has it. Try the box, the search and the list in Dutch. List every kind of AI or online work you looked for and did not find.",
+    "locale": "nl-NL",
+    "geo": [
+      52.37,
+      4.9
+    ],
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "v-mistakes",
+    "platform": "web",
+    "profile": "Student, 20, types fast and wrong, mixes languages, presses back, turns the phone, taps twice.",
+    "goal": "Use the box on the first page and every field you can reach without an account with wrong input: only numbers, emoji, very long text, Arabic and English mixed, amounts such as 45k, 12,50 and 12.50, zero, minus. Change the language in the middle. Go back and forward. Report every place where the page loses what you typed, answers strangely or stays silent.",
+    "locale": "en-GB",
+    "geo": [
+      52.37,
+      4.9
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "v-agency",
+    "platform": "web",
+    "profile": "Owner of a small marketing agency with 6 clients, 44, works in English on a laptop.",
+    "goal": "You sign twenty contracts a month with clients, freelancers and influencers in the Netherlands and the Emirates. Decide in ten minutes whether this website could replace your lawyer's templates: which contracts exist for both countries, which are missing, whether the questions and the sample look professional, what makes you doubt it.",
+    "locale": "en-GB",
+    "geo": [
+      52.37,
+      4.9
+    ],
+    "device": {
+      "name": "Laptop, Chrome (Chromium)",
+      "emulate": "Desktop Chrome",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "v-pet",
+    "platform": "web",
+    "profile": "Has a cat that has not eaten since yesterday, 29, worried, Arabic, one hand on the phone.",
+    "goal": "Find a vet on this website and how you would reach one tonight. Then look for food for a cat with a weak stomach. Never send a request: stop before the last button and say what you believe would happen if you pressed it.",
+    "locale": "ar-SY",
+    "geo": [
+      33.51,
+      36.28
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "v-dog",
+    "platform": "web",
+    "profile": "Just adopted a puppy, 35, reads English, compares everything before deciding, small iPhone.",
+    "goal": "Find out who runs this website, what is real and what is only a sample, what the products and services cost and how delivery works. Open every page. Never send a request. Say what would stop you from trusting it.",
+    "locale": "en-GB",
+    "geo": [
+      33.51,
+      36.28
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
   }
 ]

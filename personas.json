@@ -814,5 +814,53 @@
       "emulate": "iPhone SE",
       "theme": "light"
     }
+  },
+  {
+    "id": "v-rider",
+    "platform": "web",
+    "profile": "Nurse, 45, travels from Damascus to her family in Latakia every month, reads only Arabic, cheap Android phone.",
+    "goal": "Find out on this website how you would book a seat, what it costs, how you pay without a bank card, what happens when the bus is late or cancelled, whether you can send a parcel, and how to get the app today. Then look for the rules, the privacy text and how to delete your account. Say what you could not find.",
+    "locale": "ar-SY",
+    "geo": [
+      33.51,
+      36.28
+    ],
+    "device": {
+      "name": "Galaxy S9+, Chrome (Chromium)",
+      "emulate": "Galaxy S9+",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "v-company",
+    "platform": "web",
+    "profile": "Runs a bus company with 14 buses in Aleppo, 58, careful with money, Arabic first, some English, office laptop.",
+    "goal": "Decide whether to sell your seats through this website: what it costs you, when you get your money, what happens to your own counter, who checks the companies, how you start and whom you can call. Read both languages and say where they differ.",
+    "locale": "ar-SY",
+    "geo": [
+      36.2,
+      37.15
+    ],
+    "device": {
+      "name": "Laptop, Chrome (Chromium)",
+      "emulate": "Desktop Chrome",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "v-expat",
+    "platform": "web",
+    "profile": "Syrian engineer, 33, lives in Rotterdam, reads Dutch, English and Arabic, checks every word of a contract.",
+    "goal": "You rent out your flat in Damascus to a Dutch friend and want one contract that both of you can read. Find it on this website in Dutch and in Arabic. Compare what the page says in the three languages: missing sentences, other promises, wrong words, mixed languages. Read the questions and the laws parts fully.",
+    "locale": "nl-NL",
+    "geo": [
+      52.37,
+      4.9
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "light"
+    }
   }
 ]

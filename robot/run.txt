@@ -1,0 +1,4 @@
+round=1
+sites=baseet,hanoon,bosta
+devices=pixel-7,iphone-x,laptop-firefox
+simulators=iPhone SE (3rd generation)

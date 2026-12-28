@@ -1,0 +1,83 @@
+# Opens every public page of the websites in robot/sites.json on 17 screens and in Safari on simulated
+# iPhones and iPads. No model, no sign-in, no secret: it only reads. Standard machines only.
+# Results are encrypted like the testers' (results_readers/*.pem); the log holds counts only.
+name: Site robot
+on:
+  workflow_dispatch:
+  push:
+    branches: [cloud/site-testers]
+    paths: ["robot/run.txt"]
+permissions: { contents: read }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { web: "${{ steps.m.outputs.web }}", ios: "${{ steps.m.outputs.ios }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - id: m
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import json
+          want = dict(l.split("=", 1) for l in open("robot/run.txt").read().split("\n") if "=" in l)
+          devs = json.load(open("robot/devices.json")); pick = lambda k, every: every if want.get(k, "all") == "all" else [x.strip() for x in want[k].split(",") if x.strip()]
+          sites = pick("sites", list(json.load(open("robot/sites.json"))))
+          print("web=" + json.dumps([{"site": s, "device": d} for s in sites for d in pick("devices", list(devs))]))
+          print("ios=" + json.dumps([{"site": s, "sim": d} for s in sites for d in pick("simulators", ["iPhone SE (3rd generation)", "iPhone 16", "iPad mini (A17 Pro)"])]))
+          PY
+  web:
+    needs: plan
+    if: needs.plan.outputs.web != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy: { fail-fast: false, max-parallel: 8, matrix: { include: "${{ fromJSON(needs.plan.outputs.web) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - name: Tools
+        run: |
+          python3 -m pip install -q playwright==1.58.0
+          E=$(python3 -c "import json;print(json.load(open('robot/devices.json'))['${{ matrix.device }}']['engine'])")
+          python3 -m playwright install --with-deps "$E" > /dev/null
+          npm pack -s axe-core@4.14.1 > /dev/null && tar xzf axe-core-4.14.1.tgz -C "$RUNNER_TEMP"
+      - name: Look at every page
+        env: { AXE_JS: "" , PYTHONUNBUFFERED: "1" }
+        run: |
+          case "${{ matrix.device }}" in pixel-7|laptop-chrome) export AXE_JS="$RUNNER_TEMP/package/axe.min.js" ;; esac
+          python3 robot/site.py "${{ matrix.site }}" "${{ matrix.device }}" 2> results-error.txt || { mkdir -p results; cp results-error.txt results/error.txt; echo "::warning::did not finish"; }
+      - if: always()
+        run: bash scripts/encrypt_results.sh "${{ matrix.site }}-${{ matrix.device }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "results-${{ matrix.site }}-${{ matrix.device }}", path: results.enc/, retention-days: 7 }
+  ios:
+    needs: plan
+    if: needs.plan.outputs.ios != '[]'
+    runs-on: macos-15
+    timeout-minutes: 45
+    strategy: { fail-fast: false, max-parallel: 3, matrix: { include: "${{ fromJSON(needs.plan.outputs.ios) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - name: Simulator
+        env: { MODEL_NAME: "${{ matrix.sim }}" }
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)"
+          python3 -m pip install -q --break-system-packages selenium
+          python3 scripts/ios/create_sim.py "$MODEL_NAME" 18 > "$RUNNER_TEMP/sim.env"
+          U=$(grep '^UDID=' "$RUNNER_TEMP/sim.env" | cut -d= -f2); echo "UDID=$U" >> "$GITHUB_ENV"
+          xcrun simctl boot "$U"; xcrun simctl bootstatus "$U" -b > /dev/null
+          sudo safaridriver --enable || true
+      - name: Look at every page
+        env: { SIM: "${{ matrix.sim }}", SITE: "${{ matrix.site }}" }
+        run: |
+          curl -sL -o /dev/null -m 20 "$(python3 -c "import json,os;print(json.load(open('robot/sites.json'))[os.environ['SITE']]['url'])")" || echo "::warning::NO ROUTE from this machine"
+          python3 robot/ios.py "$SITE" "$SIM" "$UDID" 2> err.txt || { mkdir -p results; cp err.txt results/error.txt; echo "::warning::did not finish"; }
+      - if: always()
+        run: bash scripts/encrypt_results.sh ios
+      - if: always()
+        id: n
+        run: echo "n=$(echo '${{ matrix.sim }}' | tr -c 'A-Za-z0-9\n' '-')" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "results-${{ matrix.site }}-${{ steps.n.outputs.n }}", path: results.enc/, retention-days: 7 }

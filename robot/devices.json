@@ -1,0 +1,19 @@
+{
+ "small-android": {"engine": "chromium", "base": "Galaxy S9+"},
+ "fold-closed": {"engine": "chromium", "base": "Pixel 7", "viewport": {"width": 280, "height": 653}},
+ "pixel-7": {"engine": "chromium", "base": "Pixel 7"},
+ "pixel-7-dark": {"engine": "chromium", "base": "Pixel 7", "dark": true},
+ "galaxy-large-text": {"engine": "chromium", "base": "Galaxy S9+", "font": 150},
+ "galaxy-tablet": {"engine": "chromium", "base": "Galaxy Tab S4"},
+ "laptop-chrome": {"engine": "chromium", "base": "Desktop Chrome", "viewport": {"width": 1366, "height": 768}},
+ "wide-chrome": {"engine": "chromium", "base": "Desktop Chrome", "viewport": {"width": 1920, "height": 1080}},
+ "laptop-firefox": {"engine": "firefox", "base": "Desktop Firefox", "viewport": {"width": 1366, "height": 768}},
+ "iphone-se": {"engine": "webkit", "base": "iPhone SE"},
+ "iphone-x": {"engine": "webkit", "base": "iPhone X"},
+ "iphone-15-pro-max": {"engine": "webkit", "base": "iPhone 15 Pro Max"},
+ "iphone-calm": {"engine": "webkit", "base": "iPhone 15", "still": true},
+ "iphone-sideways": {"engine": "webkit", "base": "iPhone X landscape"},
+ "ipad-mini": {"engine": "webkit", "base": "iPad Mini"},
+ "ipad-sideways": {"engine": "webkit", "base": "iPad Pro 11 landscape"},
+ "mac-safari": {"engine": "webkit", "base": "Desktop Safari", "viewport": {"width": 1440, "height": 900}}
+}

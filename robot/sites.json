@@ -1,0 +1,71 @@
+{
+ "baseet": {
+  "url": "https://baseet.hdragency.com",
+  "langs": [
+   "ar",
+   "en",
+   "nl"
+  ],
+  "store": "i18nextLng",
+  "most": 14,
+  "skip": "^/(api|admin|app|public|details|health|download)",
+  "pages": [
+   "/",
+   "/login",
+   "/register",
+   "/contact",
+   "/privacy-policy",
+   "/terms-and-conditions",
+   "/password-reset",
+   "/verify-email",
+   "/write",
+   "/write/contracts",
+   "/people",
+   "/profile",
+   "/confirm/not-a-real-link",
+   "/no-such-page"
+  ],
+  "acts": [
+   "baseet_sentence",
+   "baseet_search",
+   "baseet_money",
+   "baseet_start"
+  ]
+ },
+ "hanoon": {
+  "url": "https://hanoun.hdragency.com",
+  "langs": [
+   "ar",
+   "en"
+  ],
+  "langPath": true,
+  "most": 26,
+  "everyScreen": true,
+  "skip": "^/(api|admin|app|login|storage)",
+  "pages": [
+   "/{lang}",
+   "/{lang}/no-such-page"
+  ],
+  "acts": [],
+  "ios": [
+   "/{lang}"
+  ]
+ },
+ "bosta": {
+  "url": "https://bostaapp.com",
+  "langs": [
+   "ar",
+   "en"
+  ],
+  "most": 22,
+  "skip": "^/(api|admin)",
+  "pages": [
+   "/",
+   "/no-such-page"
+  ],
+  "acts": [],
+  "ios": [
+   "/"
+  ]
+ }
+}

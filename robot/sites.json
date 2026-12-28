@@ -6,7 +6,7 @@
    "en",
    "nl"
   ],
-  "store": "i18nextLng",
+  "store": "lang",
   "most": 14,
   "skip": "^/(api|admin|app|public|details|health|download)",
   "pages": [

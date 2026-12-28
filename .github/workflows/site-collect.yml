@@ -1,0 +1,21 @@
+# Puts the encrypted results of a finished robot round on a branch of their own, for readers whose
+# network can't reach GitHub's artifact store. Encrypted before they leave the testing machine.
+name: Site collect
+on:
+  push:
+    branches: [cloud/site-testers]
+    paths: ["robot/collect.txt"]
+permissions: { contents: write, actions: read }
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          RUN=$(grep -oE '^[0-9]+' robot/collect.txt | head -1); mkdir -p "$RUNNER_TEMP/out"
+          for n in $(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN/artifacts?per_page=100" --paginate -q '.artifacts[]|select(.expired|not)|.name|select(startswith("results-"))'); do gh run download "$RUN" -n "$n" -D "$RUNNER_TEMP/out/$n" && rm -f "$RUNNER_TEMP/out/$n"/*.key.bin "$RUNNER_TEMP/out/$n"/mac.reader.bin; done
+          find "$RUNNER_TEMP/out" -size +90M -delete; du -sh "$RUNNER_TEMP/out"
+          git checkout -q --orphan box && git rm -rfq . && cp -r "$RUNNER_TEMP/out/." . && git add -A
+          git -c user.name=robot -c user.email=robot@users.noreply.github.com commit -qm "Encrypted results of round $RUN" && git push -qf origin "box:site-results/$RUN"

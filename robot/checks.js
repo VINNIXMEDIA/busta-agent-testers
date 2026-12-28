@@ -25,7 +25,7 @@
   const leaves = all.filter((e) => e.children.length === 0 && !/^(script|style)$/i.test(e.tagName) && (e.textContent || '').trim().length > 3 && !e.closest('[lang]:not(html):not(body):not(div)'));
   if (lang === 'ar') out.otherLanguage = leaves.filter((e) => !/[\u0600-\u06ff]/.test(e.textContent) && /[a-z]{4,}\s+[a-z]{3,}/i.test(e.textContent)).slice(0, 8).map(say);
   else out.otherLanguage = leaves.filter((e) => /[\u0600-\u06ff]{3,}/.test(e.textContent) && !/^(العربية|عربي|بسيط|بوسطة|حنون)$/.test(e.textContent.trim())).slice(0, 8).map(say);
-  out.leftovers = (text.match(/undefined|NaN|\[object|null null|lorem ipsum|\{\{|\$\{|TODO/gi) || []).slice(0, 5);
+  out.leftovers = (text.match(/\bundefined\b|\bNaN\b|\[object|\bnull\b|lorem ipsum|\{\{|\$\{|\bTODO\b/g) || []).slice(0, 5);
   out.links = [...new Set([...document.querySelectorAll('a[href]')].map((a) => a.href))].slice(0, 200);
   out.deadAnchors = [...document.querySelectorAll('a[href^="#"]')].filter((a) => a.getAttribute('href').length > 1 && !document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)))).slice(0, 5).map(say);
   return out;

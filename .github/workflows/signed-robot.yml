@@ -1,0 +1,59 @@
+# The page robot for a site behind a password (robot/signed.py). Address and passwords live only in the secret TEST_COPY.
+# Without that secret it does nothing. Results are encrypted before they leave the machine; the log holds counts only.
+name: Signed robot
+on:
+  push:
+    branches: [cloud/site-testers]
+    paths: ["robot/signed-run.txt"]
+permissions: { contents: read }
+concurrency: { group: signed-robot, cancel-in-progress: false }
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - { device: pixel-7, much: every }
+          - { device: iphone-x, much: every }
+          - { device: laptop-chrome, much: every }
+          - { device: iphone-se, much: main }
+          - { device: galaxy-large-text, much: main }
+          - { device: fold-closed, much: main }
+          - { device: pixel-7-dark, much: main }
+          - { device: ipad-mini, much: main }
+          - { device: galaxy-tablet, much: main }
+          - { device: mac-safari, much: main }
+          - { device: laptop-firefox, much: main }
+          - { device: wide-chrome, much: main }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - name: Hide every part of the secret from the log
+        env: { TEST_COPY: "${{ secrets.TEST_COPY }}" }
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          from urllib.parse import urlsplit
+          if not os.environ["TEST_COPY"].strip(): sys.exit("There is no test copy to visit.")
+          s = json.loads(os.environ["TEST_COPY"]); u = urlsplit(s["url"])
+          for v in [*s.values(), u.hostname, u.netloc]: print("::add-mask::" + v)
+          PY
+      - name: Tools
+        run: |
+          python3 -m pip install -q playwright==1.58.0
+          E=$(python3 -c "import json;print(json.load(open('robot/devices.json'))['${{ matrix.device }}']['engine'])")
+          python3 -m playwright install --with-deps "$E" > /dev/null
+          npm pack -s axe-core@4.14.1 > /dev/null && tar xzf axe-core-4.14.1.tgz -C "$RUNNER_TEMP"
+      - name: Look at every page
+        env: { TEST_COPY: "${{ secrets.TEST_COPY }}", PYTHONUNBUFFERED: "1" }
+        run: |
+          case "${{ matrix.device }}" in pixel-7|laptop-chrome) export AXE_JS="$RUNNER_TEMP/package/axe.min.js" ;; esac
+          python3 robot/signed.py "${{ matrix.device }}" "${{ matrix.much }}" 2> results-error.txt || { mkdir -p results; cp results-error.txt results/error.txt; echo "::warning::did not finish"; }
+      - if: always()
+        run: bash scripts/encrypt_results.sh "signed-${{ matrix.device }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "results-signed-${{ matrix.device }}", path: results.enc/, retention-days: 3 }

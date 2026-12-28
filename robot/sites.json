@@ -54,18 +54,27 @@
  "bosta": {
   "url": "https://bostaapp.com",
   "langs": [
-   "ar",
-   "en"
+   "en",
+   "ar"
   ],
   "most": 22,
   "skip": "^/(api|admin)",
   "pages": [
    "/",
+   "/operators",
+   "/privacy",
+   "/ar",
+   "/ar/operators",
+   "/ar/privacy",
+   "/terms",
+   "/delete-account",
    "/no-such-page"
   ],
   "acts": [],
   "ios": [
-   "/"
-  ]
+   "/",
+   "/ar"
+  ],
+  "byPath": true
  }
 }

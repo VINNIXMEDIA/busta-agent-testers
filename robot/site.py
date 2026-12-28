@@ -60,7 +60,7 @@ def visit(ctx, url, lang, tag, act=None):
             page.evaluate(f"scrollTo(0,{i}*innerHeight)"); page.wait_for_timeout(180)
             if tag == "page" and i < 8 and site.get("everyScreen"): page.screenshot(path=f"{OUT}/{len(rows):03d}-{i}.jpg", type="jpeg", quality=50)
         page.evaluate("scrollTo(0,0)"); page.wait_for_timeout(200)
-        row["at"] = page.url; row.update(page.evaluate(f"({CHECKS})({json.dumps(lang)})"))
+        row["at"] = page.url; row.update(page.evaluate(f"({CHECKS})({json.dumps(('ar' if '/ar' in urlsplit(url).path else 'en') if site.get('byPath') else lang)})"))
         row["shot"] = f"{len(rows):03d}.jpg"
         page.screenshot(path=f"{OUT}/{row['shot']}", type="jpeg", quality=55, full_page=h < 7000)
         if h >= 7000 and tag == "page" and not site.get("everyScreen"):

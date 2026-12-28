@@ -67,7 +67,7 @@ jobs:
           python3 scripts/ios/create_sim.py "$MODEL_NAME" 18 > "$RUNNER_TEMP/sim.env"
           U=$(grep '^UDID=' "$RUNNER_TEMP/sim.env" | cut -d= -f2); echo "UDID=$U" >> "$GITHUB_ENV"
           xcrun simctl boot "$U"; xcrun simctl bootstatus "$U" -b > /dev/null
-          sudo safaridriver --enable || true
+          A="$(xcode-select -p)/Applications/Simulator.app"; /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f "$A" || true; open -a "$A" --args -CurrentDeviceUDID "$U" || true; sleep 8; sudo safaridriver --enable || true
       - name: Look at every page
         env: { SIM: "${{ matrix.sim }}", SITE: "${{ matrix.site }}" }
         run: |

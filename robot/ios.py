@@ -14,6 +14,7 @@ try:
 except Exception as e: rows.append({"tag": "driver", "broken": str(e)[:400]})
 def save(): json.dump({"app": app, "device": dev, "engine": "Safari in " + name, "simulated": True, "rows": rows, "stopped": [], "links": {}}, open(f"{OUT}/facts.json", "w"), ensure_ascii=False, indent=1)
 t0 = time.time()
+if not driver: sh("xcrun", "simctl", "openurl", udid, site["url"]); time.sleep(20)  # wake Safari first
 for lang in site["langs"]:
     for path in site["pages"][:8] if app == "baseet" else site.get("ios", site["pages"]):
         if time.time() - t0 > 900: break
@@ -32,7 +33,7 @@ for lang in site["langs"]:
                 for i in range(min(7, int(h / vh) + 1)):
                     driver.execute_script(f"scrollTo(0,{i}*innerHeight*0.9)"); time.sleep(1.2); sh("xcrun", "simctl", "io", udid, "screenshot", "--type=jpeg", f"{OUT}/{n:03d}-{i}.jpg")
             else:
-                sh("xcrun", "simctl", "openurl", udid, url); time.sleep(9); sh("xcrun", "simctl", "io", udid, "screenshot", "--type=jpeg", f"{OUT}/{n:03d}-0.jpg")
+                sh("xcrun", "simctl", "openurl", udid, url); time.sleep(14); sh("xcrun", "simctl", "io", udid, "screenshot", "--type=jpeg", f"{OUT}/{n:03d}-0.jpg")
         except Exception as e: row["broken"] = str(e)[:300]
         rows.append(row); save()
 save()

@@ -6,7 +6,7 @@ sys.argv = [sys.argv[0], sys.argv[1], sys.argv[2]]
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 src = open(f"{HERE}/site.py").read().rsplit("sys.path.insert(0, HERE); main()", 1)[0]
 exec(compile(src, "site.py", "exec"))
-PART = {l.split('=')[0]: l.split('=')[1].strip() for l in open(f"{HERE}/walk.txt") if '=' in l}.get("part", "") if app == "hanoon" else ""
+PART = {l.split('=')[0]: l.split('=')[1].strip() for l in open(f"{HERE}/walk.txt") if '=' in l}.get("part", "")
 url = site["url"]; notes = []; k = [0]
 
 def shot(p, name, wait=0):
@@ -119,6 +119,30 @@ def bosta(p, lang):
             except Exception as e: say("press", i, str(e)[:100])
             if urlsplit(p.url).path.rstrip("/") != pre: go(p, pre or "/")
     step("touch", touch)
+
+def bosta_more(p, lang):
+    pre = "" if lang == "en" else "/ar"
+    for path in ("/", "/operators"):
+        def one(path=path):
+            go(p, (pre + path).rstrip("/") or "/"); shot(p, f"{lang}-{path.strip('/') or 'home'}-rest", 6000)
+            for i in range(p.locator("details").count()): p.evaluate(f"document.querySelectorAll('details')[{i}].open=true")
+            say("answers", path, p.evaluate("[...document.querySelectorAll('details')].map(d=>d.innerText)")); p.locator("details").first.scroll_into_view_if_needed(); shot(p, f"{lang}-answers", 1500)
+        step(path, one)
+    def ticket():
+        go(p, pre or "/"); a = p.locator("a[href*='play.google']").nth(2); a.scroll_into_view_if_needed(); p.wait_for_timeout(2500); shot(p, f"{lang}-ticket"); b = a.bounding_box(); say("ticket link", a.inner_text(), b)
+        p.mouse.move(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2); p.mouse.down(); p.mouse.move(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2 + 60, steps=8); shot(p, f"{lang}-ticket-pulled", 300); p.keyboard.press("Escape"); p.mouse.move(5, 5, steps=5); p.mouse.up(); shot(p, f"{lang}-ticket-after", 1200); say("after", p.url)
+    step("ticket", ticket)
+    def seats():
+        go(p, pre or "/"); r = p.locator("input[type=radio]"); r.nth(1).scroll_into_view_if_needed(); r.nth(1).check(force=True); shot(p, f"{lang}-deck", 1200)
+        say("seats that can be chosen", p.evaluate("document.querySelectorAll('main button').length"))
+    step("seats", seats)
+    def dark():
+        go(p, pre or "/"); b = p.get_by_role("button", name="Switch to dark theme" if lang == "en" else "داكن")
+        if not b.count() or not b.first.is_visible(): p.locator("header button").last.click(timeout=4000); p.wait_for_timeout(600); b = p.locator("header button:visible")
+        b.first.click(timeout=4000); p.wait_for_timeout(800); p.evaluate("scrollTo(0,0)")
+        for i in range(5): shot(p, f"{lang}-dark-{i}", 900); p.evaluate("scrollBy(0,innerHeight*1.1)")
+    step("dark", dark)
+    for path in ("/cancellation", "/delete-account"): step(path, lambda path=path: (go(p, pre + path), say(path, p.locator("main").inner_text()[:2500])))
 
 with sync_playwright() as pw:
     kw = {"headless": True}

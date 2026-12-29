@@ -1,5 +1,5 @@
-round=2
-part=_end
-sites=hanoon,bosta
-devices=laptop-chrome,pixel-7,ipad-mini,iphone-15-pro-max
+round=3
+part=_more
+sites=bosta
+devices=laptop-chrome,pixel-7,iphone-15-pro-max
 simulators=

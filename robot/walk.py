@@ -1,7 +1,7 @@
 """Walks slowly through a website's story and tries what a visitor would touch. Same gate as site.py:
 every request that is not a GET is stopped in this browser, so a pressed form never reaches the site.
   python3 robot/walk.py APP DEVICE"""
-import json, os, sys, time
+import re, json, os, sys, time
 sys.argv = [sys.argv[0], sys.argv[1], sys.argv[2]]
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 src = open(f"{HERE}/site.py").read().rsplit("sys.path.insert(0, HERE); main()", 1)[0]
@@ -128,6 +128,19 @@ def hanoon_name(p, lang):
     def pages():
         for w in ("/contact", "/about", "/faq", "/product/cat-backpack", "/reservation?product=cat-backpack", "/vets", "/no-such"): go(p, L + w); shot(p, f"{lang}{w.split('?')[0].replace('/', '-')[:16]}", 1200)
     step("pages", pages)
+
+def hanoon_jump(p, lang):
+    L = f"/{lang}"
+    for w in ("walking", "veterinary", "boarding"):
+        def jump(w=w):
+            go(p, L); p.wait_for_timeout(1500); p.evaluate("scrollTo({top:innerHeight*1.6,behavior:'instant'})"); p.wait_for_timeout(1500)
+            a = p.locator(f"nav a[href='#{w}']").last; a.click(timeout=6000); shot(p, f"{lang}-jump-{w}", 5500)
+            say("after the press", w, p.evaluate("(w)=>{const s=document.querySelector('#'+w),h=s.querySelector('h2'),r=h.getBoundingClientRect();let o=1,e=h;while(e){o*=+getComputedStyle(e).opacity;e=e.parentElement}return {y:Math.round(scrollY),section:Math.round(s.getBoundingClientRect().top),headingTop:Math.round(r.top),seen:o,h:innerHeight}}", w))
+        step("jump " + w, jump)
+    def menu():
+        go(p, L + "/faq"); p.get_by_role("button", name=re.compile("Menu|Services|القائمة|الخدمات")).first.click(timeout=5000); p.wait_for_timeout(900)
+        a = p.get_by_role("link", name=re.compile("^(Walking|المشي)$")).first; say("menu leads to", a.get_attribute("href")); a.click(timeout=5000); shot(p, f"{lang}-menu-jump", 6500); say("then", p.url)
+    step("menu", menu)
 
 def bosta(p, lang):
     pre = "" if lang == "en" else "/ar"

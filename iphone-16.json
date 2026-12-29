@@ -1,0 +1,810 @@
+[
+ [
+  "iphone-16",
+  "en",
+  "Luna",
+  {
+   "w": 393,
+   "h": 659,
+   "dpr": 3,
+   "y": 14459,
+   "canvas": [
+    [
+     "",
+     0,
+     0,
+     393,
+     659,
+     668,
+     1120,
+     "none",
+     "1",
+     "1"
+    ],
+    [
+     "stage__sky",
+     0,
+     0,
+     393,
+     659,
+     786,
+     1318,
+     "none",
+     "1",
+     "1"
+    ]
+   ]
+  },
+  {
+   "left": 0.22137404580152673,
+   "right": 0.6374045801526718,
+   "top": 0.1274658573596358,
+   "bottom": 0.20485584218512898
+  },
+  [
+   [
+    "clearRect",
+    [
+     0,
+     0,
+     786,
+     1318
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.8031px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "Luna",
+     341,
+     233.36
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80452px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "arc",
+    [
+     408.51,
+     265.68,
+     3.12,
+     0,
+     7
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80452px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "clearRect",
+    [
+     0,
+     0,
+     786,
+     1318
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80452px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "Luna",
+     341,
+     233.36
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80542px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "arc",
+    [
+     408.51,
+     265.68,
+     3.12,
+     0,
+     7
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80542px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "clearRect",
+    [
+     0,
+     0,
+     786,
+     1318
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80542px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "Luna",
+     341,
+     233.36
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80598px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "arc",
+    [
+     408.51,
+     265.68,
+     3.12,
+     0,
+     7
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80598px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ]
+  ]
+ ],
+ [
+  "iphone-16",
+  "en",
+  "Princess Buttercup",
+  {
+   "w": 393,
+   "h": 659,
+   "dpr": 3,
+   "y": 14459,
+   "canvas": [
+    [
+     "",
+     0,
+     0,
+     393,
+     659,
+     468,
+     784,
+     "none",
+     "1",
+     "1"
+    ],
+    [
+     "stage__sky",
+     0,
+     0,
+     393,
+     659,
+     786,
+     1318,
+     "none",
+     "1",
+     "1"
+    ]
+   ]
+  },
+  {
+   "left": 0.2366412213740458,
+   "right": 0.6297709923664122,
+   "top": 0.12063732928679818,
+   "bottom": 0.2298937784522003
+  },
+  [
+   [
+    "clearRect",
+    [
+     0,
+     0,
+     786,
+     1318
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 72.289604px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "Princess",
+     341,
+     192.89
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 72.27502px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "Buttercup",
+     341,
+     273.83
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 72.27502px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "arc",
+    [
+     271.69,
+     178.1,
+     1.76,
+     0,
+     7
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 72.27502px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "clearRect",
+    [
+     0,
+     0,
+     786,
+     1318
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 72.27502px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "Princess",
+     341,
+     192.89
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 72.26572px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "Buttercup",
+     341,
+     273.83
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 72.26572px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "arc",
+    [
+     271.7,
+     178.1,
+     1.76,
+     0,
+     7
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 72.26572px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "clearRect",
+    [
+     0,
+     0,
+     786,
+     1318
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 72.26572px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ]
+  ]
+ ],
+ [
+  "iphone-16",
+  "en",
+  "link",
+  {
+   "scene": "walking",
+   "top": -534,
+   "h": 659
+  }
+ ],
+ [
+  "iphone-16",
+  "ar",
+  "لونا",
+  {
+   "w": 393,
+   "h": 659,
+   "dpr": 3,
+   "y": 14431,
+   "canvas": [
+    [
+     "",
+     0,
+     0,
+     393,
+     659,
+     468,
+     784,
+     "none",
+     "1",
+     "1"
+    ],
+    [
+     "stage__sky",
+     0,
+     0,
+     393,
+     659,
+     786,
+     1318,
+     "none",
+     "1",
+     "1"
+    ]
+   ]
+  },
+  {
+   "left": 0.42748091603053434,
+   "right": 0.7061068702290076,
+   "top": 0.13429438543247343,
+   "bottom": 0.24127465857359637
+  },
+  [
+   [
+    "clearRect",
+    [
+     0,
+     0,
+     786,
+     1318
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80676px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "لونا",
+     445,
+     245.74
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80684px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "arc",
+    [
+     493.46,
+     278.07,
+     3.12,
+     0,
+     7
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80684px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "clearRect",
+    [
+     0,
+     0,
+     786,
+     1318
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80684px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "لونا",
+     445,
+     245.74
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.8069px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "arc",
+    [
+     493.46,
+     278.07,
+     3.12,
+     0,
+     7
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.8069px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "clearRect",
+    [
+     0,
+     0,
+     786,
+     1318
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.8069px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "لونا",
+     445,
+     245.74
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80693px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "arc",
+    [
+     493.46,
+     278.07,
+     3.12,
+     0,
+     7
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 156.80693px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ]
+  ]
+ ],
+ [
+  "iphone-16",
+  "ar",
+  "أميرة الياسمين الصغيرة",
+  {
+   "w": 393,
+   "h": 659,
+   "dpr": 3,
+   "y": 14431,
+   "canvas": [
+    [
+     "",
+     0,
+     0,
+     393,
+     659,
+     327,
+     549,
+     "none",
+     "1",
+     "1"
+    ],
+    [
+     "stage__sky",
+     0,
+     0,
+     393,
+     659,
+     786,
+     1318,
+     "none",
+     "1",
+     "1"
+    ]
+   ]
+  },
+  {
+   "left": 0.2786259541984733,
+   "right": 0.8549618320610687,
+   "top": 0.11836115326251896,
+   "bottom": 0.24582701062215478
+  },
+  [
+   [
+    "clearRect",
+    [
+     0,
+     0,
+     786,
+     1318
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 76.43225px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "أميرة الياسمين",
+     445,
+     202.95
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 76.41838px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "الصغيرة",
+     445,
+     288.54
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 76.41838px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "arc",
+    [
+     383.98,
+     212.51,
+     2.07,
+     0,
+     7
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 76.41838px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "clearRect",
+    [
+     0,
+     0,
+     786,
+     1318
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 76.41838px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "أميرة الياسمين",
+     445,
+     202.95
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 76.40954px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "fillText",
+    [
+     "الصغيرة",
+     445,
+     288.53
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 76.40954px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "arc",
+    [
+     383.99,
+     212.51,
+     2.07,
+     0,
+     7
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 76.40954px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ],
+   [
+    "clearRect",
+    [
+     0,
+     0,
+     786,
+     1318
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    "600 76.40954px \"El Messiri\", \"El Messiri Fallback\"",
+    "center"
+   ]
+  ]
+ ],
+ [
+  "iphone-16",
+  "ar",
+  "link",
+  {
+   "scene": "walking",
+   "top": -534,
+   "h": 659
+  }
+ ]
+]

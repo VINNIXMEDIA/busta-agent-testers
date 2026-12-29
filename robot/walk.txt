@@ -1,5 +1,5 @@
-round=5
-part=_both
+round=6
+part=_name
 sites=hanoon
-devices=laptop-chrome,pixel-7,iphone-15-pro-max,ipad-mini,galaxy-large-text
+devices=iphone-15-pro-max,iphone-se,ipad-mini,pixel-7,mac-safari,small-android,galaxy-tablet,laptop-chrome
 simulators=

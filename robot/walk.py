@@ -115,6 +115,20 @@ def hanoon_both(p, lang):
         f = p.locator("main form").locator("input:visible"); f.nth(1).fill("12"); f.nth(1).press("Tab"); p.wait_for_timeout(700); shot(p, f"{lang}-short-phone"); say("short phone", p.locator("main form").inner_text()[:500])
     step("marks", marks)
 
+def hanoon_name(p, lang):
+    en = lang == "en"; L = f"/{lang}"; size = "()=>({w:innerWidth,h:innerHeight,vh:visualViewport&&visualViewport.height,dpr:devicePixelRatio,y:Math.round(scrollY),canvas:[...document.querySelectorAll('canvas')].map(c=>{const r=c.getBoundingClientRect();return [Math.round(r.left),Math.round(r.top),Math.round(r.width),Math.round(r.height),c.width,c.height]})})"
+    def name():
+        go(p, L); t = p.locator("#night input, main input").first; t.scroll_into_view_if_needed(); p.wait_for_timeout(3500); t.click(); t.press_sequentially("Luna" if en else "لونا", delay=120); shot(p, f"{lang}-luna", 2600); shot(p, f"{lang}-luna-later", 6000); say("sizes", p.evaluate(size))
+        t.fill("Princess Buttercup" if en else "أميرة الياسمين الصغيرة"); shot(p, f"{lang}-princess", 2600); shot(p, f"{lang}-princess-later", 6000)
+        p.evaluate("document.activeElement.blur()"); p.evaluate("scrollBy({top:-innerHeight*0.15,behavior:'instant'})"); shot(p, f"{lang}-princess-up", 4000); say("sizes", p.evaluate(size))
+    step("name", name)
+    for w in ("walking", "veterinary"):
+        def scene(w=w): go(p, L + "#" + w); shot(p, f"{lang}-{w}", 3000)
+        step(w, scene)
+    def pages():
+        for w in ("/contact", "/about", "/faq", "/product/cat-backpack", "/reservation?product=cat-backpack", "/vets", "/no-such"): go(p, L + w); shot(p, f"{lang}{w.split('?')[0].replace('/', '-')[:16]}", 1200)
+    step("pages", pages)
+
 def bosta(p, lang):
     pre = "" if lang == "en" else "/ar"
     for path in ("/", "/operators"):

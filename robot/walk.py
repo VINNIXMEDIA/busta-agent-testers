@@ -187,7 +187,9 @@ def bosta_two(p, lang):
     links = []
     def home():
         nonlocal links
-        go(p, pre or "/"); rest(2500); shot(p, f"{lang}-home-rest"); say("first screen", p.evaluate("[...document.querySelectorAll('h1,h1~p,main a,main button')].filter(e=>e.getBoundingClientRect().top<innerHeight&&e.getBoundingClientRect().width).map(e=>e.innerText.trim()).slice(0,14)")); say("width", "home", p.evaluate(wide))
+        try: go(p, pre or "/")
+        except Exception: say("no answer from the site, so this machine stops at once"); os._exit(0)
+        rest(2500); shot(p, f"{lang}-home-rest"); say("first screen", p.evaluate("[...document.querySelectorAll('h1,h1~p,main a,main button')].filter(e=>e.getBoundingClientRect().top<innerHeight&&e.getBoundingClientRect().width).map(e=>e.innerText.trim()).slice(0,14)")); say("width", "home", p.evaluate(wide))
         links = p.evaluate("[...document.querySelectorAll('header a,footer a,main a')].map(a=>[a.innerText.trim().slice(0,50),a.href.slice(0,140)])"); say("links", links)
         slow(p, f"{lang}-home", 0.6, 34)
         ds = p.locator("main details"); say("answers", p.evaluate("[...document.querySelectorAll('main details')].map(d=>d.textContent.trim().slice(0,420))"))

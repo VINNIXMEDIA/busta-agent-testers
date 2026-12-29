@@ -19,6 +19,7 @@ with sync_playwright() as pw:
         for n, name in enumerate((short, long)):
             t.fill(name); p.wait_for_timeout(4000)
             p.screenshot(path=f"{out}/{dev}-{lang}-{n}.jpg", type="jpeg", quality=74, scale="css"); p.evaluate("window.__L.length=0"); p.wait_for_timeout(700)
+            for k in range(3): p.wait_for_timeout(900); p.screenshot(path=f"{out}/{dev}-{lang}-{n}-{k}.jpg", type="jpeg", quality=50, scale="css")
             notes.append([dev, lang, name, p.evaluate(SIZE), p.evaluate(INK), p.evaluate("window.__L.slice(0,9)")])
         p.goto("about:blank"); p.goto(f"{URL}/{lang}#walking", wait_until="load", timeout=45000); p.wait_for_timeout(4500)
         p.screenshot(path=f"{out}/{dev}-{lang}-link.jpg", type="jpeg", quality=70, scale="css"); notes.append([dev, lang, "link", p.evaluate("()=>({scene:document.documentElement.dataset.scene,top:Math.round(document.getElementById('walking').getBoundingClientRect().top),h:innerHeight})")])

@@ -1,5 +1,4 @@
-round=3
-part=_more
-sites=bosta
-devices=laptop-chrome,pixel-7,iphone-15-pro-max
+round=4
+sites=baseet
+devices=laptop-chrome,pixel-7,iphone-15-pro-max,ipad-mini,galaxy-large-text
 simulators=

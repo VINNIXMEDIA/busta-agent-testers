@@ -144,11 +144,50 @@ def bosta_more(p, lang):
     step("dark", dark)
     for path in ("/cancellation", "/delete-account"): step(path, lambda path=path: (go(p, pre + path), say(path, p.locator("main").inner_text()[:2500])))
 
+def baseet(p, lang):
+    from acts import SAY
+    more = {"en": ["I design a logo and menu for Test Cafe for 800 euros, two rounds of changes, ready by 1 March", "I rent my flat to Omar for 1,250 euros a month from 1 February"], "nl": ["Ik ontwerp een logo en menu voor Test Cafe voor 800 euro, twee rondes, klaar op 1 maart", "Ik verhuur mijn huis aan Omar voor 1.250 per maand", "Ik heb mijn broer 2.000 geleend"], "ar": ["أصمم شعاراً لمقهى تجريبي بـ 800 يورو وجاهز في 1 آذار", "أؤجر شقتي لعمر بـ 1250 يورو بالشهر"]}[lang]
+    early = "()=>({text:(document.body.innerText||'').trim().length,boxes:document.querySelectorAll('header,nav,main,footer,[class*=sk]').length,title:document.title,lang:document.documentElement.lang})"
+    def first():
+        p.goto(url + "/", wait_until="commit", timeout=45000); t = time.time()
+        for _ in range(60):
+            g = p.evaluate(early)
+            if g["text"] > 40 or g["boxes"] > 1: break
+            p.wait_for_timeout(100)
+        say("first sight", round(time.time() - t, 1), g); shot(p, f"{lang}-home-first"); p.wait_for_timeout(600); shot(p, f"{lang}-home-soon"); p.wait_for_timeout(3500); shot(p, f"{lang}-home"); say("own language", p.evaluate("[document.documentElement.lang,document.title,(document.querySelector('h1')||{}).innerText]"))
+        slow(p, f"{lang}-story", 0.6, 26)
+    step("first", first)
+    p.context.add_init_script(f"try{{localStorage.setItem('lang',{json.dumps(lang)})}}catch(e){{}}")
+    def skip():
+        c = p.context.browser.new_context(viewport=p.viewport_size, locale=lang); q = c.new_page(); q.route("**/*", lambda r: r.continue_() if r.request.method in ("GET", "HEAD", "OPTIONS") else r.abort())
+        q.goto(url + "/", wait_until="domcontentloaded"); q.wait_for_timeout(500); q.mouse.click(200, 300); q.wait_for_timeout(350); k[0] += 1; q.screenshot(path=f"{OUT}/{k[0]:03d}-{lang}-skipped.jpg", type="jpeg", quality=70); c.close()
+    step("skip", skip)
+    def talk():
+        go(p, "/")
+        for i, x in enumerate(more + SAY[lang]):
+            p.fill("#find", x); p.wait_for_timeout(700); g = p.locator(".got").first; say("sentence", x, g.inner_text().replace("\n", " | ")[:700] if g.count() else "no answer")
+            if i < 4: p.locator("#find").scroll_into_view_if_needed(); shot(p, f"{lang}-say-{i}")
+    step("talk", talk)
+    def door():
+        b = p.locator(".gt button.go")
+        if b.count(): b.first.click(timeout=5000); p.wait_for_timeout(900); shot(p, f"{lang}-start"); d = p.locator("[role=dialog] button.go"); d.last.click(timeout=4000) if d.count() else None; p.wait_for_timeout(2500); shot(p, f"{lang}-start-after"); say("start leads to", p.url, p.locator("body").inner_text()[:500])
+    step("door", door)
+    for path in ("/login", "/register", "/password-reset", "/verify-email", "/contact", "/report", "/confirm/not-a-real-link", "/no-such-page", "/write/999999999", "/write", "/prices", "/plans", "/terms-and-conditions", "/privacy-policy"):
+        def one(path=path):
+            p.goto(url + path, wait_until="commit", timeout=45000); t = time.time(); g = {}
+            for _ in range(70):
+                g = p.evaluate(early)
+                if g["text"] > 40: break
+                if _ == 3: shot(p, f"{lang}{path.replace('/', '-')[:18]}-early")
+                p.wait_for_timeout(100)
+            w = round(time.time() - t, 1); p.wait_for_timeout(1500); shot(p, f"{lang}{path.replace('/', '-')[:18]}"); say("page", path, w, p.url.replace(url, ""), p.title(), p.evaluate("Math.max(0,document.documentElement.scrollWidth-innerWidth)"), p.locator("body").inner_text()[:420])
+        step(path, one)
+
 with sync_playwright() as pw:
     kw = {"headless": True}
     if device["engine"] == "chromium": kw["args"] = ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
-    for lang in ("en", "ar"):
-        br = getattr(pw, device["engine"]).launch(**kw); ctx = context(pw, br, {"locale": {"ar": "ar-SY", "en": "en-GB"}[lang]}); p = ctx.new_page()
+    for lang in site["langs"]:
+        br = getattr(pw, device["engine"]).launch(**kw); ctx = context(pw, br, {"locale": {"ar": "ar-SY", "en": "en-GB", "nl": "nl-NL"}[lang]}); p = ctx.new_page()
         p.on("pageerror", lambda e: say("script error", str(e)[:200]))
-        step("all " + lang, lambda: globals()[app + PART](p, lang)); br.close()
+        step("all " + lang, lambda: globals()[app + (PART if app + PART in globals() else "")](p, lang)); br.close()
 print(f"{dev}: {k[0]} pictures, {len([n for n in notes if n[0] == 'stuck'])} stuck, {round(time.time() - T0)} s")

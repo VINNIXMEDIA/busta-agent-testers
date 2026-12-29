@@ -11,6 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m pip install -q playwright==1.58.0 && python3 -m playwright install --with-deps webkit chromium > /dev/null
+      - run: python3 robot/lab.py "$RUNNER_TEMP/sky" || true
       - run: for d in $(cat robot/sky.txt); do timeout 170 python3 robot/sky.py $d "$RUNNER_TEMP/sky" || true; done
       - run: |
           git checkout -q --orphan box && git rm -rfq . && cp -r "$RUNNER_TEMP/sky/." . && git add -A

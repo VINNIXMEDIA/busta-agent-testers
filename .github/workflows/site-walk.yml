@@ -28,7 +28,7 @@ jobs:
     if: needs.plan.outputs.web != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
-    strategy: { fail-fast: false, max-parallel: 8, matrix: { include: "${{ fromJSON(needs.plan.outputs.web) }}" } }
+    strategy: { fail-fast: false, max-parallel: 2, matrix: { include: "${{ fromJSON(needs.plan.outputs.web) }}" } }
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }

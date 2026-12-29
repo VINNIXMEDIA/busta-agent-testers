@@ -179,6 +179,59 @@ def bosta_more(p, lang):
     step("dark", dark)
     for path in ("/cancellation", "/delete-account"): step(path, lambda path=path: (go(p, pre + path), say(path, p.locator("main").inner_text()[:2500])))
 
+def bosta_two(p, lang):
+    # Second look, at a person's pace: only pages the site itself links to, and a rest between them.
+    pre = "" if lang == "en" else "/ar"; rest = lambda a=4000: p.wait_for_timeout(a)
+    wide = "()=>({w:innerWidth,page:document.documentElement.scrollWidth,seen:visualViewport?Math.round(visualViewport.width):0,out:[...document.querySelectorAll('header *,main *,footer *')].filter(e=>{const r=e.getBoundingClientRect(),o=getComputedStyle(e);return r.width>0&&o.position!='fixed'&&e.children.length==0&&(e.textContent||'').trim()&&(r.right>innerWidth+4||r.left<-4)}).slice(0,6).map(e=>e.textContent.trim().slice(0,40))})"
+    empty = "()=>{let n=0,all=0;const w=document.createTreeWalker(document.querySelector('main'),4);while(w.nextNode()){const t=w.currentNode,s=t.textContent.trim();if(!s)continue;const e=t.parentElement,r=e.getBoundingClientRect();if(r.bottom<60||r.top>innerHeight||!r.width)continue;all+=s.length;let o=1,q=e;while(q){o*=+getComputedStyle(q).opacity;q=q.parentElement}if(o>.35)n+=s.length}return [n,all]}"
+    links = []
+    def home():
+        nonlocal links
+        go(p, pre or "/"); rest(2500); shot(p, f"{lang}-home-rest"); say("first screen", p.evaluate("[...document.querySelectorAll('h1,h1~p,main a,main button')].filter(e=>e.getBoundingClientRect().top<innerHeight&&e.getBoundingClientRect().width).map(e=>e.innerText.trim()).slice(0,14)")); say("width", "home", p.evaluate(wide))
+        links = p.evaluate("[...document.querySelectorAll('header a,footer a,main a')].map(a=>[a.innerText.trim().slice(0,50),a.href.slice(0,140)])"); say("links", links)
+        slow(p, f"{lang}-home", 0.6, 34)
+        ds = p.locator("main details"); say("answers", p.evaluate("[...document.querySelectorAll('main details')].map(d=>d.textContent.trim().slice(0,420))"))
+        if ds.count(): ds.first.scroll_into_view_if_needed(); rest(700); ds.first.locator("summary").click(timeout=3000); shot(p, f"{lang}-answers", 900)
+    step("home", home)
+    def fast():
+        p.evaluate("scrollTo({top:0,behavior:'instant'})"); rest(1500); r = []
+    step("fast", fast)
+    def ops():
+        rest(); go(p, pre + "/operators"); rest(2500); shot(p, f"{lang}-operators-rest"); say("width", "operators", p.evaluate(wide)); r = []
+        for i in range(9):
+            p.evaluate("scrollBy({top:innerHeight,behavior:'instant'})"); p.wait_for_timeout(70); r.append(p.evaluate(empty)); shot(p, f"{lang}-operators-fast-{i}")
+            if p.evaluate("scrollY+innerHeight>=document.documentElement.scrollHeight-4"): break
+        say("letters seen right after a fast scroll, operators", r)
+        p.evaluate("scrollTo({top:0,behavior:'instant'})"); rest(1200); slow(p, f"{lang}-operators", 0.6, 24)
+        say("operators text", p.locator("main").inner_text()[:2600]); say("operators links", p.evaluate("[...document.querySelectorAll('main a')].map(a=>[a.innerText.trim().slice(0,60),a.href.slice(0,120)])")); say("form", p.evaluate("[...document.querySelectorAll('main input,main textarea,main select')].map(i=>[i.name,i.type,i.required])"))
+    step("operators", ops)
+    def again():
+        rest(); go(p, pre or "/"); r = []
+        for i in range(16):
+            p.evaluate("scrollBy({top:innerHeight,behavior:'instant'})"); p.wait_for_timeout(70); r.append(p.evaluate(empty)); shot(p, f"{lang}-fast-{i:02d}")
+            if p.evaluate("scrollY+innerHeight>=document.documentElement.scrollHeight-4"): break
+        say("letters seen right after a fast scroll", r)
+    step("again", again)
+    def ticket():
+        t = p.get_by_text(re.compile("Drag to tear|اسحب")).first
+        if not t.count(): say("ticket", "no such words"); return
+        t.scroll_into_view_if_needed(); p.wait_for_timeout(2500); b = t.bounding_box(); shot(p, f"{lang}-ticket"); x, y = b["x"] + b["width"] / 2, b["y"] + b["height"] / 2
+        for d in (12, 60, 140):
+            p.mouse.move(x, y); p.mouse.down(); p.mouse.move(x, y + d, steps=8); p.wait_for_timeout(250); n = t.bounding_box(); say("ticket pulled", d, "moved", n and round(n["y"] - b["y"])); shot(p, f"{lang}-ticket-{d}"); p.mouse.move(x, y, steps=4); p.mouse.up(); p.wait_for_timeout(900)
+            if urlsplit(p.url).netloc != "bostaapp.com": say("left to", p.url[:80]); break
+    if device["engine"] and lang == "en": step("ticket", ticket)
+    def menu():
+        go(p, pre or "/"); b = p.locator("header button:visible"); say("top buttons", b.evaluate_all("x=>x.map(b=>[b.innerText.trim(),b.getAttribute('aria-label')])"))
+        b.last.click(timeout=4000); shot(p, f"{lang}-menu", 1000); say("width", "menu", p.evaluate(wide))
+    step("menu", menu)
+    def small():
+        done = set()
+        for t, h in links:
+            u = urlsplit(h)
+            if u.netloc not in ("bostaapp.com", "www.bostaapp.com") or u.path.rstrip("/") in ("", "/ar", "/operators", "/ar/operators") or u.path in done or not (u.path.startswith("/ar/") == (lang == "ar")) or len(done) > 5: continue
+            done.add(u.path); rest(); go(p, u.path); shot(p, f"{lang}{u.path.replace('/ar', '').replace('/', '-')[:20]}"); say("small page", u.path, p.title(), p.evaluate(wide), p.locator("main").inner_text()[:1500], p.evaluate("getComputedStyle(document.querySelector('main p')).fontSize"))
+    step("small", small)
+
 def baseet(p, lang):
     from acts import SAY
     more = {"en": ["I design a logo and menu for Test Cafe for 800 euros, two rounds of changes, ready by 1 March", "I rent my flat to Omar for 1,250 euros a month from 1 February"], "nl": ["Ik ontwerp een logo en menu voor Test Cafe voor 800 euro, twee rondes, klaar op 1 maart", "Ik verhuur mijn huis aan Omar voor 1.250 per maand", "Ik heb mijn broer 2.000 geleend"], "ar": ["أصمم شعاراً لمقهى تجريبي بـ 800 يورو وجاهز في 1 آذار", "أؤجر شقتي لعمر بـ 1250 يورو بالشهر"]}[lang]

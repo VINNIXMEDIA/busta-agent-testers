@@ -6,6 +6,7 @@ sys.argv = [sys.argv[0], sys.argv[1], sys.argv[2]]
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 src = open(f"{HERE}/site.py").read().rsplit("sys.path.insert(0, HERE); main()", 1)[0]
 exec(compile(src, "site.py", "exec"))
+PART = {l.split('=')[0]: l.split('=')[1].strip() for l in open(f"{HERE}/walk.txt") if '=' in l}.get("part", "") if app == "hanoon" else ""
 url = site["url"]; notes = []; k = [0]
 
 def shot(p, name, wait=0):
@@ -80,6 +81,32 @@ def hanoon(p, lang):
         boxes.nth(1).fill("0000000000"); b.click(timeout=5000); shot(p, f"{lang}-form-refused", 3500); say("request stopped here, so what does the page say", p.locator("main").inner_text()[:1500])
     step("form", form)
 
+def hanoon_end(p, lang):
+    en = lang == "en"; L = f"/{lang}"
+    go(p, L); ids = p.evaluate("[...document.querySelectorAll('main [id]')].map(e=>e.id+' '+Math.round((e.getBoundingClientRect().top+scrollY)/innerHeight*10)/10)"); say("places", ids)
+    def rest():
+        y = p.evaluate("()=>{const b=document.querySelector('#boarding');return b?(b.getBoundingClientRect().bottom+scrollY):0}"); p.evaluate(f"scrollTo({{top:{y},behavior:'instant'}})"); p.wait_for_timeout(2500)
+        for i in range(34):
+            shot(p, f"{lang}-end-{i:02d}"); a = p.evaluate("scrollY")
+            p.evaluate("scrollTo({top:scrollY+innerHeight*0.5,behavior:'instant'})"); p.wait_for_timeout(900)
+            if p.evaluate("scrollY") <= a + 2: break
+    step("rest", rest)
+    def name():
+        go(p, L); t = p.locator("#night input, main input").first; t.scroll_into_view_if_needed(); p.wait_for_timeout(1800); shot(p, f"{lang}-name-0")
+        t.tap() if device.get("base", "").startswith(("Pixel", "iP")) else t.click(); t.press_sequentially("Luna" if en else "لونا", delay=120); shot(p, f"{lang}-name-1", 2600)
+        t.fill("Princess Buttercup" if en else "أميرة الياسمين الصغيرة"); shot(p, f"{lang}-name-2", 2600); say("box and most letters", p.evaluate("()=>{const i=document.querySelector('#night input,main input');return [i.maxLength,i.name]}"))
+        b = p.get_by_role("button", name="Go on with the request" if en else "تابع"); say("go on", b.count())
+        if b.count(): b.first.click(timeout=5000); p.wait_for_timeout(3000); shot(p, f"{lang}-name-goes-on"); say("form then holds", p.url.split("?")[-1][:120], p.evaluate("[...document.querySelectorAll('main form input,main form select,main form textarea')].map(i=>[i.name,i.value,i.required,i.type,i.autocomplete,i.inputMode])"))
+    step("name", name)
+    def eyes():
+        go(p, L); p.evaluate("scrollTo({top:innerHeight*1.6,behavior:'instant'})"); p.wait_for_timeout(1500); b = p.get_by_role("button", name="Cat green" if en else "أخضر"); say("eyes", b.count())
+        if b.count(): b.first.click(timeout=5000); shot(p, f"{lang}-eyes", 900)
+    step("eyes", eyes)
+    def still():
+        b = p.get_by_role("button", name="Stop the motion" if en else "أوقف الحركة")
+        if b.count(): b.first.click(timeout=5000); p.wait_for_timeout(1500); shot(p, f"{lang}-stopped"); p.evaluate("document.querySelector('#walking').scrollIntoView({behavior:'instant'})"); shot(p, f"{lang}-stopped-walk", 2500)
+    step("still", still)
+
 def bosta(p, lang):
     pre = "" if lang == "en" else "/ar"
     for path in ("/", "/operators"):
@@ -99,5 +126,5 @@ with sync_playwright() as pw:
     for lang in ("en", "ar"):
         br = getattr(pw, device["engine"]).launch(**kw); ctx = context(pw, br, {"locale": {"ar": "ar-SY", "en": "en-GB"}[lang]}); p = ctx.new_page()
         p.on("pageerror", lambda e: say("script error", str(e)[:200]))
-        step("all " + lang, lambda: globals()[app](p, lang)); br.close()
+        step("all " + lang, lambda: globals()[app + PART](p, lang)); br.close()
 print(f"{dev}: {k[0]} pictures, {len([n for n in notes if n[0] == 'stuck'])} stuck, {round(time.time() - T0)} s")

@@ -1,0 +1,4 @@
+round=1
+sites=hanoon,bosta
+devices=laptop-chrome,pixel-7,ipad-mini,mac-safari,iphone-15-pro-max
+simulators=

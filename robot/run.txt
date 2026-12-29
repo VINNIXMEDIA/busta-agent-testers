@@ -1,4 +1,4 @@
-round=2
+round=3
 sites=baseet,hanoon,bosta
 devices=all
 simulators=iPhone SE (3rd generation),iPad mini (A17 Pro),iPhone 16

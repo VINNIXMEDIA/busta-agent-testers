@@ -7,13 +7,14 @@
    "nl"
   ],
   "store": "lang",
-  "most": 14,
+  "most": 18,
   "skip": "^/(api|admin|app|public|details|health|download)",
   "pages": [
    "/",
    "/login",
    "/register",
    "/contact",
+   "/report",
    "/privacy-policy",
    "/terms-and-conditions",
    "/password-reset",
@@ -30,7 +31,8 @@
    "baseet_search",
    "baseet_money",
    "baseet_start"
-  ]
+  ],
+  "everyScreen": true
  },
  "hanoon": {
   "url": "https://hanoun.hdragency.com",
@@ -39,7 +41,7 @@
    "en"
   ],
   "langPath": true,
-  "most": 26,
+  "most": 34,
   "everyScreen": true,
   "skip": "^/(api|admin|app|login|storage)",
   "pages": [
@@ -57,7 +59,7 @@
    "en",
    "ar"
   ],
-  "most": 22,
+  "most": 26,
   "skip": "^/(api|admin)",
   "pages": [
    "/",
@@ -68,13 +70,18 @@
    "/ar/privacy",
    "/terms",
    "/delete-account",
-   "/no-such-page"
+   "/no-such-page",
+   "/refunds",
+   "/ar/refunds",
+   "/ar/delete-account",
+   "/ar/terms"
   ],
   "acts": [],
   "ios": [
    "/",
    "/ar"
   ],
-  "byPath": true
+  "byPath": true,
+  "everyScreen": true
  }
 }

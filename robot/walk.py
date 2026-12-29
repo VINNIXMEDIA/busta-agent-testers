@@ -107,6 +107,14 @@ def hanoon_end(p, lang):
         if b.count(): b.first.click(timeout=5000); p.wait_for_timeout(1500); shot(p, f"{lang}-stopped"); p.evaluate("document.querySelector('#walking').scrollIntoView({behavior:'instant'})"); shot(p, f"{lang}-stopped-walk", 2500)
     step("still", still)
 
+def hanoon_both(p, lang):
+    hanoon_end(p, lang); hanoon(p, lang)
+    def marks():
+        go(p, f"/{lang}/reservation?service=veterinary"); b = p.locator("main form button[type=submit], main form button").last; b.click(timeout=5000); p.wait_for_timeout(1500)
+        say("marked boxes", p.evaluate("[...document.querySelectorAll('main form [aria-invalid=true]')].map(i=>i.name)"), "focus", p.evaluate("(document.activeElement||{}).name||''"), p.locator("main form").inner_text()[:900]); p.evaluate("scrollTo(0,innerHeight*0.45)"); shot(p, f"{lang}-marks", 700)
+        f = p.locator("main form").locator("input:visible"); f.nth(1).fill("12"); f.nth(1).press("Tab"); p.wait_for_timeout(700); shot(p, f"{lang}-short-phone"); say("short phone", p.locator("main form").inner_text()[:500])
+    step("marks", marks)
+
 def bosta(p, lang):
     pre = "" if lang == "en" else "/ar"
     for path in ("/", "/operators"):

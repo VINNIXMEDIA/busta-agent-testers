@@ -1,4 +1,5 @@
-round=4
-sites=baseet
+round=5
+part=_both
+sites=hanoon
 devices=laptop-chrome,pixel-7,iphone-15-pro-max,ipad-mini,galaxy-large-text
 simulators=

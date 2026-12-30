@@ -3,7 +3,7 @@
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
-    "goal": "Without logging in: go through the welcome pages, pick the language, search Damascus to Latakia for tomorrow, open a trip, choose a seat and see where the app asks you to sign in. The app must NOT ask for location before you do something that needs it: report exactly when it asks. Then start creating an account with a made-up name and stop at the code screen: report every message on the way.",
+    "goal": "Without logging in: go through the welcome pages, pick the language, search Damascus to Latakia for tomorrow, open a trip, choose a seat and see where the app asks you to sign in. The app must NOT ask for location before you do something that needs it: report exactly when it asks. Then start creating an account with a made-up name and stop at the code screen: report every message on the way. If any sheet says that a new version is ready, take a screenshot, read it and say where it leads: it should not show in this build.",
     "locale": "en-GB",
     "geo": [
       51.5072,
@@ -21,7 +21,7 @@
     "id": "malik",
     "platform": "android",
     "profile": "Student in Damascus, 21, impatient, skips anything optional.",
-    "goal": "Log in (Arabic) and start a booking on the 09:45 trip on 26 December from Damascus to Homs with Marqab Coast Lines by card. Stripe's page must ask US dollars for the converted price (a few dollars at most, never the same number as the Syrian pounds): write down both amounts. If the page's own words name another currency, say so. Press Back and report the question the app asks; go back into the payment and finish it with 4242 4242 4242 4242. There must be ONE booking and ONE payment. Open the ticket and scroll to its very bottom. Then do the same with ONE seat on the trip on 26 December at 10:00 from Damascus to Latakia with AI Test Lines by card. Do NOT cancel it: other testers work with it. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Log in (Arabic) and start a booking (choose a saved passenger, and say whether every field was filled) on the 09:45 trip on 1 January from Damascus to Homs with Marqab Coast Lines by card. Stripe's page must ask US dollars for the converted price (a few dollars at most, never the same number as the Syrian pounds): write down both amounts. If the page's own words name another currency, say so. Press Back and report the question the app asks; go back into the payment and finish it with 4242 4242 4242 4242. There must be ONE booking and ONE payment. Open the ticket and scroll to its very bottom. Then do the same with ONE seat on the trip on 1 January at 10:00 from Damascus to Latakia with AI Test Lines by card. Do NOT cancel it: other testers work with it. If that trip is not offered, take the nearest later one on the same route and say which.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -39,7 +39,7 @@
     "id": "layla",
     "platform": "android",
     "profile": "Nurse in Homs, 29, Arabic only, travels with her mother.",
-    "goal": "A second visit (Arabic). CHECK FIRST: sign in from the guest start. Home must show your upcoming ticket within a few seconds, WITHOUT pulling the page down; say what it shows and after how long. You hold a seat on the trip on 25 December at 22:00 from Damascus to Tartus with AI Test Lines. The company has moved that trip to 23:00: look at Home, My Ticket, the ticket, its PDF and Notifications, and write down which time each of them shows and whether anything tells you that the trip was moved. (Messages to the phone are off for now: say where you would have needed one.) See whether the ticket offers a refund or another trip because of the delay, but cancel nothing. Then book one seat on the 09:45 trip on 26 December from Damascus to Homs with Marqab Coast Lines from the wallet, press 'back to Home' on the success page, and say whether Home shows the new ticket without pulling.",
+    "goal": "Log in (Arabic). Book ONE seat on the trip on 31 December at 20:30 from Damascus to Homs with AI Test Lines from the wallet and open the ticket. Do NOT cancel it: other testers work with it. Then book ONE seat on the trip on 31 December at 22:00 from Damascus to Tartus with AI Test Lines from the wallet. Do NOT cancel it: other testers work with it. Then open the ticket's help, report a problem and any trip case page: read every category a passenger can choose, say whether an accident and a late bus have a place there, and send one report about a late bus starting 'AI test: delay'. Look for it in My reports. On Home and Map nothing may be stuck or red. On the passenger page choose a saved passenger; type no National ID.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -131,7 +131,7 @@
     "id": "olga",
     "platform": "android",
     "profile": "Accountant, 50, English, checks every setting.",
-    "goal": "Log in (English) and check every setting and page in English: Home, Map tab (company cards, stations, directions), booking history, wallet and any withdraw screen, saved passengers, notifications, Terms, Privacy. List every Arabic word left in English and every 'Busta'. Then book one seat on the 09:45 trip on 26 December from Damascus to Homs with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Log in (English) and check every setting and page in English: Home, Map tab (company cards, stations, directions), booking history, wallet and any withdraw screen, saved passengers, notifications, Terms, Privacy. List every Arabic word left in English and every 'Busta'. Then book one seat on the 09:45 trip on 1 January from Damascus to Homs with Marqab Coast Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. If that trip is not offered, take the nearest later one on the same route and say which.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -149,7 +149,7 @@
     "id": "felipe",
     "platform": "android",
     "profile": "Engineer, 33, red-green colour blind, English.",
-    "goal": "A second visit. CHECK FIRST: sign in from the guest start. Home must show your upcoming ticket within a few seconds, WITHOUT pulling the page down; say what it shows and after how long. You held a card-paid seat (57,500 SYP) on the trip on 26 December at 10:00 from Damascus to Latakia with AI Test Lines. The company has cancelled that whole trip. Look at Home, My Ticket (all tabs), the ticket, wallet and Notifications: does the app say the trip was cancelled, by whom and why, how much comes back, where to (card or wallet) and when? Write down the amounts and check them against what you paid. (Messages to the phone are off for now: say where you would have needed one.) Then see how easily you find another trip on the same route and day; book nothing.",
+    "goal": "Log in and book one seat on the trip on 1 January at 10:00 from Damascus to Latakia with AI Test Lines by card, wallet OFF. Stripe's page must ask US dollars for the converted price (a few dollars at most, never the same number as the Syrian pounds): write down both amounts. If the page's own words name another currency, say so. First use Stripe's public decline test card 4000 0000 0000 0002 (allowed for you, this once): the app must say the payment failed, make no booking and take nothing. Then pay with 4242 4242 4242 4242. Open the ticket and its PDF. My Tickets shows one new booking only, the wallet did not change. Do NOT cancel it: other testers work with it. After that start one booking by card on the 09:05 trip on 1 January from Damascus to Latakia with Barada Lines: it did not start earlier today; write down the exact message, and stop there. On the passenger page choose a saved passenger; type no National ID.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -168,7 +168,7 @@
     "id": "mehmet",
     "platform": "android",
     "profile": "Shop owner, 38, types long messages mixing Arabic, English and emoji.",
-    "goal": "Log in (Arabic). Send a small parcel (1 kg documents) on the trip on 25 December at 20:30 from Damascus to Homs with AI Test Lines from the wallet, check price, tax and total line by line, and open its page, QR code and tracking. Do NOT cancel it: other testers work with it. CHECK AGAIN: go straight back to Home, choose Damascus and Latakia as cities: both must show on Home at once and the search must run; do the same three times with other cities, also after sending a second parcel on the trip on 26 December at 10:00 from Damascus to Latakia with AI Test Lines. Do NOT cancel it: other testers work with it. The search must not suggest dates on which there is no bus either.",
+    "goal": "Log in (Arabic). Send a small parcel (1 kg documents) on the trip on 31 December at 20:30 from Damascus to Homs with AI Test Lines from the wallet, check price, service fee, tax and total line by line, and open its page, QR code and tracking. Do NOT cancel it: other testers work with it. Then send a second parcel (3 kg, with real sizes such as 40 x 30 x 20 cm) on the trip on 1 January at 10:00 from Damascus to Latakia with AI Test Lines and pay it BY CARD with 4242 4242 4242 4242: the parcel page must show the same weight and size you typed, and one payment only. Do NOT cancel it: other testers work with it. Go straight back to Home, choose Damascus and Latakia as cities: both must show at once and the search must run; do the same three times with other cities. The search must not suggest dates on which there is no bus.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -186,7 +186,7 @@
     "id": "clara",
     "platform": "ios",
     "profile": "Designer, 34, English, notices every misaligned pixel.",
-    "goal": "Log in (English) and book one seat on the trip on 25 December at 22:00 from Damascus to Tartus with AI Test Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Open the ticket and scroll to its very bottom. Do NOT cancel it: other testers work with it. Then book one seat on the 09:45 trip on 26 December from Damascus to Homs with Marqab Coast Lines, cancel it and check fee, refund, wallet and the PDF. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Log in (English) and book one seat on the trip on 31 December at 22:00 from Damascus to Tartus with AI Test Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Open the ticket and scroll to its very bottom. Do NOT cancel it: other testers work with it. Then book one seat on the 09:45 trip on 1 January from Damascus to Homs with Marqab Coast Lines, cancel it and check fee, refund, wallet and the PDF. If that trip is not offered, take the nearest later one on the same route and say which. On the passenger page choose a saved passenger; type no National ID.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -203,7 +203,7 @@
     "id": "jonas",
     "platform": "ios",
     "profile": "QA engineer, 35, English, tries to break forms.",
-    "goal": "Log in (English) on the iPad with the largest text. Sign out from Account and sign in again. Then book one seat on the trip on 26 December at 12:00 from Damascus to Homs with AI Test Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Report cut text, stretched layouts and text that stays small. Do NOT cancel it: other testers work with it.",
+    "goal": "Log in (English) on the iPad with the largest text. Sign out from Account and sign in again. Then book one seat on the trip on 1 January at 12:00 from Damascus to Homs with AI Test Lines from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Report cut text, stretched layouts and text that stays small. Do NOT cancel it: other testers work with it. In the parcel form and the profile, type letters, spaces, a negative number and a very long name where they do not belong, and say what the app answers. On the passenger page choose a saved passenger; type no National ID.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -220,7 +220,7 @@
     "id": "noah",
     "platform": "ios",
     "profile": "Sales manager, 40, English, very large text, always in a hurry.",
-    "goal": "Log in (English, very large text) and book one seat on the trip on 26 December at 10:00 from Damascus to Latakia with AI Test Lines by card with Stripe (4242 4242 4242 4242), wallet OFF. Stripe's page must ask US dollars for the converted price (a few dollars at most, never the same number as the Syrian pounds): write down both amounts. If the page's own words name another currency, say so. Open the ticket and scroll to its very bottom. Report every cut text. Do NOT cancel it: other testers work with it.",
+    "goal": "Log in (English, very large text) and book one seat on the trip on 1 January at 10:00 from Damascus to Latakia with AI Test Lines by card with Stripe (4242 4242 4242 4242), wallet OFF. Stripe's page must ask US dollars for the converted price (a few dollars at most, never the same number as the Syrian pounds): write down both amounts. If the page's own words name another currency, say so. Open the ticket and scroll to its very bottom. Report every cut text. Do NOT cancel it: other testers work with it. On the passenger page choose a saved passenger; type no National ID.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -237,7 +237,7 @@
     "id": "yuki",
     "platform": "ios",
     "profile": "Student, 23, English, explores everything.",
-    "goal": "Log in (English), open every tab, then send a parcel (1 kg documents) on the trip on 26 December at 10:00 from Damascus to Latakia with AI Test Lines from the wallet. Do NOT cancel it: other testers work with it. CHECK AGAIN: go back to Home and choose two cities: both must show at once and the search must run. Then open Notifications and tap one about a parcel: it should open that parcel.",
+    "goal": "Log in (English), open every tab, then send a parcel (1 kg documents) on the trip on 1 January at 10:00 from Damascus to Latakia with AI Test Lines from the wallet. Do NOT cancel it: other testers work with it. CHECK AGAIN: go back to Home and choose two cities: both must show at once and the search must run. Then open Notifications and tap one about a parcel: it should open that parcel.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -254,7 +254,7 @@
     "id": "amira",
     "platform": "ios",
     "profile": "Teacher in Latakia, 36, Arabic only.",
-    "goal": "Log in (Arabic) and book one seat on the 12:10 trip on 26 December from Damascus to Latakia with Marqab Coast Lines from the wallet with the discount code AITEST10. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then open help for this trip (trip case) from the ticket and read every option; start 'AI test:' if you write anything. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Log in (Arabic) and book one seat on the 12:10 trip on 1 January from Damascus to Latakia with Marqab Coast Lines from the wallet with the discount code AITEST10. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Open the ticket and scroll to its very bottom: QR code, seat, passenger, date, price, PDF, share, route on map. Then open help for this trip (trip case) from the ticket and read every option; start 'AI test:' if you write anything. If that trip is not offered, take the nearest later one on the same route and say which. On the passenger page choose a saved passenger; type no National ID.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -271,7 +271,7 @@
     "id": "mateo",
     "platform": "ios",
     "profile": "Father of three, 42, English, gets interrupted all the time.",
-    "goal": "Log in (English) on the iPad mini, start a booking on the 09:45 trip on 26 December from Damascus to Homs with Marqab Coast Lines, leave the app half way (home screen), come back and finish it from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Turn the iPad to landscape if you can and judge every page's layout. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Log in (English) on the iPad mini, start a booking on the 09:45 trip on 1 January from Damascus to Homs with Marqab Coast Lines, leave the app half way (home screen), come back and finish it from the wallet. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Turn the iPad to landscape if you can and judge every page's layout. If that trip is not offered, take the nearest later one on the same route and say which. On the passenger page choose a saved passenger; type no National ID.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -288,7 +288,7 @@
     "id": "sven",
     "platform": "ios",
     "profile": "Bus driver for Marqab Coast Lines, 58, Arabic, poor eyesight, largest text.",
-    "goal": "Log in to the crew app on this small iPhone with the largest text (Arabic). You are the driver of the trip on 26 December at 10:00 from Damascus to Latakia with AI Test Lines. Open passenger list, seat map, parcels, report, emergency (do NOT call), History and account. Send one report starting 'AI test: accident' and say which category you had to choose. The company may cancel this trip while you work: refresh at the end and say what the app then shows, and whether the reason is there. Open the route map LAST: if the app closes, say so and stop. Do NOT start or end the trip.",
+    "goal": "Log in to the crew app on this small iPhone with the largest text (Arabic). You are the driver of the trip on 1 January at 10:00 from Damascus to Latakia with AI Test Lines. Open passenger list, seat map, parcels, report, emergency (do NOT call), History and account. Send one report starting 'AI test: accident' and say which category you had to choose. The company may cancel this trip while you work: refresh at the end and say what the app then shows, and whether the reason is there. Open the route map LAST: this build has no map key, so it must say calmly that the map is not available; if the app closes or shows an empty grey page, say so. Do NOT start or end the trip. Read the questions the phone asks (location, notifications): they must be in Arabic.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -307,7 +307,7 @@
     "id": "giulia",
     "platform": "ios",
     "profile": "Lawyer, 47, English, reads all the fine print.",
-    "goal": "Log in (English) and read every screen including the fine print: usage policy, Terms, Privacy, cancellation policy, FAQ, About, Contact support. The usage policy must load. Nothing may say that a trip can be paid with MTN Cash, Syriatel Cash or Sham Cash: they only fill the wallet. Support must show a phone number and an e-mail (test values for now). The English name must read 'Bosta' everywhere. Send a report starting 'AI test: accident', say which category fits, and find it in My reports.",
+    "goal": "Log in (English) and read every screen including the fine print: usage policy, Terms, Privacy, cancellation policy, FAQ, About, Contact support. The usage policy must load. Nothing may say that a trip can be paid with MTN Cash, Syriatel Cash or Sham Cash: they only fill the wallet. Support must show a phone number and an e-mail (test values for now). The English name must read 'Bosta' everywhere. Send a report starting 'AI test: accident', say which category fits, and find it in My reports. Open Account, delete account: it must open the page of bostaapp.com in English; read it and delete nothing.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -324,7 +324,7 @@
     "id": "minjun",
     "platform": "ios",
     "profile": "Ticket officer and courier for Marqab Coast Lines, 30, English, uses a big tablet.",
-    "goal": "Log in to the crew app on the iPad (English). You are ticket officer and courier of the trip on 25 December at 22:00 from Damascus to Tartus with AI Test Lines. The company will move this trip by one hour while you work: note the time at the start and at the end. Passenger list, search by seat, name and ticket, check-in by hand, parcels, parcel history (it must load), trip cases, reports, History, account, language. A trip from the past must not offer boarding. Do NOT start or end the trip.",
+    "goal": "Log in to the crew app on the iPad (English). You are ticket officer and courier of the trip on 31 December at 22:00 from Damascus to Tartus with AI Test Lines. The company will move this trip by one hour while you work: note the time at the start and at the end. Passenger list, search by seat, name and ticket, check-in by hand, parcels, parcel history (it must load), trip cases, reports, History, account, language. A trip from the past must not offer boarding. Do NOT start or end the trip. Open the map page of the trip: this build has no map key, so it must say so calmly.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -341,7 +341,7 @@
     "id": "wei",
     "platform": "ios",
     "profile": "Analyst, 31, English, checks numbers and dates.",
-    "goal": "Log in (English). Your wallet is almost empty on purpose. Start a booking on the 09:05 trip on 26 December from Damascus to Latakia with Barada Lines: the app must show how much is missing and lead you to a top-up. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered for paying a trip. The top-up form must say where to send the money (a test number is right for now). Send an MTN Cash top-up request (reference AI-TEST-R11-WEI, 20000), come back to the same booking and report what a rider is told while it waits. Then finish by card with 4242 4242 4242 4242. Stripe's page must ask US dollars for the converted price (a few dollars at most, never the same number as the Syrian pounds): write down both amounts. If the page's own words name another currency, say so. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Log in (English). Your wallet holds less than this ticket costs, on purpose. Start a booking on the trip on 1 January at 10:00 from Damascus to Latakia with AI Test Lines: the app must show how much is missing and lead you to a top-up. MTN Cash, Syriatel Cash and Sham Cash must NOT be offered for paying a trip. The top-up form must say where to send the money (a test number is right for now). Send an MTN Cash top-up request (reference AI-TEST-R13-WEI, 20000), come back to the same booking and report what a rider is told while it waits. Then finish by card with 4242 4242 4242 4242. Stripe's page must ask US dollars for the converted price (a few dollars at most, never the same number as the Syrian pounds): write down both amounts. If the page's own words name another currency, say so. Do NOT cancel it: other testers work with it. On the passenger page choose a saved passenger; type no National ID.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -424,7 +424,7 @@
     "id": "rania",
     "platform": "android",
     "profile": "Teacher in Damascus, 41. Reads Arabic only, uses large text, careful with money, not technical.",
-    "goal": "Log in (Arabic, large text). Open My Tickets, Completed: open two past tickets, check their PDF is a full page in Arabic with Arabic station names, and look for a way to rate the trip. Then open the wallet and check that every date reads day, month, year in Arabic order. Then book one seat on the 12:10 trip on 26 December from Damascus to Latakia with Marqab Coast Lines from the wallet, check that every amount adds up and the PDF of the new ticket shows the QR code and Arabic station names. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Log in (Arabic, large text). Open My Tickets, Completed: open two past tickets, check their PDF is a full page in Arabic with Arabic station names, and look for a way to rate the trip. Then open the wallet and check that every date reads day, month, year in Arabic order. Then book one seat on the 12:10 trip on 1 January from Damascus to Latakia with Marqab Coast Lines from the wallet, check that every amount adds up and the PDF of the new ticket shows the QR code and Arabic station names. If that trip is not offered, take the nearest later one on the same route and say which. On the passenger page choose a saved passenger; type no National ID.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -442,7 +442,7 @@
     "id": "sami",
     "platform": "android",
     "profile": "University student in Homs, 22. Impatient, uses the app in English, dark mode, small old phone.",
-    "goal": "Log in (English, small phone). Book TWO seats (you and 'AI test Friend') on the trip on 26 December at 10:00 from Damascus to Latakia with AI Test Lines from the wallet. The price per seat must say it is before tax. Note every amount. Then cancel ONE seat, note the fee and refund shown before confirming; the lines must add up exactly to what you paid. Open the PDF. Keep the other seat: other testers work with it.",
+    "goal": "Log in (English, small phone). Book TWO seats (two different saved passengers; if only one is offered, book one seat and say so) on the trip on 1 January at 10:00 from Damascus to Latakia with AI Test Lines from the wallet. The price per seat must say it is before tax. Note every amount. Then cancel ONE seat, note the fee and refund shown before confirming; the lines must add up exactly to what you paid. Open the PDF. Keep the other seat: other testers work with it.",
     "locale": "en-US",
     "geo": [
       34.7324,
@@ -460,7 +460,7 @@
     "id": "nour",
     "platform": "android",
     "profile": "Shop owner in Latakia, 35. Uses a tablet, switches between Arabic and English.",
-    "goal": "On the tablet (Arabic): open the wallet and read every history line, every day heading and three transactions in detail. Open Account: the 'change password' row must be there; switch the language to English and back twice, open Personal info and save it without a change. Then try a wallet top-up of 5 with MTN Cash (reference AI-TEST-R11): the app may still refuse it with a minimum of 1,000; write down exactly what it says in both languages. Send no valid request.",
+    "goal": "On the tablet (Arabic): open the wallet and read every history line, every day heading and three transactions in detail. Open Account: the change-password row must be there; switch the language to English and back twice, open Personal info and save it without a change. TOP-UP OF ANY AMOUNT: the owner wants riders to add whatever they want, also 10 pounds. Send ONE MTN Cash top-up request of 10 (reference AI-TEST-R13-NOUR): the app must take it, say where to send the money and what happens next. Then try 0, an empty amount and a very large one, and write down what the app says; send none of these.",
     "locale": "ar-SY",
     "geo": [
       35.5317,
@@ -478,7 +478,7 @@
     "id": "hadi",
     "platform": "android",
     "profile": "Spare-parts trader in Damascus, 47. Sends goods to Homs every week, Arabic, dark mode.",
-    "goal": "Log in and send a parcel TODAY: 2 kg of spare parts from Damascus on any trip still offered today. Allowed until 2 hours before departure; report whether today can be chosen and how trips too close to departure are shown. If nothing is offered today, say so and use the trip on 25 December at 22:00 from Damascus to Tartus with AI Test Lines. Check the amounts before you pay: 'Continue' should not take money without a last look. Then start a second parcel on 26 December with packaging and extra services, compare the price line by line, finish it, and cancel it: the cancel box must say the exact amount you get back.",
+    "goal": "Log in and send a parcel TODAY: 2 kg of spare parts from Damascus on any trip still offered today. Allowed until 2 hours before departure; report whether today can be chosen and how trips too close to departure are shown. If nothing is offered today, say so and use the trip on 31 December at 22:00 from Damascus to Tartus with AI Test Lines. Check the amounts before you pay: 'Continue' should not take money without a last look. Then start a second parcel on 1 January with packaging and extra services, compare the price line by line, finish it, and cancel it: the cancel box must say the exact amount you get back (the service fee is not in it) and the wallet must rise by exactly that amount.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -496,7 +496,7 @@
     "id": "lina",
     "platform": "android",
     "profile": "Nurse in Damascus, 29. Pays with MTN Cash, slightly larger text, English.",
-    "goal": "A second visit. CHECK FIRST: sign in from the guest start. Home must show your upcoming ticket within a few seconds, WITHOUT pulling the page down; say what it shows and after how long. You held a wallet-paid seat with a discount code on the trip on 26 December at 12:00 from Damascus to Homs with AI Test Lines. The platform has cancelled that whole trip. Look at Home, My Ticket (all tabs), the ticket, the wallet and its history, and Notifications: does the app say that the trip was cancelled and why, and did exactly what you paid come back, once? Write down the amounts. (Messages to the phone are off for now: say where you would have needed one.) Book nothing, and send no top-up request.",
+    "goal": "Log in and open the wallet top-up. CHECK AGAIN: for MTN Cash, Syriatel Cash and Sham Cash the form must say where to send the money (a number marked as a test number is right for now); write down what each shows. Do not send a request. Then book one seat on the trip on 1 January at 12:00 from Damascus to Homs with AI Test Lines from the wallet with the discount code AITEST10; if the code is refused there, say why and book without it. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Do NOT cancel it: other testers work with it.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -514,7 +514,7 @@
     "id": "omar",
     "platform": "android",
     "profile": "Civil servant in Damascus, 52. Arabic, older small phone, slightly larger text, cautious.",
-    "goal": "Log in, look at My Tickets, Wallet and Account. Sign out from the Account page (this once it is wanted). Choose to browse without an account and open every tab: My Tickets, Wallet and Send parcel must ask you to sign in, Account must open with language, dark mode, FAQ and terms and a sign-in card, without sign out or delete. Nothing may be red, stuck or loading for ever. Sign in again and compare. Then book one seat on the 09:45 trip on 26 December from Damascus to Homs with Marqab Coast Lines from the wallet, cancel it, press Back at once and check My Tickets no longer shows it as upcoming. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Log in, look at My Tickets, Wallet and Account. Sign out from the Account page (this once it is wanted). Choose to browse without an account and open every tab: My Tickets, Wallet and Send parcel must ask you to sign in, Account must open with language, dark mode, FAQ and terms and a sign-in card, without sign out or delete. Nothing may be red, stuck or loading for ever. Sign in again and compare. Then book one seat on the 09:45 trip on 1 January from Damascus to Homs with Marqab Coast Lines from the wallet, cancel it, press Back at once and check My Tickets no longer shows it as upcoming. If that trip is not offered, take the nearest later one on the same route and say which. After the cancelling, compare what came back with what the app promised before you confirmed. On the passenger page choose a saved passenger; type no National ID.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -532,7 +532,7 @@
     "id": "yara",
     "platform": "android",
     "profile": "Pharmacist in Hama, 38. Needs very large text, high contrast, English.",
-    "goal": "At 200% text, log in and find help. CHECK AGAIN: Account must have a Contact support row with a phone number and an e-mail (marked as test values for now); do not call or write. FAQ, About, Terms, Privacy and the usage policy must say that MTN Cash, Syriatel Cash and Sham Cash only fill the wallet and that a trip is paid from the wallet or by card: quote any sentence that says otherwise. Send a report about a trip starting 'AI test: accident' and say which category you had to choose; find it under My reports. Then book one seat on the trip on 26 December at 10:00 from Damascus to Latakia with AI Test Lines from the wallet and report every cut or overlapping text. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Do NOT cancel it: other testers work with it.",
+    "goal": "At 200% text, log in and find help. CHECK AGAIN: Account must have a Contact support row with a phone number and an e-mail (marked as test values for now); do not call or write. FAQ, About, Terms, Privacy and the usage policy must say that MTN Cash, Syriatel Cash and Sham Cash only fill the wallet and that a trip is paid from the wallet or by card: quote any sentence that says otherwise. Send a report about a trip starting 'AI test: accident' and say which category you had to choose; find it under My reports. Then book one seat on the trip on 1 January at 10:00 from Damascus to Latakia with AI Test Lines from the wallet and report every cut or overlapping text. On the payment page turn ON 'pay from wallet'. Write down fare, tax, total, 'from wallet' and what is left to pay before you confirm; they must add up, and the wallet must drop by exactly the total. Do NOT cancel it: other testers work with it. On the passenger page choose a saved passenger; type no National ID.",
     "locale": "en-US",
     "geo": [
       35.1318,
@@ -551,7 +551,7 @@
     "id": "karim",
     "platform": "android",
     "profile": "Engineer in Damascus, 33. Arabic, dark mode, careful about his personal data.",
-    "goal": "Log in and go through the whole account area: edit the profile (name 'AI test Karim', then back to 'AI Tester'), open identity verification and read every step (do not upload a photo), refer and earn (code, share), notification preferences and quiet hours, dark mode off, on and following the phone, language. Open change phone number, password and delete account, read them and stop before the final confirm. Scroll every page to its end.",
+    "goal": "Log in and go through the whole account area: edit the profile (name 'AI test Karim', then back to 'AI Tester'), open identity verification and read every step (do not upload a photo), refer and earn (code, share), notification preferences and quiet hours, dark mode off, on and following the phone, language. Open change phone number and password, read them and stop before the final confirm. Open delete account: its link must open the page of bostaapp.com in Arabic; read it to the end, say whether it tells you clearly how to delete the account and what is kept, and delete nothing. Open Personal info: the birthday and phone must read in the right order in Arabic. Scroll every page to its end.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -569,7 +569,7 @@
     "id": "maya",
     "platform": "android",
     "profile": "Student in Damascus, 20. Arabic, browses a lot before deciding, weak mobile signal.",
-    "goal": "Log in (Arabic). Search Damascus to Latakia for 26 December. Scroll to the end of the list, then sort by cheapest: the list must start at its top with the cheapest trip. Set a departure filter that hides every trip (00:00 to 06:00): the page must say that no trip matches your filters and offer to clear them, and clearing must bring the trips back. Search a route and date without trips far in the future: a calm Arabic 'no trips' page, not a red error. On the Map tab open Barada Lines: route lines must read in Arabic (kilometres, hours, minutes, number of stops), in the right order. Open its offices and tap one on the map: the box must say it opens directions. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Log in (Arabic). Search Damascus to Latakia for 1 January. Scroll to the end of the list, then sort by cheapest: the list must start at its top with the cheapest trip. Set a departure filter that hides every trip (00:00 to 06:00): the page must say that no trip matches your filters and offer to clear them, and clearing must bring the trips back. Search a route and date without trips far in the future: a calm Arabic 'no trips' page, not a red error. On the Map tab open Barada Lines: route lines must read in Arabic (kilometres, hours, minutes, number of stops), in the right order. Open its offices and tap one on the map: the box must say it opens directions. If that trip is not offered, take the nearest later one on the same route and say which.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -588,7 +588,7 @@
     "id": "khaled",
     "platform": "android",
     "profile": "Bus driver for Marqab Coast Lines, 45. Arabic, uses the crew app on the road, not technical.",
-    "goal": "Log in to the crew app (Arabic). You are the driver of the trip on 25 December at 20:30 from Damascus to Homs with AI Test Lines. Compare the number of passengers on Home, on the trip and in the list: they must be the same. Check one passenger in by hand and mark one as no-show if offered. TROUBLE ON THE ROAD: look for every way a driver can say there was an accident, a breakdown or that the bus is late. Send one report starting 'AI test: accident' and one starting 'AI test: delay', say which category you had to choose and what happens after sending. Open the emergency page and read it; never call. Then start the trip (it must ask first; starting early is allowed). CHECK AGAIN: before 20:30 on 25 December press End trip: it must be REFUSED with the time from which it opens. Do not end the trip in any other way. Say what the app shows about parcels still on board.",
+    "goal": "Log in to the crew app (Arabic). You are the driver of the trip on 31 December at 20:30 from Damascus to Homs with AI Test Lines. Compare the number of passengers on Home, on the trip and in the list: they must be the same. Check one passenger in by hand and mark one as no-show if offered: the message after it must say no-show, never boarded. TROUBLE ON THE ROAD: look for every way a driver can say there was an accident, a breakdown or that the bus is late. Send one report starting 'AI test: accident' and one starting 'AI test: delay', say which category you had to choose and what happens after sending. Open the emergency page and read it; never call. Then start the trip (it must ask first; starting early is allowed). CHECK AGAIN: before 20:30 on 31 December press End trip: it must be REFUSED with the time from which it opens. Do not end the trip in any other way. Say what the app shows about parcels still on board. Open the map of the trip: the real map must show, with the route.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -606,7 +606,7 @@
     "id": "samer",
     "platform": "android",
     "profile": "Ticket officer and parcel courier for Marqab Coast Lines, 31. Arabic, quick with phones.",
-    "goal": "Log in to the crew app (Arabic). You are ticket officer and courier of the trip on 25 December at 20:30 from Damascus to Homs with AI Test Lines. Passengers and a parcel are booked on it. Compare passenger numbers on every screen. Check a passenger in, undo it, check in again: Home, list and seat map must follow. Take the parcel on board: does the app ask first, and can you tell the two stations apart? Then the trouble side: a passenger who does not come, a parcel that is damaged or missing, a bus that is late: say for each what the app offers. Send one report starting 'AI test: damaged parcel'. Do NOT start or end the trip.",
+    "goal": "Log in to the crew app (Arabic). You are ticket officer and courier of the trip on 31 December at 20:30 from Damascus to Homs with AI Test Lines. Passengers and a parcel are booked on it. Compare passenger numbers on every screen. Check a passenger in, undo it, check in again: Home, list and seat map must follow. Take the parcel on board: does the app ask first, and can you tell the two stations apart? Then the trouble side: a passenger who does not come, a parcel that is damaged or missing, a bus that is late: say for each what the app offers. Send one report starting 'AI test: damaged parcel'. Do NOT start or end the trip.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -624,7 +624,7 @@
     "id": "fadi",
     "platform": "android",
     "profile": "Bus driver for Barada Lines, 39. Uses the crew app in English, dark mode, small phone.",
-    "goal": "Log in to the crew app (English, small phone, dark). You are the driver of the trip on 25 December at 22:00 from Damascus to Tartus with AI Test Lines. The company will move this trip by one hour while you work: note the departure time you see at the start, refresh every few minutes and at the end, and say when and where the new time (23:00) appears: Home, trip page, history, notifications. Look for any way for the driver to say the bus is late, and send one report starting 'AI test: delay'. Open the parcel on this trip: the amounts must add up to the total. Check one passenger in. Do NOT start or end the trip.",
+    "goal": "Log in to the crew app (English, small phone, dark). You are the driver of the trip on 31 December at 22:00 from Damascus to Tartus with AI Test Lines. The company will move this trip by one hour while you work: note the departure time you see at the start, refresh every few minutes and at the end, and say when and where the new time (23:00) appears: Home, trip page, history, notifications. Look for any way for the driver to say the bus is late, and send one report starting 'AI test: delay'. Open the parcels of this trip (there may be none: then the page must say so clearly). Check one passenger in. Do NOT start or end the trip.",
     "locale": "en-US",
     "geo": [
       33.5138,
@@ -642,7 +642,7 @@
     "id": "rami",
     "platform": "web",
     "profile": "Operations manager of a new small bus company (AI Test Lines), 41, in Damascus. Uses the company panel on an office desktop, prefers Arabic.",
-    "goal": "Sign in to the operator panel (test company 'AI Test Lines') in Arabic; first try one wrong password and say what the page answers, then sign out once and in again. You run four trips made for this test: 20:30 and 22:00 on 25 December, 10:00 and 12:00 on 26 December. Touch no other trips. DELAY: open the trip on 25 December at 22:00 from Damascus to Tartus with AI Test Lines and move ONLY this trip to 23:00: read the page's preview first, then save, and check the time on the trip page, the schedule and its bookings. BREAKDOWN: see whether the bus or the driver of the trip on 25 December at 20:30 from Damascus to Homs with AI Test Lines can be changed, go as far as the last step and stop. ACCIDENT: look for any place to record one or to reach all passengers of a trip, and say what is missing. Open Complaints and Cases: which reports starting 'AI test' from crew and passengers do you see? WHOLE TRIP: open the trip on 26 December at 10:00 from Damascus to Latakia with AI Test Lines, read what 'Cancel trip' says it will do (seats, refunds, cash, parcels), try it once with an empty reason (it must refuse), then cancel it with the reason 'AI test: bus broke down'. Write down every amount and check bookings, parcels, seats and earnings after. PAYOUT: on My Payouts ask for a payout of a small amount that your earnings cover; ask for too much first and note the answer. Leave the request waiting: the admin declines it.",
+    "goal": "Sign in to the operator panel (test company 'AI Test Lines') in Arabic. You land on the new page Today: say what it shows and whether you understand it at first sight. This visit prepares the round: make exactly FOUR trips of your company, each for ONE day only, with parcels allowed and a boarding and an arrival stop in each city. Use the new page 'Add trips' (/company/trips/new), which copies a trip you already run; if a trip can't be made there, say why and use the older page under More. (1) Damascus to Homs on 31 December at 20:30, arriving 23:00, 25,000 a seat. (2) Damascus to Tartus on 31 December at 22:00, arriving 02:00 the next day, 40,000. (3) Damascus to Latakia on 1 January at 10:00, arriving 14:30, 50,000. (4) Damascus to Homs on 1 January at 12:00, arriving 14:30, 25,000. Use the test buses 'AI test: Rami bus B' and 'AI test: Bus 20' (they take parcels). Then open each trip's page and write down: trip number, date, time, both cities, bus, seats, price, parcels on or off, stops in the right order. CREW: put the test crew on, for this trip only. Trip 1: driver 'AI Crew One', ticket officer 'AI Crew Two'. Trip 2: driver 'AI Crew Three', ticket officer 'AI Crew Five'. Trip 3: driver 'AI Crew Four'. Open each trip again and say who drives. Say what was hard, unclear or refused. Cancel nothing, sell nothing, touch no other trip. Your report needs the four trips above everything else.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -658,7 +658,7 @@
     "id": "salma",
     "platform": "web",
     "profile": "Ticket agent at a small travel office near the Damascus Pullman garages, 34. Sells tickets to walk-in customers on a desktop, Arabic.",
-    "goal": "Sign in to the agent panel (Arabic, desktop), with one wrong password first. Sell ONE seat on the trip on 26 December at 10:00 from Damascus to Latakia with AI Test Lines and ONE seat on the trip on 26 December at 12:00 from Damascus to Homs with AI Test Lines, and book ONE parcel on the trip on 25 December at 20:30 from Damascus to Homs with AI Test Lines (made-up names starting 'AI test', National IDs 00000000021 to 00000000023). Do NOT cancel it: other testers work with it. CHECK THE SUMS: write down what the customer pays in cash, what leaves your wallet and what the commission ledger adds, before and after the parcel. Then open every other page of the agent panel: bookings, reports with export, wallet, commission payouts (ask for a payout of a small amount if you have commission; leave it waiting), ledger, cases, notifications, account. Look for a way to tell a customer that a trip is late or cancelled.",
+    "goal": "Sign in to the agent panel (Arabic, desktop), with one wrong password first. Sell ONE seat on the trip on 1 January at 10:00 from Damascus to Latakia with AI Test Lines and ONE seat on the trip on 1 January at 12:00 from Damascus to Homs with AI Test Lines, and book ONE parcel on the trip on 31 December at 20:30 from Damascus to Homs with AI Test Lines (made-up names starting 'AI test', the National ID left empty). Do NOT cancel it: other testers work with it. CHECK THE SUMS: write down what the customer pays in cash, what leaves your wallet and what the commission ledger adds, before and after the parcel. Then open every other page of the agent panel: bookings, reports with export, wallet, commission payouts (ask for a payout of a small amount if you have commission; leave it waiting), ledger, cases, notifications, account. Look for a way to tell a customer that a trip is late or cancelled.",
     "locale": "ar-SY",
     "geo": [
       33.5138,
@@ -674,7 +674,7 @@
     "id": "bilal",
     "platform": "web",
     "profile": "Part-time agent, 27, sells tickets from his phone at a shop in Tartus, prefers English.",
-    "goal": "Sign in to the agent panel on the phone (English). Sell ONE seat on the trip on 26 December at 10:00 from Damascus to Latakia with AI Test Lines and ONE seat on the trip on 25 December at 20:30 from Damascus to Homs with AI Test Lines, and book ONE parcel on the trip on 26 December at 10:00 from Damascus to Latakia with AI Test Lines (made-up names starting 'AI test', National IDs 00000000025 to 00000000027). Do NOT cancel it: other testers work with it. Write down cash, wallet and commission ledger before and after the parcel; they must add up. Then sell one seat on the 09:45 trip on 26 December from Damascus to Homs with Marqab Coast Lines and cancel it: check refund and commission, and that the bookings list says cancelled or partly refunded, not paid in full. If that trip is not offered, take the nearest later one on the same route and say which.",
+    "goal": "Sign in to the agent panel on the phone (English). Sell ONE seat on the trip on 1 January at 10:00 from Damascus to Latakia with AI Test Lines and ONE seat on the trip on 31 December at 20:30 from Damascus to Homs with AI Test Lines, and book ONE parcel on the trip on 1 January at 10:00 from Damascus to Latakia with AI Test Lines (made-up names starting 'AI test', the National ID left empty). Do NOT cancel it: other testers work with it. Write down cash, wallet and commission ledger before and after the parcel; they must add up. Then sell one seat on the 09:45 trip on 1 January from Damascus to Homs with Marqab Coast Lines and cancel it: check refund and commission, and that the bookings list says cancelled or partly refunded, not paid in full. If that trip is not offered, take the nearest later one on the same route and say which.",
     "locale": "en-US",
     "geo": [
       34.889,
@@ -690,7 +690,7 @@
     "id": "hala",
     "platform": "web",
     "profile": "Platform administrator at Bosta, 39, Arabic and English, desktop, methodical.",
-    "goal": "Sign in as the platform admin (your username is the 'Phone number' in briefs/login.md); first try one wrong password. Wallet Top-ups: find the test request with reference AI-TEST-R11-WEI (20,000) and APPROVE it, nothing else. OPERATOR PAYOUT: find the request of 'AI Test Lines' and DECLINE it with the reason 'AI test: declined'; the amount must stay readable. If there is none (its earnings may not be free yet), say so and go on. AGENT PAYOUT: if an 'AI Agent' has a waiting request, decline it the same way. WHOLE TRIP: open the trip on 26 December at 12:00 from Damascus to Homs with AI Test Lines (check company, date and time twice), read the preview, cancel it with the reason 'AI test: road closed', and compare the refunds with the bookings. Cancel no other trip. TROUBLE: open Complaints and Cases: find the reports starting 'AI test' from crew and passengers (accident, delay), read what an admin can do with them, and move ONE of them to reviewing and then resolved. Is there an 'accident' kind, a way to mark a trip late, a way to reach all passengers of one trip? SETTINGS: open Settings, take a screenshot, change NOTHING, press Save once on the general form only, and compare every value with the screenshot: all must be the same. Save only a form that holds general values such as names, times and texts; leave every form with payments, messages or switches unsaved and say so. Then compare bookings and revenue on Dashboard, Ledger, Reports and Analytics.",
+    "goal": "Sign in as the platform admin (your username is the 'Phone number' in briefs/login.md); first try one wrong password. Wallet Top-ups: find the test request with reference AI-TEST-R13-WEI (20,000) and APPROVE it, nothing else. OPERATOR PAYOUT: find the request of 'AI Test Lines' and DECLINE it with the reason 'AI test: declined'; the amount must stay readable. If there is none (its earnings may not be free yet), say so and go on. AGENT PAYOUT: if an 'AI Agent' has a waiting request, decline it the same way. WHOLE TRIP: open the trip on 1 January at 12:00 from Damascus to Homs with AI Test Lines (check company, date and time twice), read the preview (everything the passengers paid must go back, tax and service fee included), cancel it with the reason 'AI test: road closed', and compare the refunds with the bookings. Cancel no other trip. TROUBLE: open Complaints and Cases: find the reports starting 'AI test' from crew and passengers (accident, delay), read what an admin can do with them, and move ONE of them to reviewing and then resolved. Is there an 'accident' kind, a way to mark a trip late, a way to reach all passengers of one trip? SETTINGS: open Settings, take a screenshot, change NOTHING, press Save once on the general form only, and compare every value with the screenshot: all must be the same. Save only a form that holds general values such as names, times and texts; leave every form with payments, messages or switches unsaved and say so. Then compare bookings and revenue on Dashboard, Ledger, Reports and Analytics. On the first page and in the reports, cities, companies and buses must have Arabic names.",
     "locale": "ar-SY",
     "geo": [
       33.5138,

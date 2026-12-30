@@ -7,6 +7,8 @@ set -uo pipefail
 reach=000; for _ in 1 2 3; do reach=$(curl -s -o /dev/null -m 15 -w '%{http_code}' https://api.bostaapp.com/api/health); [ "$reach" = 200 ] && break; sleep 5; done
 if [ "$reach" != 200 ]; then echo "::error::NO ROUTE: this GitHub machine cannot reach api.bostaapp.com ($reach). Not an app result: run this persona again."; exit 1; fi
 : "${UDID:?}"
+# Bosta: the app runs on Syria's time, like a real rider's phone (also after gesture.sh relaunch)
+export SIMCTL_CHILD_TZ=Asia/Damascus
 mkdir -p "results/$PERSONA"
 for h in $BLOCK_HOSTS; do
   if curl -s -m 6 -o /dev/null "https://$h/"; then echo "$h reachable: aborting"; exit 1; fi

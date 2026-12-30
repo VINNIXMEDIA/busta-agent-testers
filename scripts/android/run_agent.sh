@@ -21,6 +21,10 @@ if [ "$(adb shell getprop persist.sys.locale | tr -d '\r')" != "$LOCALE" ]; then
   adb shell "setprop persist.sys.locale $LOCALE; setprop ctl.restart zygote"; sleep 10; adb wait-for-device
   for i in $(seq 1 60); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && break; sleep 3; done
 fi
+# Bosta: the phone's clock is Syria's, like a real rider's. Around midnight a phone on UTC shows the day before.
+adb root >/dev/null 2>&1; sleep 2; adb wait-for-device
+adb shell "settings put global auto_time_zone 0; setprop persist.sys.timezone Asia/Damascus" || true
+echo "Phone time zone: $(adb shell getprop persist.sys.timezone | tr -d '\r')"
 # 3. App + persona settings. The package inside the APK wins over app_id
 # (which may be the iOS bundle id)
 AAPT2=$(ls "${ANDROID_HOME:-/usr/local/lib/android/sdk}"/build-tools/*/aapt2 2>/dev/null | sort -V | tail -1)

@@ -84,6 +84,7 @@ class Browser:
         opts = dict(
             device,
             locale=env.get("LOCALE", "en-US"),
+            timezone_id=env.get("TIMEZONE", "Asia/Damascus"),  # Bosta: the clock of the people who use it
             color_scheme=env.get("THEME", "light"),
             reduced_motion="reduce" if env.get("REDUCE_MOTION") == "true" else "no-preference",
             contrast="more" if env.get("INCREASE_CONTRAST") == "true" else "no-preference",

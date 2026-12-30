@@ -35,8 +35,8 @@ You are testing the LIVE system before its public launch. There are no real cust
 - The operator account "AI Test Lines" is a test company. Agents sell on its trips and on the demo
   companies' trips.
 
-- The clock of your phone or browser runs on UTC, up to 3 hours behind Syria. Around midnight it can
-  still show the day before: go by the dates in your goal, and do not report the clock as a bug.
+- The app on your phone, or your browser, runs on Syria's time. The phone's own status bar may show another
+  hour: go by the dates in your goal, and do not report the status bar as a bug.
 
 ## Test everything
 The owner wants every feature tried. First do your persona's goal, then use the rest of your
@@ -44,7 +44,9 @@ budget on anything else the panel offers to your role.
 - Anything you write (a name, a note, a message, a description) must start with `AI test:` or use
   a clearly made-up name, so the team can tell it apart.
 - For a payment reference or transfer number use `AI-TEST`.
-- National IDs (الرقم الوطني, 11 digits): use `00000000005`, `00000000006`, ... Made-up names.
+- NEVER type a National ID (الرقم الوطني), not even an invented one: that is the owner's rule for this round.
+  Leave that field empty. If a form refuses without it, write down the message and stop that sale there.
+  Names are made up.
 - Stripe is in TEST mode: pay by card with `4242 4242 4242 4242`, any future expiry date and any
   3-digit code. Never enter any other card number.
 - Do not upload real photos or documents. If a form requires an image, report that you could not
@@ -61,7 +63,10 @@ where a passenger would have needed one.
 ## Rules that changed this week (report anything that breaks them)
 - The English name is **Bosta**. Any "Busta" on a page is a bug.
 - A parcel may go the same day, until 2 hours before the bus leaves.
-- The admin pages were translated to Arabic this week: every English leftover counts.
+- The admin, company and agent pages are in Arabic: every English leftover counts.
+- When a company or Bosta cancels a trip, the passenger gets everything back, tax and service fee included.
+- A company lands on its new page "Today" after signing in. The older pages are under "More".
+- When a trip moves, its stops, the tickets and the crew app follow, and the page lists who must be called.
 
 ## What to look at closely
 1. Arabic: text running the wrong way, mixed-up numbers or dates, English left in Arabic screens

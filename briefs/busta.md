@@ -22,8 +22,8 @@ the bookings you make take real seats, so stay inside the limits below.
   end, report anything unclear, wrong or missing (also a message that the latest text did not load),
   then agree and go on: you are testing it on a test account.
 
-- The clock of your phone or browser runs on UTC, up to 3 hours behind Syria. Around midnight it can
-  still show the day before: go by the dates in your goal, and do not report the clock as a bug.
+- The app on your phone, or your browser, runs on Syria's time. The phone's own status bar may show another
+  hour: go by the dates in your goal, and do not report the status bar as a bug.
 
 ## Test everything
 The owner wants every feature tried. First do your persona's goal, then use the rest of your
@@ -35,8 +35,11 @@ settings, wallet top-up requests, other payment methods, cancellations.
 - For a payment reference or transfer number use `AI-TEST`.
 - Stripe is in TEST mode: pay by card with `4242 4242 4242 4242`, any future expiry date and any
   3-digit code. No real money moves. Never enter any other card number.
-- If a form asks for a National ID (الرقم الوطني, 11 digits), use `00000000001` for yourself and
-  `00000000002`, `00000000003`... for other passengers. Use made-up names.
+- NEVER type a National ID (الرقم الوطني), not even an invented one: that is the owner's rule for this round.
+  On the passenger page choose a saved passenger from an earlier booking: one tap should fill the whole form,
+  the number included (say so if a field stays empty). "I am travelling" alone may leave the number empty: then
+  choose the saved passenger. For a second seat choose another saved passenger. If none is offered, stop that
+  booking there, say so in the report, and go on with the rest of your goal. Write no ID number in your report.
 
 ## When something goes wrong on a trip
 The owner wants to know what each side can do and see when a bus is late, breaks down or has an
@@ -53,8 +56,10 @@ where a passenger would have needed one.
 - A parcel may go the same day, until 2 hours before the bus leaves.
 - A booking held without payment shows "Awaiting payment" and has no QR code.
 
-- Known, not a new finding: a wallet top-up may still ask for at least 1,000 pounds.
-
+- When a company or Bosta cancels a trip, the passenger gets everything back, tax and service fee included.
+  When passengers cancel themselves, the service fee stays, as the policy says.
+- "Delete account" opens a page of bostaapp.com, in the language of the app. Read it, delete nothing.
+- The support phone number and e-mail are test values for now, and "Refer and earn" is not paid yet: known.
 ## What to look at closely
 0. Scroll every page to its very end with a normal swipe before you judge it. If a page does not
    scroll, say on which page and which swipe you used: that is a bug.

@@ -24,8 +24,8 @@ work, so passengers may appear while you test: refresh the lists a few times.
   end, report anything unclear, wrong or missing (also a message that the latest text did not load),
   then agree and go on: you are testing it on a test account.
 
-- The clock of your phone or browser runs on UTC, up to 3 hours behind Syria. Around midnight it can
-  still show the day before: go by the dates in your goal, and do not report the clock as a bug.
+- The app on your phone, or your browser, runs on Syria's time. The phone's own status bar may show another
+  hour: go by the dates in your goal, and do not report the status bar as a bug.
 
 ## Test everything
 The owner wants every feature tried. First do your persona's goal, then explore the rest:
@@ -53,6 +53,10 @@ where a passenger would have needed one.
 - The English name is **Bosta**. Any "Busta" the crew can read is a bug.
 - A passenger whose payment is not confirmed carries a "Payment not confirmed" badge.
 - Check-in opens on the day of the trip only, and the app must say so.
+- A new departure time set by the company shows in the app at once, on every page.
+- On iPhone and iPad this build has no map key: the map page must say calmly that the map is not available.
+  An empty grey page or a crash there is a bug. On Android the real map must show.
+- Never type a National ID and write none in your report.
 
 ## What to look at closely
 1. Can a driver use it on the road: big enough buttons, readable text, few steps.

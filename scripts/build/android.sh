@@ -22,6 +22,11 @@ else build_args || exit 1; case "$FW" in
   flutter)
     . "$ROOT/scripts/build/flutter_sdk.sh"; flutter_sdk || fail
     q flutter pub get || fail
+    # Flutter's Android plugins ask for CMake 3.22.1; GitHub's machines now carry only newer ones
+    SDK=${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}
+    if [ -n "$SDK" ] && [ ! -d "$SDK/cmake/3.22.1" ] && [ -x "$SDK/cmdline-tools/latest/bin/sdkmanager" ]; then
+      q bash -c 'yes | "$1/cmdline-tools/latest/bin/sdkmanager" "cmake;3.22.1"' _ "$SDK"
+    fi
     # Debug, like the iOS Simulator build: no signing key needed, a faster build,
     # and Flutter draws its overflow warnings on screen, where the agents see them
     q flutter build apk --debug --target-platform android-x64 ${BUILD_ARGV[@]+"${BUILD_ARGV[@]}"} || fail
